@@ -12,6 +12,7 @@ repo = "hoenen"
 repo_name = "hoenen"
 
 setup_globals(org, org_name, repo, repo_name)
+register_sisters("aristotle", "euclid", "catalog")
 
 site_title = "Peter Hoenen, S.J."
 project = site_title
