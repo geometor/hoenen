@@ -3,7 +3,7 @@
 :death_year: 1913
 :death_label: 1913
 :lifespan: 1842 – 1913
-:excerpt: Role: German Mathematician*
+:description: Algebraist and co-editor with Josef Wellstein of the Enzyklopädie der Elementarmathematik.
 :folio: 0070
 :page: 70
 

@@ -3,7 +3,7 @@
 :death_year: 1864
 :death_label: 1864
 :lifespan: 1821 – 1864
-:excerpt: Role: German Philosopher, Psychologist & Philologist*
+:description: Edited the standard nineteenth-century critical Greek edition and Latin commentary of Aristotle's Organon.
 :folio: 0145
 :page: 145
 

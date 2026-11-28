@@ -3,7 +3,7 @@
 :death_year: 1924
 :death_label: 1924
 :lifespan: 1853 – 1924
-:excerpt: Role: Historian of Ancient & Medieval Philosophy*
+:description: German Neo-Scholastic historian of philosophy whose authoritative study on the problem of matter in Greek philosophy is cited by Hoenen on Plato and Aristotle.
 :folio: 0067
 :page: 67
 

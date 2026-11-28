@@ -3,7 +3,7 @@
 :death_year: 1984
 :death_label: 1984
 :lifespan: 1904 – 1984
-:excerpt: Role: Jesuit Philosopher & Theologian*
+:description: Studied under Hoenen at the Gregorian University; his Verbum articles (1946–1949) and Insight (1957) developed Hoenen's discovery of Aquinas's doctrine of intellectual insight into phantasms.
 :folio: 0277
 :page: 277
 

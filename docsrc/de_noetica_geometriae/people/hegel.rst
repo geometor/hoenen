@@ -3,7 +3,7 @@
 :death_year: 1831
 :death_label: 1831
 :lifespan: 1770 – 1831
-:excerpt: Role: German Idealist Philosopher*
+:description: Architect of absolute idealism whose remarks on Euclid's definitions and postulates in the Wissenschaft der Logik are examined by Hoenen.
 :folio: 0164
 :page: 164
 

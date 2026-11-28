@@ -3,7 +3,7 @@
 :death_year: 200
 :death_label: 200
 :lifespan: fl. c. 200 AD
-:excerpt: Role: Peripatetic Commentator*
+:description: Foremost ancient Greek commentator on Aristotle, known in antiquity and the Middle Ages simply as 'The Commentator' before Averroes.
 :folio: 0253
 :page: 253
 
@@ -16,4 +16,8 @@ Alexander of Aphrodisias
 * **Biographical & Philosophical Note**: Foremost ancient Greek commentator on Aristotle, known in antiquity and the Middle Ages simply as 'The Commentator' before Averroes.
 * **Bibliographic Apparatus**: :ref:`View Full Entry in Systematic Bibliography <bib-alexander-of-aphrodisias>`
 * **Cited Works**: `In Aristotelis Metaphysica Commentaria <bibliography.html#work-alexander-met>`__
-* **Occurrences in De Noetica Geometriae (1)**: **Appendix**: § 1. (`LA <appendix/appendix.html#occ-person-alexander-1>`__ · `EN <appendix/appendix-en.html#occ-person-alexander-1>`__)
+
+.. backlinks::
+   :kind: person
+   :key: alexander
+   :title: Occurrences in De Noetica Geometriae

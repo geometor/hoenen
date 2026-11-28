@@ -3,7 +3,7 @@
 :death_year: 1942
 :death_label: 1942
 :lifespan: 1868 – 1942
-:excerpt: Role: German Mathematician & Founder of General Topology*
+:description: Creator of the theory of topological and metric spaces (Hausdorff spaces) and author of philosophical essays on the problem of physical and geometric space.
 :folio: 0135
 :page: 135
 

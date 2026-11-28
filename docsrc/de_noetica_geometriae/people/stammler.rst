@@ -3,7 +3,7 @@
 :death_year: 1977
 :death_label: 1977
 :lifespan: 1898 – 1977
-:excerpt: Role: German Philosopher of Mathematics & Logic*
+:description: Neo-Kantian philosopher at Halle who analyzed the history of the number concept since Gauss and the logical theory of concepts, judgments, and inferences.
 :folio: 0166
 :page: 166
 
