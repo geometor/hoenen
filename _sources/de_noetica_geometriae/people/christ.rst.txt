@@ -3,7 +3,7 @@
 :death_year: 1906
 :death_label: 1906
 :lifespan: 1831 – 1906
-:excerpt: Role: German Classical Philologist*
+:description: Editor of the Teubner critical edition of Aristotle's Metaphysics.
 :folio: 0265
 :page: 265
 

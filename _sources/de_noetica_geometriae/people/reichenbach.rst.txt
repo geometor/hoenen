@@ -3,7 +3,7 @@
 :death_year: 1953
 :death_label: 1953
 :lifespan: 1891 – 1953
-:excerpt: Role: German Philosopher of Science & Logical Empiricist*
+:description: Founder of the Berlin Circle who analyzed relativistic spacetime geometry via 'coordinative definitions' (Zuordnungsdefinitionen) and critiqued geometric visualization.
 :folio: 0137
 :page: 137
 

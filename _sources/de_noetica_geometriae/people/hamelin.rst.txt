@@ -3,7 +3,7 @@
 :death_year: 1907
 :death_label: 1907
 :lifespan: 1856 – 1907
-:excerpt: Role: French Philosopher & Aristotle Scholar*
+:description: French idealist philosopher and historian of ancient philosophy whose posthumous lectures on the system of Aristotle are cited by Hoenen.
 :folio: 0014
 :page: 14
 

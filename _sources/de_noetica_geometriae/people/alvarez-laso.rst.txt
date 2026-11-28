@@ -3,7 +3,7 @@
 :death_year: 1993
 :death_label: 1993
 :lifespan: 1910 – 1993
-:excerpt: Role: Thomistic Philosopher of Mathematics*
+:description: Claretian scholar who authored a doctoral study under Hoenen on the philosophy of mathematics in St. Thomas Aquinas.
 :folio: 0224
 :page: 224
 

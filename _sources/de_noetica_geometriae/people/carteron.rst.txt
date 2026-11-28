@@ -3,7 +3,7 @@
 :death_year: 1927
 :death_label: 1927
 :lifespan: 1891 – 1927
-:excerpt: Role: French Historian of Ancient Philosophy*
+:description: Editor and translator of the Budé edition of Aristotle's Physics and author of a study on Aristotle's concept of force and motion.
 :folio: 0261
 :page: 261
 
@@ -16,4 +16,8 @@ Henri Carteron
 * **Biographical & Philosophical Note**: Editor and translator of the Budé edition of Aristotle's Physics and author of a study on Aristotle's concept of force and motion.
 * **Bibliographic Apparatus**: :ref:`View Full Entry in Systematic Bibliography <bib-carteron-henri>`
 * **Cited Works**: `Aristote: Physique (ed. Budé, 1926) <bibliography.html#work-carteron-phys>`__
-* **Occurrences in De Noetica Geometriae (1)**: **Appendix**: n. 10 (`LA <appendix/appendix.html#occ-person-carteron-1>`__ · `EN <appendix/appendix-en.html#occ-person-carteron-1>`__)
+
+.. backlinks::
+   :kind: person
+   :key: carteron
+   :title: Occurrences in De Noetica Geometriae

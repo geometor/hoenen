@@ -5,7 +5,7 @@
 :lifespan: 1880 – 1961
 :site_url: https://geometor.github.io/hoenen/
 :github_url: https://github.com/geometor/hoenen
-:excerpt: Role: Jesuit Philosopher of Science & Mathematics*
+:description: Professor of Cosmology and Philosophy of Mathematics at the Pontifical Gregorian University in Rome; author of De Noetica Geometriae and La théorie du jugement d'après St. Thomas d'Aquin.
 :folio: 0005
 :page: 5
 

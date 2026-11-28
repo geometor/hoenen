@@ -3,7 +3,7 @@
 :death_year: 1944
 :death_label: 1944
 :lifespan: 1869 – 1944
-:excerpt: Role: French Idealist Philosopher & Historian of Mathematics*
+:description: Co-founder of the Revue de Métaphysique et de Morale whose historical-critical study of mathematical philosophy is frequently examined by Hoenen.
 :folio: 0093
 :page: 93
 

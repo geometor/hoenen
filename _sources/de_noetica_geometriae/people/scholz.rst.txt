@@ -3,7 +3,7 @@
 :death_year: 1956
 :death_label: 1956
 :lifespan: 1884 – 1956
-:excerpt: Role: German Logician, Philosopher & Historian of Mathematics*
+:description: Founder of the Münster school of mathematical logic; co-authored with Helmut Hasse the study on the foundational crisis of Greek mathematics.
 :folio: 0017
 :page: 17
 

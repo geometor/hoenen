@@ -3,7 +3,7 @@
 :death_year: 1971
 :death_label: 1971
 :lifespan: 1905 – 1971
-:excerpt: Role: German Historian of Late Medieval Science & Philosophy*
+:description: Archival scholar at the Vatican Library whose groundbreaking studies illuminated fourteenth-century Scholastic natural philosophy and mathematics.
 :folio: 0286
 :page: 286
 

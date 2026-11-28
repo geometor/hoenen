@@ -3,7 +3,7 @@
 :death_year: 1948
 :death_label: 1948
 :lifespan: 1869 – 1948
-:excerpt: Role: German Neo-Scholastic Philosopher*
+:description: Professor of philosophy at Münster, Freiburg, and Munich, known for his studies on Aristotelian epistemology and critical realism.
 :folio: 0014
 :page: 14
 
