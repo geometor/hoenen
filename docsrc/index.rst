@@ -19,20 +19,9 @@ Peter Hoenen, S.J.
 Books in This Collection
 ------------------------
 
-.. container:: home-book-hero no-thumb
-
-   .. container:: home-book-body
-
-      .. rubric:: Primary Edition · 1954 (Analecta Gregoriana LXIII) · 7 Chapters & Appendix · 4 Tracks
-
-      **The Noetics of Geometry (De Noetica Geometriae: Origine Theoriae Cognitionis)** — Transcribed from **299 archival folio scans** of the 1954 Rome edition, uniting the complete Latin text, the first English translation, chapter summaries, and critical translation notes on necessity, exactitude, Hilbertian axiomatics, and extension as intelligible matter.
-
-      .. container:: home-actions
-
-         * :doc:`Open De Noetica Geometriae → <de_noetica_geometriae/index>`
-         * :doc:`Read the Preface → <de_noetica_geometriae/preface/index>`
-         * :doc:`Chapter I: Origin & Problematics → <de_noetica_geometriae/caput-1/index>`
-         * :doc:`Chapter V: On Axiomatics → <de_noetica_geometriae/caput-5/index>`
+.. card:: de_noetica_geometriae/index
+   :layout: hero
+   :highlights: the Preface <de_noetica_geometriae/preface/index>, Chapter I: Origin & Problematics <de_noetica_geometriae/caput-1/index>, Chapter V: On Axiomatics <de_noetica_geometriae/caput-5/index>
 
 Key Features
 ------------
