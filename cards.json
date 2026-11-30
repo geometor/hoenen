@@ -17,6 +17,7 @@
       "type": "article",
       "title": "Analecta Gregoriana",
       "url": "https://geometor.github.io/hoenen/about/analecta-gregorian.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Analecta Gregoriana is a scholarly monographic series published by the Pontifical Gregorian University (often through the Gregorian & Biblical Press).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -31,6 +32,7 @@
       "type": "article",
       "title": "About",
       "url": "https://geometor.github.io/hoenen/about/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "geometor.hoenen is a digital critical edition, multi-track parallel translation, and semantic epistemological apparatus dedicated to Peter Hoenen, S.J.’s (1880–1961) masterwork, De Noetica Geometriae: Origine Theoriae Cognitionis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -46,6 +48,7 @@
       "type": "article",
       "title": "PDF Parsing & Scan Processing Guide",
       "url": "https://geometor.github.io/hoenen/about/pdf-parsing-guide.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "This document details the exact methodology, tooling, and reproduction instructions used to convert raw PDF scans of Peter Hoenen’s De Noetica Geometriae (1954) into standardized, high-contrast, single-page images organized by chapter.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -60,6 +63,7 @@
       "type": "article",
       "title": "Petrus Hubertus Jacobus Hoenen, S. J.",
       "url": "https://geometor.github.io/hoenen/about/peter-hoenen.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Peter Hoenen (1880–1961) was a Dutch Jesuit priest (indicated by S. I. – Societas Iesu, or S.J. in English), philosopher, physicist, and academic.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -74,6 +78,7 @@
       "type": "article",
       "title": "Pontifical Gregorian University",
       "url": "https://geometor.github.io/hoenen/about/pontifical-gregorian-university.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "The Pontifical Gregorian University (Pontificia Universitate Gregoriana), often affectionately referred to as “the Greg,” is a prestigious ecclesiastical university located in Rome, Italy.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -88,6 +93,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/hoenen/changelog.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "added: Migrated folio-to-codex compilation from scripts/ into src/geometor/hoenen/assemble.py (backed by photon_platform.publish.folio_assemble), generated resources/de_noetica_geometriae/structure_map.json covering all 287 scans across…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -99,6 +105,7 @@
       "type": "section",
       "title": "Connect",
       "url": "https://geometor.github.io/hoenen/connect.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "GEOMETOR is an open-source research and publishing initiative by phi ARCHITECT exploring constructive geometry, the divine proportion, and historical mathematical treatises.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -113,6 +120,7 @@
       "type": "article",
       "title": "The Transcription Chronicle: An AI Agent’s First-Person Memoir",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/agent-chronicle.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Author: Antigravity (Google DeepMind Agentic Pair Programmer) Current Thread Model: Gemini 3.8 Flash High Project: De Noetica Geometriae: Origine Theoriae Cognitionis (Petrus Hoenen, S.J., 1954) Date: October 1, 2026 (Project Genesis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -127,10 +135,17 @@
       "type": "section",
       "title": "Appendix: On the Necessary Connections Between Existential Acts",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/appendix/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. “It is moved, therefore it is” (« Movetur ergo est »)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Appendix: On the Necessary Connections Between Existential Acts",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "appendix-en",
         "appendix-en-s1",
@@ -183,10 +198,17 @@
       "type": "la",
       "title": "Appendix: De Connexionibus Necessariis inter Actus Existentiales",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/appendix/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. « Movetur ergo est ».",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Appendix: De Connexionibus Necessariis inter Actus Existentiales",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "appendix-la",
         "appendix-la-s1",
@@ -206,10 +228,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Appendix: On the Necessary Connections Between Existential Acts",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/appendix/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Philological & Conceptual Analyses",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Appendix: On the Necessary Connections Between Existential Acts",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "appendix-notes"
       ]
@@ -220,10 +249,17 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Appendix: On the Necessary Connections Between Existential Acts",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/appendix/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "AI SUMMARY & ANALYSIS — Appendix: On the Necessary Connections Between Existential Acts",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "appendix-summary"
       ]
@@ -234,6 +270,7 @@
       "type": "section",
       "title": "Bibliography & Cited References (Bibliographia et Fontes)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/bibliography.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Comprehensive critical bibliography and apparatus of cited sources for Petrus Hoenen’s De Noetica Geometriae (1954), organized chronologically by death date with an alphabetical index.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -859,6 +896,7 @@
       "type": "section",
       "title": "CHAPTER I",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-1/caput-1-en-3.1.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. ON THE PROPER PLACE OF THIS INVESTIGATION IN PHILOSOPHY.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -873,10 +911,17 @@
       "type": "section",
       "title": "Chapter I: On the Origin of Geometric Knowledge and Its Problematics",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-1/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. ON THE PROPER PLACE OF THIS INVESTIGATION IN PHILOSOPHY.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Chapter I: On the Origin of Geometric Knowledge and Its Problematics",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-1-en",
         "caput-1-en-s1",
@@ -907,10 +952,17 @@
       "type": "la",
       "title": "Caput I: De Origine Cognitionis Geometricae et de Eius Problematica",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-1/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. DE LOCO PROPRIO HUIUS INQUISITIONIS IN PHILOSOPHIA.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Caput I: De Origine Cognitionis Geometricae et de Eius Problematica",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-1-la",
         "caput-1-la-s1",
@@ -927,10 +979,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Chapter 1: On the Origin of Geometric Knowledge and Its Problematics",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-1/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Translation Criteria and Apparatus Standards",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Chapter 1: On the Origin of Geometric Knowledge and Its Problematics",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-1-notes"
       ]
@@ -941,10 +1000,17 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Chapter 1: On the Origin of Geometric Knowledge and Its Problematics",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-1/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "AI SUMMARY & ANALYSIS — Chapter 1: On the Origin of Geometric Knowledge and Its Problematics",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-1-summary"
       ]
@@ -955,10 +1021,17 @@
       "type": "section",
       "title": "Chapter II: On the Problem of Necessity",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-2/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Preliminary Remarks.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Chapter II: On the Problem of Necessity",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-2-en",
         "caput-2-en-prelim",
@@ -1014,10 +1087,17 @@
       "type": "la",
       "title": "Caput II: De Problemate Necessitatis",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-2/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Animadversiones praeviae.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Caput II: De Problemate Necessitatis",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-2-la",
         "caput-2-la-prelim",
@@ -1056,10 +1136,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Chapter 2: On the Problem of Necessity",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-2/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Philological & Conceptual Analyses",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Chapter 2: On the Problem of Necessity",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-2-notes"
       ]
@@ -1070,10 +1157,17 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Chapter 2: On the Problem of Necessity",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-2/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "AI SUMMARY & ANALYSIS — Chapter 2: On the Problem of Necessity",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-2-summary"
       ]
@@ -1084,10 +1178,17 @@
       "type": "section",
       "title": "Chapter III: On the Problem of Exactitude (Part I: Indivisibles)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-3/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. ON THE FORMULATION OF THE PROBLEM.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Chapter III: On the Problem of Exactitude (Part I: Indivisibles)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-3-en",
         "caput-3-en-s1",
@@ -1133,10 +1234,17 @@
       "type": "la",
       "title": "Caput III: De Problemate Exactitudinis — Pars I",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-3/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. DE POSITIONE PROBLEMATIS.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Caput III: De Problemate Exactitudinis — Pars I",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-3-la",
         "caput-3-la-s1",
@@ -1171,10 +1279,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Chapter 3: On the Problem of Exactitude (Part I: On the Existence of Indivisibles)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-3/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Philological & Conceptual Analyses",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Chapter 3: On the Problem of Exactitude (Part I: On the Existence of Indivisibles)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-3-notes"
       ]
@@ -1185,10 +1300,17 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Chapter 3: On the Problem of Exactitude (Part I: On the Existence of Indivisibles)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-3/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "AI SUMMARY & ANALYSIS — Chapter 3: On the Problem of Exactitude (Part I: On the Existence of Indivisibles)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-3-summary"
       ]
@@ -1199,10 +1321,17 @@
       "type": "section",
       "title": "Chapter IV: On the Problem of Exactitude (Part II: Exact Figures and Relations)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-4/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Preliminary Remarks.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Chapter IV: On the Problem of Exactitude (Part II: Exact Figures and Relations)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-4-en",
         "caput-4-en-prelim",
@@ -1263,10 +1392,17 @@
       "type": "la",
       "title": "Caput IV: De Problemate Exactitudinis — Pars II",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-4/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Animadversiones praeviae.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Caput IV: De Problemate Exactitudinis — Pars II",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-4-la",
         "caput-4-la-prelim",
@@ -1296,10 +1432,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Chapter 4: On the Problem of Exactitude (Part II: On Exact Figures and Relations)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-4/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Philological & Conceptual Analyses",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Chapter 4: On the Problem of Exactitude (Part II: On Exact Figures and Relations)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-4-notes"
       ]
@@ -1310,10 +1453,17 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Chapter 4: On the Problem of Exactitude (Part II: On Exact Figures and Relations)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-4/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "AI SUMMARY & ANALYSIS — Chapter 4: On the Problem of Exactitude (Part II: On Exact Figures and Relations)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-4-summary"
       ]
@@ -1324,11 +1474,18 @@
       "type": "section",
       "title": "Chapter V: On Axiomatics",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. On the Axiomatic Method.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
       "image_alt": "Calibrated interactive diagram of Hilbert Theorem 6 linear order A, B, C, D, E, ..., K",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-5-en",
         "caput-5-en-s1",
@@ -1377,11 +1534,18 @@
       "type": "la",
       "title": "Caput V: De Axiomatica",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. De methodo axiomatica.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
       "image_alt": "Diagramma calibratum theorematis 6 Hilberti (A, B, C, D, E, ..., K)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-5-la",
         "caput-5-la-s1",
@@ -1418,11 +1582,18 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Chapter 5: On Axiomatics",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Philological & Conceptual Analyses",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
       "image_alt": "Calibrated interactive diagram of Hilbert Theorem 6 linear order A, B, C, D, E, ..., K",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-5-notes"
       ]
@@ -1433,11 +1604,18 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Chapter 5: On Axiomatics",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
       "image_alt": "Calibrated interactive diagram of Hilbert Theorem 6 linear order A, B, C, D, E, ..., K",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-5-summary"
       ]
@@ -1448,10 +1626,17 @@
       "type": "section",
       "title": "Chapter VI: On the Fundamental Subject of Geometry",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-6/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. Reiterated comparison of Euclidean and non-Euclidean geometry.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Chapter VI: On the Fundamental Subject of Geometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-6-en",
         "caput-6-en-s1",
@@ -1480,10 +1665,17 @@
       "type": "la",
       "title": "Caput VI: De Subiecto Fundamentali Geometriae",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-6/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. Iterata comparatio geometriae euclidicae et non-euclidicae.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Caput VI: De Subiecto Fundamentali Geometriae",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-6-la",
         "caput-6-la-s1",
@@ -1505,10 +1697,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Chapter 6: On the Fundamental Subject of Geometry",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-6/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Philological & Conceptual Analyses",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Chapter 6: On the Fundamental Subject of Geometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-6-notes"
       ]
@@ -1519,10 +1718,17 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Chapter 6: On the Fundamental Subject of Geometry",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-6/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "AI SUMMARY & ANALYSIS — Chapter 6: On the Fundamental Subject of Geometry",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-6-summary"
       ]
@@ -1533,10 +1739,17 @@
       "type": "section",
       "title": "Chapter VII: On Extension as Intelligible Matter",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-7/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. On the Construction of Geometric Figures",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Chapter VII: On Extension as Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-7-en",
         "caput-7-en-s1",
@@ -1562,10 +1775,17 @@
       "type": "la",
       "title": "Caput VII: De Extensione ut est Materia Intelligibilis",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-7/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "§ 1. De constructione figurarum geometricarum.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Caput VII: De Extensione ut est Materia Intelligibilis",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-7-la",
         "caput-7-la-s1",
@@ -1588,10 +1808,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Chapter 7: On Extension as Intelligible Matter",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-7/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Philological & Conceptual Analyses",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Chapter 7: On Extension as Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-7-notes"
       ]
@@ -1602,10 +1829,17 @@
       "type": "summary",
       "title": "AI SUMMARY & ANALYSIS — Chapter 7: On Extension as Intelligible Matter",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-7/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Executive Summary",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "AI SUMMARY & ANALYSIS — Chapter 7: On Extension as Intelligible Matter",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "caput-7-summary"
       ]
@@ -1616,10 +1850,17 @@
       "type": "section",
       "title": "Analytical Index",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/end-index/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Preface (Praefatio)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Analytical Index",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "end-index-en"
       ]
@@ -1630,10 +1871,17 @@
       "type": "la",
       "title": "Index Analyticus",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/end-index/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Caput I. - De origine cognitionis geometricae et de eius problematica",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Index Analyticus",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "end-index-la"
       ]
@@ -1644,10 +1892,17 @@
       "type": "notes",
       "title": "Notes — Analytical Index",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/end-index/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Source Witness: Index Analyticus, De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Apud Aedes Universitatis Gregorianae, 1954), pp. 289–293 (folios 0289–0293).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Notes — Analytical Index",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "end-index-notes"
       ]
@@ -1658,10 +1913,17 @@
       "type": "summary",
       "title": "Summary — Analytical Index",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/end-index/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "The Index Analyticus (pp. 289–293, folios 0289–0293) provides Father Hoenen’s complete structural syllabus across the Preface, Chapters I–VII, and the Appendix, indexing all 135 numbered sections and subsections with direct cross-links to…",
       "description_source": "summary",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Summary — Analytical Index",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "end-index-summary"
       ]
@@ -1672,6 +1934,7 @@
       "type": "section",
       "title": "Technical Glossary",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/glossary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Comprehensive technical glossary of 99 Greek, Scholastic Latin, German, and French philosophical and mathematical terms in Petrus Hoenen’s De Noetica Geometriae (1954).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1789,7 +2052,7 @@
       "title": "The Noetics of Geometry",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/",
       "subtitle": "De Noetica Geometriae — Origine Theoriae Cognitionis (1954)",
-      "kicker": "Primary Edition · 1954 (Analecta Gregoriana LXIII) · 7 Chapters & Appendix · 4 Tracks",
+      "kicker": "GEOMETOR • hoenen",
       "hero_kicker": "Primary Edition · 1954 (Analecta Gregoriana LXIII) · 7 Chapters & Appendix · 4 Tracks",
       "description": "Transcribed from 299 archival folio scans of the 1954 Rome edition, uniting the complete Latin text, the first English translation, chapter summaries.",
       "description_source": "meta",
@@ -1801,7 +2064,11 @@
         "year": "1954",
         "year_sort": 1954,
         "year_display": "1954",
-        "series": "Analecta Gregoriana, VOL. LXIII, Series Facultatis Philosophicae, Sectio A (n. 5)"
+        "series": "Analecta Gregoriana, VOL. LXIII, Series Facultatis Philosophicae, Sectio A (n. 5)",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "bib": {
         "publisher": "Apud Aedes Universitatis Gregorianae",
@@ -1820,6 +2087,7 @@
       "type": "person",
       "title": "Albert the Great, St., O.P.",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/albertus.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Dominican friar, bishop, and teacher of Thomas Aquinas whose commentaries on Aristotle’s Organon and Mathematics shaped medieval scholastic epistemology.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1840,6 +2108,7 @@
       "type": "person",
       "title": "Alexander of Aphrodisias",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/alexander.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Foremost ancient Greek commentator on Aristotle, known in antiquity and the Middle Ages simply as ‘The Commentator’ before Averroes.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1860,6 +2129,7 @@
       "type": "person",
       "title": "José Alvarez Laso, C.M.F.",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/alvarez-laso.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Claretian scholar who authored a doctoral study under Hoenen on the philosophy of mathematics in St. Thomas Aquinas.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1880,6 +2150,7 @@
       "type": "person",
       "title": "Ugo Amaldi",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/amaldi.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor of mathematics in Rome and collaborator of Federigo Enriques on the foundations of elementary geometry and continuous transformation groups.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1900,6 +2171,7 @@
       "type": "person",
       "title": "St. Thomas Aquinas, O.P.",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/aquinas.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Dominican friar and Doctor of the Church whose synthesis of Aristotelian noetics—abstraction from phantasms, intelligible matter, and judgment by resolution to sensory principles—forms the central framework of Hoenen’s treatise.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1922,6 +2194,7 @@
       "type": "person",
       "title": "Aristotle",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/aristotle.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of the Peripatetic school whose theory of demonstrative science (Analytica Posteriora), abstraction (τὰ ἐξ ἀφαιρέσεως), and intelligible matter (ὕλη νοητή) originates Father Hoenen’s classical geometric epistemology.",
       "description_source": "summary",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1942,6 +2215,7 @@
       "type": "person",
       "title": "Clemens Baeumker",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/baeumker.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "German Neo-Scholastic historian of philosophy whose authoritative study on the problem of matter in Greek philosophy is cited by Hoenen on Plato and Aristotle.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1962,6 +2236,7 @@
       "type": "person",
       "title": "Oskar Becker",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/becker.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "German philosopher and student of Husserl who wrote extensively on the phenomenological foundations of geometry and Eudoxian proportion theory.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -1982,6 +2257,7 @@
       "type": "person",
       "title": "Eugenio Beltrami",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/beltrami.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Pioneer of differential geometry who constructed the first concrete Euclidean models (pseudosphere) proving the relative consistency of non-Euclidean geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2002,6 +2278,7 @@
       "type": "person",
       "title": "George Berkeley",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/berkeley.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Bishop of Cloyne whose critique of abstract ideas and theory of sensory minima (minimum visibile) prepared Hume’s radical empiricism.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2022,6 +2299,7 @@
       "type": "person",
       "title": "Anicius Manlius Severinus Boethius",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/boethius.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Late antique philosopher whose treatise De Trinitate occasioned Thomas Aquinas’s celebrated commentary on the division and methods of the speculative sciences.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2042,6 +2320,7 @@
       "type": "person",
       "title": "Hermann Bonitz",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/bonitz.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Cited in Hoenen’s Appendix on the Aristotelian ontology of mathematicals and existential act.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2056,6 +2335,7 @@
       "type": "person",
       "title": "Luitzen Egbertus Jan Brouwer",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/brouwer.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Topologist and philosopher of mathematics who founded mathematical intuitionism, grounding mathematics in the primordial intuition of time rather than formalist axioms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2076,6 +2356,7 @@
       "type": "person",
       "title": "Léon Brunschvicg",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/brunschvicg.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Co-founder of the Revue de Métaphysique et de Morale whose historical-critical study of mathematical philosophy is frequently examined by Hoenen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2096,6 +2377,7 @@
       "type": "person",
       "title": "John Burnet",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/burnet.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor of Greek at St Andrews whose editions of Plato and histories of early Greek philosophy shaped twentieth-century scholarship on Platonic hypotheses.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2116,6 +2398,7 @@
       "type": "person",
       "title": "Thomas de Vio Cajetan, Cardinal, O.P.",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/cajetan.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Master General of the Dominicans and classic commentator on the Summa Theologiae, who systematized the distinction between abstractio formalis and abstractio totalis.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2136,6 +2419,7 @@
       "type": "person",
       "title": "Georg Cantor",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/cantor.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Examined in Caput III in connection with set-theoretic definitions of the continuum and point-sets.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2150,6 +2434,7 @@
       "type": "person",
       "title": "Henri Carteron",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/carteron.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Editor and translator of the Budé edition of Aristotle’s Physics and author of a study on Aristotle’s concept of force and motion.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2170,6 +2455,7 @@
       "type": "person",
       "title": "Wilhelm von Christ",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/christ.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Editor of the Teubner critical edition of Aristotle’s Metaphysics.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2190,6 +2476,7 @@
       "type": "person",
       "title": "Louis Couturat",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/couturat.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Champion of symbolic logic and Russellian logicism in France, editor of Leibniz’s unpublished logical manuscripts, and critic of Kantian mathematical intuition.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2210,6 +2497,7 @@
       "type": "person",
       "title": "René Descartes",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/descartes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of analytic geometry and modern rationalism; Hoenen critically examines both his coordinate reduction of extension and the intuitive nature of his Cogito ergo sum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2230,6 +2518,7 @@
       "type": "person",
       "title": "Albert Einstein",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/einstein.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Creator of special and general relativity; his 1921 lecture ‘Geometrie und Erfahrung’ famously distinguished purely axiomatic geometry from practical physical geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2250,6 +2539,7 @@
       "type": "person",
       "title": "Federigo Enriques",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/enriques.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Leader of the Italian school of algebraic geometry and editor of Questioni riguardanti le matematiche elementari, who analyzed the psychological and sensory origins of geometric concepts.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2270,6 +2560,7 @@
       "type": "person",
       "title": "Euclid of Alexandria",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/euclid.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Author of the Elements, whose tripartite division of first principles into Definitions (ὅροι), Postulates (αἰτήματα), and Common Notions (κοιναὶ ἔννοιαι) embodies the Aristotelian demonstrative ideal.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2292,6 +2583,7 @@
       "type": "person",
       "title": "Eudoxus of Cnidus",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/eudoxus.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "In Caput I, Hoenen points to Eudoxus’s theory of proportions (Elements Book V) as the decisive classical proof that continuous geometric magnitude cannot be reduced to discrete arithmetic.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2306,6 +2598,7 @@
       "type": "person",
       "title": "Hans Freudenthal",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/freudenthal.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Topologist and historian of mathematics who engaged directly with Hoenen in Gregorianum on the roles of intuition and abstraction in the foundations of geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2326,6 +2619,7 @@
       "type": "person",
       "title": "Carl Friedrich Gauss",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/gauss.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Developed the intrinsic differential geometry of curved surfaces and privately discovered non-Euclidean geometry, questioning the a priori necessity of Euclidean space.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2346,6 +2640,7 @@
       "type": "person",
       "title": "Joseph Geyser",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/geyser.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor of philosophy at Münster, Freiburg, and Munich, known for his studies on Aristotelian epistemology and critical realism.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2366,6 +2661,7 @@
       "type": "person",
       "title": "Étienne Gilson",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/gilson.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Leading twentieth-century historian of medieval philosophy and proponent of existential Thomism, whose works on being, essence, and existential judgment Hoenen discusses in the Appendix.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2386,6 +2682,7 @@
       "type": "person",
       "title": "Ferdinand Gonseth",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/gonseth.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor at ETH Zürich who characterized mathematical objects as idealized ‘schematic physics’ (physique de l’objet quelconque) abstracted from experimental reality.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2406,6 +2703,7 @@
       "type": "person",
       "title": "Jacques Hadamard",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hadamard.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Leading French analyst and geometer who investigated the psychology of mathematical invention and directed the mathematical volume of the Encyclopédie Française.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2426,6 +2724,7 @@
       "type": "person",
       "title": "Octave Hamelin",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hamelin.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "French idealist philosopher and historian of ancient philosophy whose posthumous lectures on the system of Aristotle are cited by Hoenen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2446,6 +2745,7 @@
       "type": "person",
       "title": "Godfrey Harold Hardy",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hardy.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Leading Cambridge analyst and number theorist whose 1929 essay ‘Mathematical Proof’ defended genuine intellectual insight against purely formalist symbol-games.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2466,6 +2766,7 @@
       "type": "person",
       "title": "Helmut Hasse",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hasse.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Algebraist and number theorist who co-authored with Heinrich Scholz a celebrated treatise on the foundational crisis of Greek mathematics triggered by incommensurability.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2486,6 +2787,7 @@
       "type": "person",
       "title": "Felix Hausdorff",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hausdorff.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Creator of the theory of topological and metric spaces (Hausdorff spaces) and author of philosophical essays on the problem of physical and geometric space.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2506,6 +2808,7 @@
       "type": "person",
       "title": "Sir Thomas Little Heath",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/heath.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Foremost English translator and commentator of Euclid, Archimedes, and Apollonius, whose monumental commentary on Euclid’s Elements is a primary source for Hoenen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2526,6 +2829,7 @@
       "type": "person",
       "title": "Georg Wilhelm Friedrich Hegel",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hegel.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Architect of absolute idealism whose remarks on Euclid’s definitions and postulates in the Wissenschaft der Logik are examined by Hoenen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2546,6 +2850,7 @@
       "type": "person",
       "title": "Hermann von Helmholtz",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/helmholtz.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Investigated the physiological optics of spatial perception and characterized physical geometry through the free mobility of rigid bodies (Riemann-Helmholtz space problem).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2566,6 +2871,7 @@
       "type": "person",
       "title": "Gerhard Hessenberg",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hessenberg.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Geometer and foundational theorist known for his work on projective geometry (Desargues’s and Pascal’s theorems) and philosophical critique of mathematical axiomatics.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2586,6 +2892,7 @@
       "type": "person",
       "title": "David Hilbert",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hilbert.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Author of Grundlagen der Geometrie (1899), which replaced intuitive definitions with implicit axiomatic characterization of incidence, order, congruence, parallels, and continuity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2608,6 +2915,7 @@
       "type": "person",
       "title": "Otto Hölder",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hoelder.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Group theorist and analyst who authored a major philosophical treatise on the mathematical method, axiomatic deduction, and genetic construction.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2628,6 +2936,7 @@
       "type": "person",
       "title": "Petrus Hubertus Jacobus Hoenen, S.J.",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hoenen.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor of Cosmology and Philosophy of Mathematics at the Pontifical Gregorian University in Rome; author of De Noetica Geometriae and La théorie du jugement d’après St. Thomas d’Aquin.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2650,6 +2959,7 @@
       "type": "person",
       "title": "David Hume",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/hume.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Radical empiricist who attacked the exactness of Euclidean geometry in the Treatise by reducing space to discrete sensory minima (minimum visibile) incapable of infinite divisibility.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2670,6 +2980,7 @@
       "type": "section",
       "title": "Biographical Register of Persons",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/",
+      "kicker": "GEOMETOR • hoenen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Biographical Register of Persons",
@@ -2687,6 +2998,7 @@
       "type": "person",
       "title": "Immanuel Kant",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/kant.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Characterized geometric propositions as synthetic a priori judgments grounded in pure intuition of space as an a priori form of sensibility—a doctrine Hoenen contrasts with Aristotelian abstraction from sensible phantasms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2707,6 +3019,7 @@
       "type": "person",
       "title": "Wilhelm Killing",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/killing.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Co-discoverer of Lie algebras (Killing form) and professor at Münster who wrote a comprehensive two-volume treatise on the foundations of Euclidean and non-Euclidean geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2727,6 +3040,7 @@
       "type": "person",
       "title": "Felix Klein",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/klein.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Author of the Erlangen Program classifying geometries by transformation groups, and originator of the philosophical distinction between Approximationsmathematik (empirical perception bounded by a threshold) and Präzisionsmathematik…",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2749,6 +3063,7 @@
       "type": "person",
       "title": "Gottfried Wilhelm Leibniz",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/leibniz.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Co-inventor of the infinitesimal calculus and pioneer of symbolic logic (characteristica universalis) and analysis situs, who sought to reduce all mathematical truths to identities demonstrable via definitions.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2769,6 +3084,7 @@
       "type": "person",
       "title": "John Locke",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/locke.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Author of An Essay Concerning Human Understanding, whose conceptualist account of abstract general ideas was critiqued by Berkeley, Hume, and Leibniz.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2789,6 +3105,7 @@
       "type": "person",
       "title": "Bernard Lonergan, S.J.",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/lonergan.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Studied under Hoenen at the Gregorian University; his Verbum articles (1946–1949) and Insight (1957) developed Hoenen’s discovery of Aquinas’s doctrine of intellectual insight into phantasms.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2809,6 +3126,7 @@
       "type": "person",
       "title": "Anneliese Maier",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/maier.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Archival scholar at the Vatican Library whose groundbreaking studies illuminated fourteenth-century Scholastic natural philosophy and mathematics.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2829,6 +3147,7 @@
       "type": "person",
       "title": "Désiré-Joseph Cardinal Mercier",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/mercier.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of the Higher Institute of Philosophy at Louvain; Hoenen critiques Mercier’s purely conceptualist (‘analytic’) interpretation of necessary judgments.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2849,6 +3168,7 @@
       "type": "person",
       "title": "Émile Meyerson",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/meyerson.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Analyzed the actual progression of scientific and mathematical thought (le cheminement de la pensée) as a tension between rational identification and the resistance of the real.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2869,6 +3189,7 @@
       "type": "person",
       "title": "John Stuart Mill",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/mill.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Argued in A System of Logic that geometric definitions describe non-existent idealizations and that axioms are merely inductive generalizations from sensory experience.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2889,6 +3210,7 @@
       "type": "person",
       "title": "August Ferdinand Möbius",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/moebius.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Pioneer of projective geometry and topology; discovered the non-orientable one-sided surface (folium Moebii / Möbius strip), which Hoenen analyzes in detail in Caput III.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2909,6 +3231,7 @@
       "type": "person",
       "title": "Sir Isaac Newton",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/newton.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Author of the Principia Mathematica and co-founder of the calculus (method of fluxions); defended absolute space and time and the kinematic generation of geometric magnitudes.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2929,6 +3252,7 @@
       "type": "person",
       "title": "Parmenides of Elea",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/parmenides.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of the Eleatic school who affirmed the unity and immutability of Being and denied the reality of motion and division.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2946,6 +3270,7 @@
       "type": "person",
       "title": "Moritz Pasch",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/pasch.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Pioneered the rigorous axiomatization of projective and order geometry (Pasch’s Axiom), insisting that geometric deduction must proceed independently of intuitive diagrams once nuclear axioms (Kern-Sätze) are abstracted from experience.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2968,6 +3293,7 @@
       "type": "person",
       "title": "Giuseppe Peano",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/peano.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Formulated the Peano axioms for arithmetic, symbolic mathematical logic, and the space-filling Peano curve (1890) challenging naive intuitions of dimension.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -2988,6 +3314,7 @@
       "type": "person",
       "title": "John Philoponus",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/philoponus.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Late antique commentator on Aristotle’s Physics and Posterior Analytics who developed the theory of three-dimensional spatial extension (διάστημα) and impetus.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3008,6 +3335,7 @@
       "type": "person",
       "title": "Plato",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/plato.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of the Athenian Academy; his Divided Line (Republic VI) assigned mathematical objects to discursive understanding (διάνοια) proceeding from hypotheses with the aid of visible diagrams.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3030,6 +3358,7 @@
       "type": "person",
       "title": "Henri Poincaré",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/poincare.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Universal mathematician and creator of algebraic topology (analysis situs) who argued that geometric axioms are neither synthetic a priori judgments nor experimental facts, but conventions (disguised definitions) guided by experience.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3052,6 +3381,7 @@
       "type": "person",
       "title": "Proclus Lycius Diadochus",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/proclus.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Head of the Athenian Neoplatonic Academy whose Commentary on Book I of Euclid’s Elements is the primary ancient source on the history and philosophy of Greek geometry and imagination (φαντασία) as passive intellect.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3074,6 +3404,7 @@
       "type": "person",
       "title": "Protagoras of Abdera",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/protagoras.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Sophist who argued against geometers that sensible circles and rulers touch at more than a single indivisible point (reported by Aristotle, Metaphysics III 2, 997b35).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3094,6 +3425,7 @@
       "type": "person",
       "title": "Pythagoras of Samos",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/pythagoras.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of the Pythagorean brotherhood, which discovered the mathematical ratios of musical harmony, the Pythagorean theorem, and the incommensurability of the diagonal with the side.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3114,6 +3446,7 @@
       "type": "person",
       "title": "Hans Reichenbach",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/reichenbach.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of the Berlin Circle who analyzed relativistic spacetime geometry via ‘coordinative definitions’ (Zuordnungsdefinitionen) and critiqued geometric visualization.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3134,6 +3467,7 @@
       "type": "person",
       "title": "Alois Riehl",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/riehl.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Representative of critical realism within Neo-Kantianism whose essays on logic and epistemology are cited by Hoenen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3154,6 +3488,7 @@
       "type": "person",
       "title": "Sir William David Ross",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/ross.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Provost of Oriel College, Oxford, and general editor of the Oxford Translation of Aristotle; his critical editions and commentaries on Aristotle’s Metaphysics, Physics, and Analytics are frequently cited by Hoenen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3174,6 +3509,7 @@
       "type": "person",
       "title": "Bertrand Russell",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/russell.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Co-author of Principia Mathematica and leading proponent of logicism, who defined pure mathematics as the class of all formal implications ‘p implies q’ containing only logical constants and variables.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3196,6 +3532,7 @@
       "type": "person",
       "title": "Heinrich Scholz",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/scholz.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Founder of the Münster school of mathematical logic; co-authored with Helmut Hasse the study on the foundational crisis of Greek mathematics.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3216,6 +3553,7 @@
       "type": "person",
       "title": "Simplicius of Cilicia",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/simplicius.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Student of Ammonius and Damascius whose encyclopedic commentaries on Aristotle’s Physics and De Caelo preserve crucial fragments of Eudemus, Hippocrates of Chios, and ancient geometry.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3236,6 +3574,7 @@
       "type": "person",
       "title": "Gerhard Stammler",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/stammler.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Neo-Kantian philosopher at Halle who analyzed the history of the number concept since Gauss and the logical theory of concepts, judgments, and inferences.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3256,6 +3595,7 @@
       "type": "person",
       "title": "Eduard Study",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/study.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Differential and algebraic geometer at Bonn who defended scientific realism in geometry against positivism and conventionalism.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3276,6 +3616,7 @@
       "type": "person",
       "title": "Alfred Edward Taylor",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/taylor.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor of Moral Philosophy at St Andrews and Edinburgh, renowned for his commentary on Plato’s Timaeus and comprehensive study of Plato’s dialogues.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3296,6 +3637,7 @@
       "type": "person",
       "title": "Theaetetus of Athens",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/theaetetus.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Associate of Plato’s Academy who classified quadratic irrationals (Euclid, Elements Book X) and completed the construction of the five regular polyhedra (Book XIII).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3316,6 +3658,7 @@
       "type": "person",
       "title": "Themistius",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/themistius.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Composed lucid paraphrases of Aristotle’s Posterior Analytics, Physics, and De Anima that were widely studied by Arabic and Latin Scholastics.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3336,6 +3679,7 @@
       "type": "person",
       "title": "Friedrich Adolf Trendelenburg",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/trendelenburg.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Leader of the nineteenth-century Aristotelian revival in Germany, editor of De Anima, and critic of Hegelian dialectic and Kantian subjectivity.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3356,6 +3700,7 @@
       "type": "person",
       "title": "Charles-Jean de la Vallée Poussin",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/vallee-poussin.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor at Louvain who proved the Prime Number Theorem independently of Hadamard and authored the classic Cours d’Analyse Infinitésimale.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3376,6 +3721,7 @@
       "type": "person",
       "title": "Aurel Voss",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/voss.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Differential geometer at Munich who authored influential philosophical surveys on the nature of mathematical knowledge.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3396,6 +3742,7 @@
       "type": "person",
       "title": "Theodor Waitz",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/waitz.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Edited the standard nineteenth-century critical Greek edition and Latin commentary of Aristotle’s Organon.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3416,6 +3763,7 @@
       "type": "person",
       "title": "Heinrich Martin Weber",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/weber.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Algebraist and co-editor with Josef Wellstein of the Enzyklopädie der Elementarmathematik.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3436,6 +3784,7 @@
       "type": "person",
       "title": "Josef Wellstein",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/wellstein.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Professor at Strasbourg and co-author with Heinrich Weber of the Enzyklopädie der Elementarmathematik, whose chapters on the foundations of geometry are extensively analyzed by Hoenen.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3456,6 +3805,7 @@
       "type": "person",
       "title": "Hermann Weyl",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/weyl.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Student of Hilbert who contributed fundamentally to group representations, differential geometry, gauge theory, and the philosophy of the mathematical continuum.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3476,6 +3826,7 @@
       "type": "person",
       "title": "Alfred North Whitehead",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/people/whitehead.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Co-author with Bertrand Russell of Principia Mathematica and creator of the method of extensive abstraction for deriving geometric points and instants from overlapping physical events.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3496,10 +3847,17 @@
       "type": "section",
       "title": "Preface",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/preface/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "This work deals with the “noetics of geometry,” that is, that branch of philosophical noetics whose proper object is the cognitive nature of the human mind insofar as it constructs geometric science.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "preface-en",
         "preface-en-fn1",
@@ -3512,10 +3870,17 @@
       "type": "la",
       "title": "Praefatio",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/preface/la.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Hoc opus agit de « noetica geometriae », i. e. de ea scientiae philosophicae noeticae parte, cuius obiectum est natura cognoscitiva mentis humanae in quantum haec scientiam geometricam construit.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Praefatio",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "preface-la"
       ]
@@ -3526,10 +3891,17 @@
       "type": "notes",
       "title": "TRANSLATION NOTES — Preface",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/preface/notes.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "1. Translation Criteria and Apparatus Standards",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "TRANSLATION NOTES — Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "preface-notes"
       ]
@@ -3540,6 +3912,7 @@
       "type": "section",
       "title": "PREFACE",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/preface/preface-en-3.1.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "This work deals with the “noetics of geometry,” that is, with that part of philosophical noetic science whose object is the cognitive nature of the human mind insofar as it constructs geometric science.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3554,10 +3927,17 @@
       "type": "summary",
       "title": "Summary — Preface",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/preface/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "In his 1953 Rome Preface marking the fourth centenary of the Pontifical Gregorian University, Hoenen outlines the scope of geometric noetics, explains why no complete finite axiom list can exhaust deductive science, and motivates the…",
       "description_source": "summary",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Summary — Preface",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "preface-summary"
       ]
@@ -3568,6 +3948,7 @@
       "type": "section",
       "title": "Scan Inventory & Rescan Manifest",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/scan-inventory.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Total Book Pages Processed: 287",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3582,10 +3963,17 @@
       "type": "summary",
       "title": "Summary — The Noetics of Geometry (1954)",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/summary.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Father Petrus H. J. Hoenen, S.J.’s De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Gregorian University Press, 1954) investigates how the human intellect attains universal, necessary, and exact geometric knowledge from sensible…",
       "description_source": "summary",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Summary — The Noetics of Geometry (1954)",
+      "facets": {
+        "languages": [
+          "English",
+          "Latin"
+        ]
+      },
       "labels": [
         "de-noetica-geometriae-summary"
       ]
@@ -3597,12 +3985,17 @@
       "title": "De Noetica Geometriae",
       "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/title-la.html",
       "subtitle": "Origine Theoriae Cognitionis (1954)",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Latin · English · Notes",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "De Noetica Geometriae",
       "facets": {
-        "author": "Petrus Hubertus Jacobus Hoenen, S. J."
+        "author": "Petrus Hubertus Jacobus Hoenen, S. J.",
+        "languages": [
+          "English",
+          "Latin"
+        ]
       },
       "labels": [
         "de-noetica-geometriae-title-la",
@@ -3616,6 +4009,7 @@
       "type": "project",
       "title": "Peter Hoenen, S.J.",
       "url": "https://geometor.github.io/hoenen/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Fr. Peter Hoenen, S.J. (1880–1961)—trained in theoretical physics under H. A. Lorentz before holding the chair of natural philosophy at Rome’s Pontifical Gregorian University—confronted the modern crisis of formalism and non-Euclidean…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3631,6 +4025,7 @@
       "type": "log",
       "title": "Complete Bilingual Book Codex of Peter Hoenen’s De Noetica Geometriae",
       "url": "https://geometor.github.io/hoenen/log/26.302-183500/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Completed the 299-page Latin transcription, English translation, and de-paginated 2-track Book Codex of Peter Hoenen S.J.’s De Noetica Geometriae: Origine Theoriae Cognitionis (1954).",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3656,6 +4051,7 @@
       "type": "log",
       "title": "Auditable Folio Assembly Pipeline & Universal Summaries (v0.2.0)",
       "url": "https://geometor.github.io/hoenen/log/26.334-034300/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "geometor-hoenen v0.2.0 converges De Noetica Geometriae (1954) onto the standardized photon-platform/publish v0.7.0 auditable folio pipeline under src/geometor/hoenen/assemble.py with complete 287-folio traceability, universal summaries…",
       "description_source": "summary",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3676,6 +4072,7 @@
       "type": "article",
       "title": "Log",
       "url": "https://geometor.github.io/hoenen/log/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Chronological transcription, translation, and compilation log for geometor.hoenen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3687,6 +4084,7 @@
       "type": "article",
       "title": "geometor.hoenen.assemble",
       "url": "https://geometor.github.io/hoenen/modules/api/geometor/hoenen/assemble/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Hoenen.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3698,6 +4096,7 @@
       "type": "article",
       "title": "geometor.hoenen.cli",
       "url": "https://geometor.github.io/hoenen/modules/api/geometor/hoenen/cli/",
+      "kicker": "GEOMETOR • hoenen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "geometor.hoenen.cli"
@@ -3708,6 +4107,7 @@
       "type": "article",
       "title": "geometor.hoenen.extract",
       "url": "https://geometor.github.io/hoenen/modules/api/geometor/hoenen/extract/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "extract_text(image_path) → str",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3719,6 +4119,7 @@
       "type": "article",
       "title": "geometor.hoenen.format_md",
       "url": "https://geometor.github.io/hoenen/modules/api/geometor/hoenen/format_md/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "format_section(section_name)",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3730,6 +4131,7 @@
       "type": "article",
       "title": "geometor.hoenen.split_scans",
       "url": "https://geometor.github.io/hoenen/modules/api/geometor/hoenen/split_scans/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "geometor.hoenen.split_scans Processes raw scan PDFs into individual, contrast-enhanced grayscale page images organized into chapter folders, preserving original scans and reporting status.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3741,6 +4143,7 @@
       "type": "article",
       "title": "geometor.hoenen.translate",
       "url": "https://geometor.github.io/hoenen/modules/api/geometor/hoenen/translate/",
+      "kicker": "GEOMETOR • hoenen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "geometor.hoenen.translate"
@@ -3751,6 +4154,7 @@
       "type": "article",
       "title": "API Reference",
       "url": "https://geometor.github.io/hoenen/modules/api/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "This page contains auto-generated API reference documentation 1.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3762,6 +4166,7 @@
       "type": "article",
       "title": "Modules",
       "url": "https://geometor.github.io/hoenen/modules/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "geometor.hoenen package.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3773,6 +4178,7 @@
       "type": "source_record",
       "title": "De Noetica Geometriae: Origine Theoriae Cognitionis (1954)",
       "url": "https://geometor.github.io/hoenen/sources/hoenen-1954-gregorian.html",
+      "kicker": "GEOMETOR • hoenen",
       "description": "217 pp. across 12 chapter/appendix flatbed scan PDFs of Analecta Gregoriana Vol. 64.",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
@@ -3798,6 +4204,7 @@
       "type": "article",
       "title": "Sources",
       "url": "https://geometor.github.io/hoenen/sources/",
+      "kicker": "GEOMETOR • hoenen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Sources",
@@ -3811,6 +4218,7 @@
       "type": "article",
       "title": "Todos",
       "url": "https://geometor.github.io/hoenen/todos/",
+      "kicker": "GEOMETOR • hoenen",
       "description_source": "empty",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Todos"
@@ -3821,6 +4229,7 @@
       "type": "section",
       "title": "Usage",
       "url": "https://geometor.github.io/hoenen/usage/",
+      "kicker": "GEOMETOR • hoenen",
       "description": "This archive is built with PHOTON Publish as an interconnected semantic book codex.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
