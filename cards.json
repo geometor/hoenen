@@ -94,7 +94,7 @@
       "title": "changelog",
       "url": "https://geometor.github.io/hoenen/changelog.html",
       "kicker": "GEOMETOR • hoenen",
-      "description": "added: Migrated folio-to-codex compilation from scripts/ into src/geometor/hoenen/assemble.py (backed by photon_platform.publish.folio_assemble), generated resources/de_noetica_geometriae/structure_map.json covering all 287 scans across…",
+      "description": "changed: Adopted photon-platform/publish v0.9.0–v0.10.0 across src/geometor/hoenen/assemble.py and docsrc/de_noetica_geometriae/: replaced the superseded 0172.g1.png diagram bitmap in docsrc/ with the calibrated .euclid-graphic vector…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "changelog"
@@ -4064,6 +4064,21 @@
           "folio-audit",
           "release"
         ]
+      }
+    },
+    "log/26.334-084500/index": {
+      "id": "log/26.334-084500/index",
+      "docname": "log/26.334-084500/index",
+      "type": "log",
+      "title": "Release v0.2.1 — Vector-First Graphic Curation",
+      "url": "https://geometor.github.io/hoenen/log/26.334-084500/",
+      "kicker": "GEOMETOR • hoenen",
+      "description": "Adopted photon-platform/publish v0.9.0 vector-first graphic curation in src/geometor/hoenen/assemble.py and resources/de_noetica_geometriae/05_caput_5/0172.json (publish_png: false). Replaced the routine linear schematic bitmap…",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
+      "image_alt": "Release v0.2.1 — Vector-First Graphic Curation",
+      "facets": {
+        "date": "2026-11-30 08:45:00"
       }
     },
     "log/index": {
