@@ -93,7 +93,9 @@
             ]
           }
         }
-      }
+      },
+      "type": "diagram",
+      "publish_png": false
     }
   ]
 }
