@@ -126,3 +126,37 @@ Rather than settling for bare literalisms ("exercised act"), we retain the Latin
 - *Gregorianum Articles*: Hoenen refers to his earlier series of articles in *Gregorianum* (Vol. 20, 1939; Vol. 34, 1953), which formed the basis of Chapters I–IV and the Appendix.
 - *Hans Freudenthal Debate*: Footnote 1 references the debate between Hoenen and Dutch mathematician Hans Freudenthal in *Gregorianum* (1951), centering on whether intuition can be eliminated from geometric axiomatics.
 - *Citations of Hoenen's Epistemological Works*: Footnote 2 references Hoenen's *Théorie du jugement* (French, 1946; 2nd ed. 1953) and its English translation *Reality and Judgment according to St. Thomas* (1952), cited throughout the treatise as *Th. d. J.* and *R. a J.* respectively.
+
+----
+
+.. BEGIN_FOLIO_PROVENANCE
+
+Folio Audit Trail & Scholarly Provenance
+----------------------------------------
+
+Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
+
+.. list-table:: Primary-Source Folio Traceability
+   :header-rows: 1
+   :widths: 14 14 14 58
+
+   * - Folio
+     - Printed Page
+     - Signature
+     - Source Witness & Decision Log (GitHub)
+   * - ``0005``
+     - 5
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/00_preface/0005.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/00_preface/0005.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/00_preface/0005.notes.rst>`_
+   * - ``0006``
+     - 6
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/00_preface/0006.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/00_preface/0006.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/00_preface/0006.notes.rst>`_
+   * - ``0007``
+     - 7
+     - —
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/00_preface/0007.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/00_preface/0007.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/00_preface/0007.notes.rst>`_
+
+* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_noetica_geometriae/preface <https://github.com/geometor/hoenen/blob/main/docsrc/de_noetica_geometriae/preface>`_.
+
+.. END_FOLIO_PROVENANCE

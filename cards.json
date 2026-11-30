@@ -88,7 +88,7 @@
       "type": "article",
       "title": "changelog",
       "url": "https://geometor.github.io/hoenen/changelog.html",
-      "description": "Ensure canonical GEOMETOR logo.png and favicon.ico brand assets are provisioned in docsrc/_static/ and rendered in site headers and browser tabs.",
+      "description": "added: Migrated folio-to-codex compilation from scripts/ into src/geometor/hoenen/assemble.py (backed by photon_platform.publish.folio_assemble), generated resources/de_noetica_geometriae/structure_map.json covering all 287 scans across…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "changelog"
@@ -1636,6 +1636,34 @@
       "image_alt": "Index Analyticus",
       "labels": [
         "end-index-la"
+      ]
+    },
+    "de_noetica_geometriae/end-index/notes": {
+      "id": "de_noetica_geometriae/end-index/notes",
+      "docname": "de_noetica_geometriae/end-index/notes",
+      "type": "notes",
+      "title": "Notes — Analytical Index",
+      "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/end-index/notes.html",
+      "description": "Source Witness: Index Analyticus, De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Apud Aedes Universitatis Gregorianae, 1954), pp. 289–293 (folios 0289–0293).",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
+      "image_alt": "Notes — Analytical Index",
+      "labels": [
+        "end-index-notes"
+      ]
+    },
+    "de_noetica_geometriae/end-index/summary": {
+      "id": "de_noetica_geometriae/end-index/summary",
+      "docname": "de_noetica_geometriae/end-index/summary",
+      "type": "summary",
+      "title": "Summary — Analytical Index",
+      "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/end-index/summary.html",
+      "description": "The Index Analyticus (pp. 289–293, folios 0289–0293) provides Father Hoenen’s complete structural syllabus across the Preface, Chapters I–VII, and the Appendix, indexing all 135 numbered sections and subsections with direct cross-links to…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
+      "image_alt": "Summary — Analytical Index",
+      "labels": [
+        "end-index-summary"
       ]
     },
     "de_noetica_geometriae/glossary": {
@@ -3518,6 +3546,20 @@
         "preface-en-3-1"
       ]
     },
+    "de_noetica_geometriae/preface/summary": {
+      "id": "de_noetica_geometriae/preface/summary",
+      "docname": "de_noetica_geometriae/preface/summary",
+      "type": "summary",
+      "title": "Summary — Preface",
+      "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/preface/summary.html",
+      "description": "In his 1953 Rome Preface marking the fourth centenary of the Pontifical Gregorian University, Hoenen outlines the scope of geometric noetics, explains why no complete finite axiom list can exhaust deductive science, and motivates the…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
+      "image_alt": "Summary — Preface",
+      "labels": [
+        "preface-summary"
+      ]
+    },
     "de_noetica_geometriae/scan-inventory": {
       "id": "de_noetica_geometriae/scan-inventory",
       "docname": "de_noetica_geometriae/scan-inventory",
@@ -3530,6 +3572,20 @@
       "image_alt": "Scan Inventory & Rescan Manifest",
       "labels": [
         "scan-inventory"
+      ]
+    },
+    "de_noetica_geometriae/summary": {
+      "id": "de_noetica_geometriae/summary",
+      "docname": "de_noetica_geometriae/summary",
+      "type": "summary",
+      "title": "Summary — The Noetics of Geometry (1954)",
+      "url": "https://geometor.github.io/hoenen/de_noetica_geometriae/summary.html",
+      "description": "Father Petrus H. J. Hoenen, S.J.’s De Noetica Geometriae: Origine Theoriae Cognitionis (Rome: Gregorian University Press, 1954) investigates how the human intellect attains universal, necessary, and exact geometric knowledge from sensible…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
+      "image_alt": "Summary — The Noetics of Geometry (1954)",
+      "labels": [
+        "de-noetica-geometriae-summary"
       ]
     },
     "de_noetica_geometriae/title-la": {
@@ -3592,6 +3648,26 @@
         ]
       }
     },
+    "log/26.334-034300/index": {
+      "id": "log/26.334-034300/index",
+      "docname": "log/26.334-034300/index",
+      "type": "log",
+      "title": "Auditable Folio Assembly Pipeline & Universal Summaries (v0.2.0)",
+      "url": "https://geometor.github.io/hoenen/log/26.334-034300/",
+      "description": "geometor-hoenen v0.2.0 converges De Noetica Geometriae (1954) onto the standardized photon-platform/publish v0.7.0 auditable folio pipeline under src/geometor/hoenen/assemble.py with complete 287-folio traceability, universal summaries…",
+      "description_source": "summary",
+      "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
+      "image_alt": "Auditable Folio Assembly Pipeline & Universal Summaries (v0.2.0)",
+      "facets": {
+        "author": "phi ARCHITECT",
+        "date": "26.334-034300",
+        "tags": [
+          "scriptorium",
+          "folio-audit",
+          "release"
+        ]
+      }
+    },
     "log/index": {
       "id": "log/index",
       "docname": "log/index",
@@ -3602,6 +3678,17 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image_alt": "Log"
+    },
+    "modules/api/geometor/hoenen/assemble/index": {
+      "id": "modules/api/geometor/hoenen/assemble/index",
+      "docname": "modules/api/geometor/hoenen/assemble/index",
+      "type": "article",
+      "title": "geometor.hoenen.assemble",
+      "url": "https://geometor.github.io/hoenen/modules/api/geometor/hoenen/assemble/",
+      "description": "Auditable folio-to-codex assembly pipeline for GEOMETOR Hoenen.",
+      "description_source": "fallback",
+      "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
+      "image_alt": "geometor.hoenen.assemble"
     },
     "modules/api/geometor/hoenen/cli/index": {
       "id": "modules/api/geometor/hoenen/cli/index",
@@ -4795,6 +4882,8 @@
     "caput-7-summary": "de_noetica_geometriae/caput-7/summary",
     "end-index-en": "de_noetica_geometriae/end-index/index",
     "end-index-la": "de_noetica_geometriae/end-index/la",
+    "end-index-notes": "de_noetica_geometriae/end-index/notes",
+    "end-index-summary": "de_noetica_geometriae/end-index/summary",
     "glossary": "de_noetica_geometriae/glossary",
     "glossarium-technicum": "de_noetica_geometriae/glossary",
     "glossary-alphabetical-index": "de_noetica_geometriae/glossary",
@@ -4996,7 +5085,9 @@
     "preface-la": "de_noetica_geometriae/preface/la",
     "preface-notes": "de_noetica_geometriae/preface/notes",
     "preface-en-3-1": "de_noetica_geometriae/preface/preface-en-3.1",
+    "preface-summary": "de_noetica_geometriae/preface/summary",
     "scan-inventory": "de_noetica_geometriae/scan-inventory",
+    "de-noetica-geometriae-summary": "de_noetica_geometriae/summary",
     "de-noetica-geometriae-title-la": "de_noetica_geometriae/title-la",
     "conspectus-totius-operis": "de_noetica_geometriae/title-la",
     "apparatus-criticus": "de_noetica_geometriae/title-la",

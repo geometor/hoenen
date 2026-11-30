@@ -1,0 +1,409 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>geometor.hoenen.assemble — Peter Hoenen, S.J. • GEOMETOR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://geometor.github.io/hoenen/modules/api/geometor/hoenen/assemble/" />
+  <meta name="description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Hoenen." />
+  <meta property="og:site_name" content="GEOMETOR" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="geometor.hoenen.assemble — Peter Hoenen, S.J. • GEOMETOR" />
+  <meta property="og:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Hoenen." />
+  <meta property="og:url" content="https://geometor.github.io/hoenen/modules/api/geometor/hoenen/assemble/" />
+  <meta property="og:image" content="https://geometor.github.io/hoenen/_static/social/banner.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta property="og:image:alt" content="Peter Hoenen, S.J. — GEOMETOR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="geometor.hoenen.assemble — Peter Hoenen, S.J. • GEOMETOR" />
+  <meta name="twitter:description" content="Auditable folio-to-codex assembly pipeline for GEOMETOR Hoenen." />
+  <meta name="twitter:image" content="https://geometor.github.io/hoenen/_static/social/banner.png" />
+  <meta name="twitter:image:alt" content="Peter Hoenen, S.J. — GEOMETOR" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/styles.css?v=74ac3328" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" href="../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../index.html" title="Home">
+        <img src="../../../../../_static/logo.png" class="logo" alt="GEOMETOR hoenen"/>
+        <div class="org-repo">
+          <span class="org">GEOMETOR</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">hoenen</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../de_noetica_geometriae/index.html"  >Noetics of Geometry</a>
+        </li>
+        <li>
+          <a href="../../../../../de_noetica_geometriae/people/index.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../de_noetica_geometriae/bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../de_noetica_geometriae/glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="../../../index.html">API Reference</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">geometor.hoenen.assemble</span>
+          </nav>
+        </div>
+        <div class="book-header-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../../../../index.html" title="Modules">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../cli/index.html" title="geometor.hoenen.cli"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-geometor.hoenen.assemble">
+        <span id="geometor-hoenen-assemble"></span><h1>geometor.hoenen.assemble<a class="headerlink" href="#module-geometor.hoenen.assemble" title="Link to this heading">¶</a></h1>
+        <p>Auditable folio-to-codex assembly pipeline for GEOMETOR Hoenen.</p>
+        <p>Compiles the 287 visually verified Latin folio transcriptions under
+        <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/{00_preface..09_index}/</span></code> into the
+        Book Codex units under <code class="docutils literal notranslate"><span class="pre">docsrc/de_noetica_geometriae/</span></code>, maintains
+        <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/structure_map.json</span></code>, synchronizes
+        archival graphics (e.g. <code class="docutils literal notranslate"><span class="pre">0172.g1.{png,svg}</span></code>), and injects live GitHub
+        scholar-audit provenance tables into every chapter’s <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code>.</p>
+        <p>Usage:</p>
+        <div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">hoenen</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">check</span>
+        <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">hoenen</span><span class="o">.</span><span class="n">assemble</span> <span class="o">--</span><span class="n">notes</span><span class="o">-</span><span class="n">only</span>
+        <span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">geometor</span><span class="o">.</span><span class="n">hoenen</span><span class="o">.</span><span class="n">assemble</span>
+        </pre></div>
+        </div>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.PROVENANCE_BEGIN" title="geometor.hoenen.assemble.PROVENANCE_BEGIN"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_BEGIN</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.PROVENANCE_END" title="geometor.hoenen.assemble.PROVENANCE_END"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PROVENANCE_END</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.EDITION_SLUG" title="geometor.hoenen.assemble.EDITION_SLUG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">EDITION_SLUG</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.CHAPTERS" title="geometor.hoenen.assemble.CHAPTERS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">CHAPTERS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="classes">
+        <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.ChapterSpec" title="geometor.hoenen.assemble.ChapterSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ChapterSpec</span></code></a></p></td>
+        <td><p>Mapping between a resource folio directory and a Book Codex unit directory.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.default_repo_root" title="geometor.hoenen.assemble.default_repo_root"><code class="xref py py-obj docutils literal notranslate"><span class="pre">default_repo_root</span></code></a>() → pathlib.Path</p></td>
+        <td><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/hoenen</span></code> repository.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.norm_alnum" title="geometor.hoenen.assemble.norm_alnum"><code class="xref py py-obj docutils literal notranslate"><span class="pre">norm_alnum</span></code></a>(text) → str</p></td>
+        <td><p>Normalize text to lowercase alphanumerics, stripping RST roles and footnote refs.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.load_chapter_folios" title="geometor.hoenen.assemble.load_chapter_folios"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_chapter_folios</span></code></a>(repo_root, spec) → list[photon_platform.publish.folio_assemble.FolioRecord]</p></td>
+        <td><p>Load and parse all ordered <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code> folio records for <code class="docutils literal notranslate"><span class="pre">spec</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.build_structure_map" title="geometor.hoenen.assemble.build_structure_map"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_structure_map</span></code></a>([repo_root, write]) → dict[str, Any]</p></td>
+        <td><p>Generate <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/structure_map.json</span></code> covering all 287 scans.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.extract_chapter_preamble_and_labels" title="geometor.hoenen.assemble.extract_chapter_preamble_and_labels"><code class="xref py py-obj docutils literal notranslate"><span class="pre">extract_chapter_preamble_and_labels</span></code></a>(chap_txt) → tuple[str, list[tuple[str, str, str, str]], list[str]]</p></td>
+        <td><p>Extract <code class="docutils literal notranslate"><span class="pre">(preamble,</span> <span class="pre">section_labels,</span> <span class="pre">normalized_paragraphs)</span></code> from existing chapter <code class="docutils literal notranslate"><span class="pre">la.rst</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.should_merge_hoenen_boundary" title="geometor.hoenen.assemble.should_merge_hoenen_boundary"><code class="xref py py-obj docutils literal notranslate"><span class="pre">should_merge_hoenen_boundary</span></code></a>(prev_block, next_block, ...) → bool</p></td>
+        <td><p>Return True if <code class="docutils literal notranslate"><span class="pre">prev_block</span></code> continues directly into <code class="docutils literal notranslate"><span class="pre">next_block</span></code> across a folio break.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.expand_inline_lead_in_headings" title="geometor.hoenen.assemble.expand_inline_lead_in_headings"><code class="xref py py-obj docutils literal notranslate"><span class="pre">expand_inline_lead_in_headings</span></code></a>(blocks) → list[str]</p></td>
+        <td><p>Split the 6 inline lead-in headings into standalone heading blocks to match the Analytical Index.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.inject_provenance_into_notes" title="geometor.hoenen.assemble.inject_provenance_into_notes"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inject_provenance_into_notes</span></code></a>(notes_path, folios, *, ...) → str</p></td>
+        <td><p>Insert or refresh the GitHub scholar-audit provenance block in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.assemble_chapter" title="geometor.hoenen.assemble.assemble_chapter"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_chapter</span></code></a>(repo_root, spec, *[, write_la, ...]) → dict[str, Any]</p></td>
+        <td><p>Assemble a single chapter from its folios and update its provenance table.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.assemble_edition" title="geometor.hoenen.assemble.assemble_edition"><code class="xref py py-obj docutils literal notranslate"><span class="pre">assemble_edition</span></code></a>([repo_root, write, write_la, ...]) → dict[str, Any]</p></td>
+        <td><p>Audit and compile all 10 chapters of <em>De Noetica Geometriae</em> (1954).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#geometor.hoenen.assemble.main" title="geometor.hoenen.assemble.main"><code class="xref py py-obj docutils literal notranslate"><span class="pre">main</span></code></a>([argv]) → int</p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="module-contents">
+        <h2>Module Contents<a class="headerlink" href="#module-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.PROVENANCE_BEGIN">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_BEGIN</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'..</span> <span class="pre">BEGIN_FOLIO_PROVENANCE'</span></span><a class="headerlink" href="#geometor.hoenen.assemble.PROVENANCE_BEGIN" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.PROVENANCE_END">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">PROVENANCE_END</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'..</span> <span class="pre">END_FOLIO_PROVENANCE'</span></span><a class="headerlink" href="#geometor.hoenen.assemble.PROVENANCE_END" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.EDITION_SLUG">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">EDITION_SLUG</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'de_noetica_geometriae'</span></span><a class="headerlink" href="#geometor.hoenen.assemble.EDITION_SLUG" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.ChapterSpec">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">ChapterSpec</span></span><a class="headerlink" href="#geometor.hoenen.assemble.ChapterSpec" title="Link to this definition">¶</a></dt>
+        <dd><p>Mapping between a resource folio directory and a Book Codex unit directory.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.ChapterSpec.section_dir">
+        <span class="sig-name descname"><span class="pre">section_dir</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.hoenen.assemble.ChapterSpec.section_dir" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.ChapterSpec.unit_slug">
+        <span class="sig-name descname"><span class="pre">unit_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#geometor.hoenen.assemble.ChapterSpec.unit_slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.ChapterSpec.assemble_la">
+        <span class="sig-name descname"><span class="pre">assemble_la</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">bool</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">True</span></span><a class="headerlink" href="#geometor.hoenen.assemble.ChapterSpec.assemble_la" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.CHAPTERS">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">CHAPTERS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#geometor.hoenen.assemble.ChapterSpec" title="geometor.hoenen.assemble.ChapterSpec"><span class="pre">ChapterSpec</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.CHAPTERS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.default_repo_root">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">default_repo_root</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.default_repo_root" title="Link to this definition">¶</a></dt>
+        <dd><p>Return the root directory of the <code class="docutils literal notranslate"><span class="pre">geometor/hoenen</span></code> repository.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.norm_alnum">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">norm_alnum</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">text</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.norm_alnum" title="Link to this definition">¶</a></dt>
+        <dd><p>Normalize text to lowercase alphanumerics, stripping RST roles and footnote refs.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.load_chapter_folios">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">load_chapter_folios</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spec</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#geometor.hoenen.assemble.ChapterSpec" title="geometor.hoenen.assemble.ChapterSpec"><span class="pre">ChapterSpec</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.load_chapter_folios" title="Link to this definition">¶</a></dt>
+        <dd><p>Load and parse all ordered <code class="docutils literal notranslate"><span class="pre">&lt;NNNN&gt;.rst</span></code> folio records for <code class="docutils literal notranslate"><span class="pre">spec</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.build_structure_map">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">build_structure_map</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.build_structure_map" title="Link to this definition">¶</a></dt>
+        <dd><p>Generate <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/structure_map.json</span></code> covering all 287 scans.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.extract_chapter_preamble_and_labels">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">extract_chapter_preamble_and_labels</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">chap_txt</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.extract_chapter_preamble_and_labels" title="Link to this definition">¶</a></dt>
+        <dd><p>Extract <code class="docutils literal notranslate"><span class="pre">(preamble,</span> <span class="pre">section_labels,</span> <span class="pre">normalized_paragraphs)</span></code> from existing chapter <code class="docutils literal notranslate"><span class="pre">la.rst</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.should_merge_hoenen_boundary">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">should_merge_hoenen_boundary</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">prev_block</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">next_block</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">chap_paras</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="n"><span class="pre">label_norms</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">set</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">bool</span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.should_merge_hoenen_boundary" title="Link to this definition">¶</a></dt>
+        <dd><p>Return True if <code class="docutils literal notranslate"><span class="pre">prev_block</span></code> continues directly into <code class="docutils literal notranslate"><span class="pre">next_block</span></code> across a folio break.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.expand_inline_lead_in_headings">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">expand_inline_lead_in_headings</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">blocks</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.expand_inline_lead_in_headings" title="Link to this definition">¶</a></dt>
+        <dd><p>Split the 6 inline lead-in headings into standalone heading blocks to match the Analytical Index.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.inject_provenance_into_notes">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">inject_provenance_into_notes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">notes_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">folios</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">photon_platform.publish.folio_assemble.FolioRecord</span><span class="p"><span class="pre">]</span></span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unit_rel_docsrc</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.inject_provenance_into_notes" title="Link to this definition">¶</a></dt>
+        <dd><p>Insert or refresh the GitHub scholar-audit provenance block in <code class="docutils literal notranslate"><span class="pre">notes_path</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.assemble_chapter">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_chapter</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spec</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#geometor.hoenen.assemble.ChapterSpec" title="geometor.hoenen.assemble.ChapterSpec"><span class="pre">ChapterSpec</span></a></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_la</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_notes</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.assemble_chapter" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble a single chapter from its folios and update its provenance table.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.assemble_edition">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">assemble_edition</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">repo_root</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">write</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_la</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">write_notes</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">refresh_structure_map</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">bool</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.assemble_edition" title="Link to this definition">¶</a></dt>
+        <dd><p>Audit and compile all 10 chapters of <em>De Noetica Geometriae</em> (1954).</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="geometor.hoenen.assemble.main">
+        <span class="sig-prename descclassname"><span class="pre">geometor.hoenen.assemble.</span></span><span class="sig-name descname"><span class="pre">main</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">argv</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">]</span></span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">None</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">int</span></span></span><a class="headerlink" href="#geometor.hoenen.assemble.main" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+            <a class="book-nav-btn" href="../../../../index.html" title="Modules">&larr; <span class="nav-label">Prev</span></a>
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+            <a class="book-nav-btn" href="../cli/index.html" title="geometor.hoenen.cli"><span class="nav-label">Next</span> &rarr;</a>
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../log/26.334-034300/index.html">Auditable Folio Assembly Pipeline & Universal Summaries (v0.2.0)</a></li>
+        <li><a href="../../../../../log/26.302-183500/index.html">Complete Bilingual Book Codex of Peter Hoenen’s De Noetica Geometriae</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../../../../tags/apparatus.html">apparatus</a></li>
+        <li><a href="../../../../../tags/folio-audit.html">folio-audit</a></li>
+        <li><a href="../../../../../tags/hoenen.html">hoenen</a></li>
+        <li><a href="../../../../../tags/latin.html">latin</a></li>
+        <li><a href="../../../../../tags/noetics.html">noetics</a></li>
+        <li><a href="../../../../../tags/release.html">release</a></li>
+        <li><a href="../../../../../tags/scriptorium.html">scriptorium</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../../../../categories/codex.html">codex</a></li>
+        <li><a href="../../../../../categories/translation.html">translation</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../types/book_title.html">book_title</a></li>
+        <li><a href="../../../../../types/la.html">la</a></li>
+        <li><a href="../../../../../types/log.html">log</a></li>
+        <li><a href="../../../../../types/notes.html">notes</a></li>
+        <li><a href="../../../../../types/person.html">person</a></li>
+        <li><a href="../../../../../types/source_record.html">source_record</a></li>
+        <li><a href="../../../../../types/summary.html">summary</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../../../../changelog.html"  >Changelog</a></li>
+        <li><a href="../../../../../connect.html"  >Connect</a></li>
+        <li><a href="../../../../../todos/index.html"  >Todos</a></li>
+        <li><a href="https://github.com/geometor/hoenen" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/geometor/hoenen/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 1954, Pontificia Universitas Gregoriana • Digital Edition GEOMETOR.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
+  <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../_static/js/collection_controls.js?v=35d67a15"></script>
+  <script src="../../../../../_static/js/collection_directory.js?v=0928c9d3"></script>
+  <script src="../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>
