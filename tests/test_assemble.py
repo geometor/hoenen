@@ -56,5 +56,6 @@ def test_hoenen_compiled_tracks_purity_and_provenance() -> None:
         assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
         assert "Primary-Source Folio Traceability" in notes_txt
 
-    assert (book_dir / "caput-5" / "0172.g1.png").is_file()
+    assert not (book_dir / "caput-5" / "0172.g1.png").exists()
     assert (book_dir / "caput-5" / "0172.g1.svg").is_file()
+    assert (PROJECT_ROOT / "resources" / "de_noetica_geometriae" / "05_caput_5" / "0172.g1.png").is_file()
