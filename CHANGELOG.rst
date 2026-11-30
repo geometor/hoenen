@@ -2,6 +2,12 @@
 changelog
 =========
 
+0.2.0 (2026-11-30)
+------------------
+
+- **added**: Migrated folio-to-codex compilation from ``scripts/`` into ``src/geometor/hoenen/assemble.py`` (backed by ``photon_platform.publish.folio_assemble``), generated ``resources/de_noetica_geometriae/structure_map.json`` covering all 287 scans across ``00_preface..09_index``, injected GitHub PR provenance tables into all 10 chapter ``notes.rst`` files, added universal summaries for the root book, Preface, and Analytical Index, added ``tests/test_assemble.py``, and marked all 273 verified folios in ``folio_reviews.json`` while preserving all 14 margin-cut ``needs_fix`` flags.
+- **changed**: Synced interactive ``:g:`` graphic roles and captions onto ``resources/de_noetica_geometriae/05_caput_5/{0171,0172}.rst`` and passed ``publish audit-book --strict`` (0 issues/advisories) and ``publish build --clean`` (0 warnings).
+
 0.1.3 (2026-11-15)
 ------------------
 
