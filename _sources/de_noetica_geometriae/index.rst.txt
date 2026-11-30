@@ -14,6 +14,8 @@
 :year: 1954
 :tracks: English: index | Latin: title-la
 :excerpt: Fr. Peter Hoenen's epistemological treatise investigating the origin of geometric knowledge through Thomistic intuitive formal abstraction and modern axiomatics.
+:kicker: Primary Edition · 1954 (Analecta Gregoriana LXIII) · 7 Chapters & Appendix · 4 Tracks
+:description: Transcribed from 299 archival folio scans of the 1954 Rome edition, uniting the complete Latin text, the first English translation, chapter summaries.
 
 .. _hoenen-index:
 .. _de-noetica-geometriae-index:
