@@ -6,13 +6,15 @@
 :language: la
 :status: ok
 
-   designari poterunt, ut punctum designatum per B situm sit inter A ex una parte et C, D, E, .... K ex altera parte, dein C inter A, B ex una parte et D, E, ..... K ex altera parte, dein D inter A, B, C ex una parte et E ..... K ex altera etc. Praeter hanc dispositionem
+   designari poterunt, ut punctum designatum per :g:`B <0172.g1:B>` situm sit inter :g:`A <0172.g1:A>` ex una parte et :g:`C <0172.g1:C>`, :g:`D <0172.g1:D>`, :g:`E <0172.g1:E>`, .... :g:`K <0172.g1:K>` ex altera parte, dein :g:`C <0172.g1:C>` inter :g:`A <0172.g1:A>`, :g:`B <0172.g1:B>` ex una parte et :g:`D <0172.g1:D>`, :g:`E <0172.g1:E>`, ..... :g:`K <0172.g1:K>` ex altera parte, dein :g:`D <0172.g1:D>` inter :g:`A <0172.g1:A>`, :g:`B <0172.g1:B>`, :g:`C <0172.g1:C>` ex una parte et :g:`E <0172.g1:E>` ..... :g:`K <0172.g1:K>` ex altera etc. Praeter hanc dispositionem
 
    .. picture:: 0172.g1.svg
-      :alt: Diagramma theorematis 6 Hilberti (A, B, C, D, E, ..., K)
+      :alt: Diagramma calibratum theorematis 6 Hilberti (A, B, C, D, E, ..., K)
+      :caption: Diagramma geometricum interactivum theorematis 6 Hilberti (Folio 0172, p. 172).
 
    .. picture:: 0172.g1.png
       :alt: Facsimile archivale diagrammatis (Folio 0172, p. 172)
+      :caption: Imago archivalis ex editione Romana anni 1954 (Folio 0172, p. 172).
 
    datur tantum unica alia quae eiusdem structurae est, scil. inversa » [#f9]_.
 
