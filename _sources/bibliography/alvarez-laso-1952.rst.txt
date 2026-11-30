@@ -32,7 +32,8 @@ Role in Hoenen's Argument
 Summary Statistics
 ------------------
 
-* **Total Authors Catalogued**: 64 authors spanning 24 centuries (c. 355 BC to 1993 AD).
+**Total Authors Catalogued**: 64 authors spanning 24 centuries (c. 355 BC to 1993 AD).
+
 * **Chronological Span**:
 
   * **Ancient Greek & Classical Foundations** (c. 355 BC – 560 AD): Eudoxus, Plato, Aristotle, Euclid, Alexander of Aphrodisias, Themistius, Proclus, Boethius, Simplicius.
