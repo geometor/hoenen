@@ -1,0 +1,40 @@
+:type: reference
+:author: Ross, Sir William David
+:year: -350
+:year_label: ca. 350 BCE
+:edition_year: 1936
+:citation_key: ross_1936
+:description: Cited by Petrus Hoenen, S.J. in De Noetica Geometriae (1954) — Ross, Sir William David, Aristotle's Metaphysics (1924) / Aristotle's Physics (1936).
+
+.. _work-ross-1936:
+.. _bib-ross-sir-william-david:
+
+Aristotle's Metaphysics (1924) / Aristotle's Physics (1936)
+===========================================================
+
+* :ref:`Biographical Entry (Sir William David Ross) <person-ross>`
+
+.. _cite-ross-1936:
+
+* **General** (``ross:1936``) — *« W. D. Ross Aristotle's Physics »*
+
+Role in Hoenen's Argument
+-------------------------
+
+* **Aristotle's Metaphysics, Physics, and Analytics** (*Oxford Critical Editions and Commentaries on Aristotle*) 1924, 1936, 1949
+
+  *Notes*: The premier 20th-century critical Greek texts and English commentaries on Aristotle's works (Oxford: Clarendon Press).
+
+  * **Citation**: :ref:`Caput I, n. 3 & Caput IV, n. 7 <caput-1-en-fn3>`
+
+    * *What Hoenen refers to*: Ross's general monograph Aristotle (pp. 38–41, 54, 217) and critical edition of Physics IV.
+    * *How it supports the text*: Standard scholarly authority for peripatetic abstraction and natural philosophy.
+
+  * **Citation**: :ref:`Appendix, n. 3, n. 5, n. 13 (Metaphysics II, pp. 245, 264, 401) <appendix-en-fn3>`
+
+    * *What Hoenen refers to*: Ross's recension and English translation of Metaphysics IX, 3 ('The word actuality, which we connect with complete reality...'), and his textual reading of ἔστιν (estin, with paroxytone accent indicating existence).
+    * *How it supports the text*: Decisive philological support: reading ἔστιν confirms that Aristotle is treating actual existence in time rather than a mere copula, proving that the mover must already actually exist.
+
+.. citation-formats::
+
+.. backlinks::

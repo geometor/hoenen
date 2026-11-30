@@ -1,0 +1,42 @@
+:type: reference
+:author: Mill, John Stuart
+:year: 1862
+:citation_key: mill_1862
+:description: Cited by Petrus Hoenen, S.J. in De Noetica Geometriae (1954) — Mill, John Stuart, A System of Logic (5th ed., 1862).
+
+.. _work-mill-1862:
+.. _bib-mill-john-stuart:
+
+A System of Logic (5th ed., 1862)
+=================================
+
+* :ref:`Biographical Entry (John Stuart Mill) <person-mill>`
+
+.. _cite-mill-1862-i-p255:
+
+* **I.p255** (``mill:1862:I.p255``) — *« J. STUART MILL, System of Logic I ed. 5 (1862) pag. 255 »*
+
+.. _cite-mill-1862-i-p257:
+
+* **I.p257** (``mill:1862:I.p257``) — *« Ibid. pag. 257 »*
+
+Role in Hoenen's Argument
+-------------------------
+
+* **A System of Logic, Ratiocinative and Inductive** (*A System of Logic, Ratiocinative and Inductive*) 1843 (5th ed. 1862)
+
+  *Notes*: Mill's magnum opus on epistemology, empiricism, and induction (London: Parker, Son, and Bourn, 2 vols.).
+
+  * **Citation**: :ref:`Caput I, § 2 <caput-1-en-s2>`
+
+    * *What Hoenen refers to*: Mill's radical empiricist theory that mathematics is an inductive physical science of material bodies, lacking apodictic necessity and exactitude.
+    * *How it supports the text*: Presents the classical empiricist challenge: Mill honestly admits that if mathematical ideas are drawn from senses alone, they can never attain absolute necessity or exactitude.
+
+  * **Citation**: :ref:`Caput III, n. 3 & n. 4 (Vol. I, Book II, ch. 5, pp. 255–257) <caput-3-en-fn3>`
+
+    * *What Hoenen refers to*: Mill's assertions: 'A line is length without breadth; but is there in nature such a thing as a line without breadth? There is not... none of these things exist in nature.'
+    * *How it supports the text*: Hoenen uses Mill's formulation to sharpen the Problem of Exactitude: because physical senses only perceive rough bodies with finite width, the mind's exact geometric notions (point, line, surface) must arise through intellectual abstraction of boundaries within continuous quantity.
+
+.. citation-formats::
+
+.. backlinks::

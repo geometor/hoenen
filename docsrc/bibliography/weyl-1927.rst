@@ -1,0 +1,33 @@
+:type: reference
+:author: Weyl, Hermann
+:year: 1927
+:citation_key: weyl_1927
+:description: Cited by Petrus Hoenen, S.J. in De Noetica Geometriae (1954) — Weyl, Hermann, Philosophie der Mathematik und Naturwissenschaft (1927).
+
+.. _work-weyl-1927:
+.. _bib-weyl-hermann:
+
+Philosophie der Mathematik und Naturwissenschaft (1927)
+=======================================================
+
+* :ref:`Biographical Entry (Hermann Weyl) <person-weyl>`
+
+.. _cite-weyl-1927-p18:
+
+* **p18** (``weyl:1927:p18``) — *« H. WEYL, Philosophie der Mathematik und Naturwissenschaft (1927) pag. 18 »*
+
+Role in Hoenen's Argument
+-------------------------
+
+* **Philosophie der Mathematik und Naturwissenschaft** (*Philosophy of Mathematics and Natural Science*) 1927
+
+  *Notes*: Treatise in the Handbuch der Philosophie (München: Oldenbourg; revised English ed., Princeton, 1949).
+
+  * **Citation**: :ref:`Caput IV, n. 22 (p. 18) <caput-4-en-fn22>`
+
+    * *What Hoenen refers to*: Weyl's observation that modern axiomatics turns geometry into a branch of pure logic, detaching it from spatial perception.
+    * *How it supports the text*: Demonstrates that even the foremost mathematical physicists recognize that formal axiomatics leaves the intuitive reality of geometric space behind.
+
+.. citation-formats::
+
+.. backlinks::

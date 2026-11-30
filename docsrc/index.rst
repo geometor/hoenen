@@ -56,7 +56,7 @@ Reference & Project
       .. rubric:: Scholarly Apparatus
 
       * :doc:`People (83 Profiles) <de_noetica_geometriae/people/index>` — Classical philosophers, scholastics, and modern geometers
-      * :doc:`Bibliography (412 Citations) <de_noetica_geometriae/bibliography>` — Chronological and alphabetical register of sources
+      * :doc:`Bibliography (412 Citations) </bibliography/index>` — Chronological and alphabetical register of sources
       * :doc:`Technical Glossary (99 Terms) <de_noetica_geometriae/glossary>` — Latin and Greek lexicon of noetic geometry
 
    .. container:: home-col
@@ -74,7 +74,7 @@ Reference & Project
 
    de_noetica_geometriae/index
    de_noetica_geometriae/people/index
-   de_noetica_geometriae/bibliography
+   bibliography/index
    about/index
    usage/index
    log/index
