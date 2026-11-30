@@ -1,0 +1,33 @@
+:type: reference
+:author: Voss, Aurel
+:year: 1914
+:citation_key: voss_1914
+:description: Cited by Petrus Hoenen, S.J. in De Noetica Geometriae (1954) — Voss, Aurel, Über die mathematische Erkenntnis (Die Kultur der Gegenwart, 1914).
+
+.. _work-voss-1914:
+.. _bib-voss-aurel:
+
+Über die mathematische Erkenntnis (Die Kultur der Gegenwart, 1914)
+==================================================================
+
+* :ref:`Biographical Entry (Aurel Voss) <person-voss>`
+
+.. _cite-voss-1914-p96:
+
+* **p96** (``voss:1914:p96``) — *« A. VOSS, Ueber die mathematische Erkenntnis in Die Kultur der Gegenwart III pag. E 96 »*
+
+Role in Hoenen's Argument
+-------------------------
+
+* **Über die mathematische Erkenntnis (in Die Kultur der Gegenwart)** (*On Mathematical Knowledge (in The Culture of the Present)*) 1914
+
+  *Notes*: Epistemological treatise on mathematical cognition (Teil III, Abt. 1, Leipzig: Teubner, pp. 385–440).
+
+  * **Citation**: :ref:`Caput III, n. 10 <caput-3-en-fn10>`
+
+    * *What Hoenen refers to*: Voss's analysis of the relationship between mathematical concepts and sensory representation.
+    * *How it supports the text*: Affirms that mathematical exactitude transcends sensory perception through an intellectual process of conceptual idealization.
+
+.. citation-formats::
+
+.. backlinks::
