@@ -5,6 +5,9 @@
 :folio: 0157
 :folios: 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168, 0169, 0170, 0171, 0172, 0173, 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185, 0186, 0187, 0188, 0189, 0190, 0191, 0192, 0193, 0194
 :page: 157
+:excerpt: Examines modern formal axiomatics (Hilbert, Russell, Whitehead) against Aristotelian demonstrative science, showing that formal deduction still relies on tacit intuitive judgments and spatial phantasms.
+:card_image: de_noetica_geometriae/caput-5/0172.g1.svg
+:media_style: vector
 
 .. _caput-5-en:
 

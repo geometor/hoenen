@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Chapter 2: On the Problem of Necessity
    :depth: 3
    :backlinks: none
 
-.. folio:: 0027
-   :page: 27
-
 Executive Summary
 -----------------
 

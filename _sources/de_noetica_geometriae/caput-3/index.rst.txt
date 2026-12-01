@@ -5,6 +5,7 @@
 :folio: 0065
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094
 :page: 65
+:excerpt: Addresses the problem of exactitude for geometric indivisibles—surfaces, lines, and points—demonstrating them to be real potential boundaries in continuous extension rather than arbitrary fictions.
 
 .. _caput-3-en:
 

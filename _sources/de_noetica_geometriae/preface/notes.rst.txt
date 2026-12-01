@@ -14,9 +14,6 @@ TRANSLATION NOTES — Preface
    :depth: 3
    :backlinks: none
 
-.. folio:: 0005
-   :page: 5
-
 1. Translation Criteria and Apparatus Standards
 -----------------------------------------------
 

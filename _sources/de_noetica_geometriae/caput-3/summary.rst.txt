@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Chapter 3: On the Problem of Exactitude (Part I: On th
    :depth: 3
    :backlinks: none
 
-.. folio:: 0065
-   :page: 65
-
 Executive Summary
 -----------------
 
