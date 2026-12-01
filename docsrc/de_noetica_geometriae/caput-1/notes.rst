@@ -14,9 +14,6 @@ TRANSLATION NOTES — Chapter 1: On the Origin of Geometric Knowledge and Its Pr
    :depth: 3
    :backlinks: none
 
-.. folio:: 0009
-   :page: 9
-
 1. Translation Criteria and Apparatus Standards
 -----------------------------------------------
 

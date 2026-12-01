@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Chapter 6: On the Fundamental Subject of Geometry
    :depth: 3
    :backlinks: none
 
-.. folio:: 0195
-   :page: 195
-
 Executive Summary
 -----------------
 
@@ -54,10 +51,10 @@ Detailed Section-by-Section Outline
 
   - Hoenen corrects a mischaracterization of his view (cf. *Gregorianum*, 1951): Euclidean geometry is not merely "more probable" than non-Euclidean geometries; it is **uniquely fundamental**, because it expresses the undeformed structure of extension as such.
 
-- **2. Postulate V and the Continuum of Directions:**
+- **2.** :ref:`Postulate V <euclid:i.post.5>` **and the Continuum of Directions:**
 
-  - Euclid's Fifth Postulate and Proposition 30 guarantee that around every point in extension, there exists **specifically the same continuum of directions** (homogeneity / isotropy).
-  - An extension verifying Postulate V is isotropic; conversely, an extension having an isotropic continuum of directions necessarily verifies Postulate V.
+  - :ref:`Euclid's Fifth Postulate <euclid:i.post.5>` and :ref:`Proposition 30 <euclid:i.30>` guarantee that around every point in extension, there exists **specifically the same continuum of directions** (homogeneity / isotropy).
+  - An extension verifying :ref:`Postulate V <euclid:i.post.5>` is isotropic; conversely, an extension having an isotropic continuum of directions necessarily verifies :ref:`Postulate V <euclid:i.post.5>`.
 
 - **3. Curvature in the Intuitive Sense:**
 

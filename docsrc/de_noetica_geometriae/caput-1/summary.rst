@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Chapter 1: On the Origin of Geometric Knowledge and It
    :depth: 3
    :backlinks: none
 
-.. folio:: 0009
-   :page: 9
-
 Executive Summary
 -----------------
 
@@ -69,13 +66,13 @@ Detailed Section-by-Section Outline
 - **Fleeing Inexactitude**: Because sensory perception of the continuum is inexact, mathematicians (Klein, Poincaré) tried to deduce geometry purely from the logically exact arithmetic series of integers.
 - **Philosophical Deficit**: While arithmetization is mathematically valid, Hoenen argues it "cannot satisfy the philosopher" because it ignores the natural intuitive origins of the spatial continuum and struggles to explain its application to physical extensions.
 
-§ 5. On the Critique of Euclid's V Postulate
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+§ 5. On the Critique of :ref:`Euclid's V Postulate <euclid:i.post.5>`
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 *Text:* :ref:`Latin <caput-1-la-s5>` · :ref:`English <caput-1-en-s5>`
 
 - **The Unique Parallel Postulate**: Was never immediately self-evident and relies on an unproven "postulate" (hypothesis) rather than an axiom.
-- **Non-Euclidean Geometries**: Modern critique revealed that alternative, non-Euclidean geometries rejecting the 5th Postulate are logically possible without intrinsic contradiction.
+- **Non-Euclidean Geometries**: Modern critique revealed that alternative, non-Euclidean geometries rejecting the :ref:`5th Postulate <euclid:i.post.5>` are logically possible without intrinsic contradiction.
 - **The Epistemological Dilemma**: If logically valid non-Euclidean systems exist, how do we explain why the human intellect firmly believed Euclidean geometry was the *unique* necessary system for centuries?
 
 § 6. On So-Called Axiomatics

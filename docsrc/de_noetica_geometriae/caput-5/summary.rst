@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Chapter 5: On Axiomatics
    :depth: 3
    :backlinks: none
 
-.. folio:: 0157
-   :page: 157
-
 Executive Summary
 -----------------
 

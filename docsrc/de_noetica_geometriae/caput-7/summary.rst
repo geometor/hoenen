@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Chapter 7: On Extension as Intelligible Matter
    :depth: 3
    :backlinks: none
 
-.. folio:: 0223
-   :page: 223
-
 Executive Summary
 -----------------
 
@@ -71,7 +68,7 @@ Detailed Section-by-Section Outline
 
 - **4. Straightedge and Compass (*Regula et Circinus*):**
 
-  - Euclid's first three postulates legitimize elementary operations: drawing straight lines and describing circles.
+  - Euclid's first three postulates (:ref:`Post. 1 <euclid:i.post.1>`, :ref:`Post. 2 <euclid:i.post.2>`, :ref:`Post. 3 <euclid:i.post.3>`) legitimize elementary operations: drawing straight lines and describing circles.
   - Straightedge and compass are real physical approximations to ideal operations intelligible in pure extension.
 
 ----

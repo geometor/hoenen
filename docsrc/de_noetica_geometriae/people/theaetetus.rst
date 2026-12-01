@@ -14,7 +14,7 @@ Theaetetus of Athens
 ====================
 
 * **Role**: *Ancient Greek Mathematician*
-* **Biographical & Philosophical Note**: Associate of Plato's Academy who classified quadratic irrationals (Euclid, Elements Book X) and completed the construction of the five regular polyhedra (Book XIII).
+* **Biographical & Philosophical Note**: Associate of Plato's Academy who classified quadratic irrationals (:ref:`Euclid, Elements Book X <euclid:book-x>`) and completed the construction of the five regular polyhedra (:ref:`Book XIII <euclid:book-xiii>`).
 * **Principal Works**: *Theory of Irrationals & Regular Solids (in Euclid, Elements X & XIII)*
 
 .. backlinks::

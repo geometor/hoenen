@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Appendix: On the Necessary Connections Between Existen
    :depth: 3
    :backlinks: none
 
-.. folio:: 0249
-   :page: 249
-
 Executive Summary
 -----------------
 

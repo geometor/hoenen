@@ -5,6 +5,7 @@
 :folio: 0005
 :folios: 0005, 0006, 0007
 :page: 5
+:excerpt: Hoenen's 1953 Rome Preface defining the scope of geometric noetics, explaining why no finite axiom list can exhaust deductive science, and motivating geometry as the gateway to general epistemology.
 
 .. _preface-en:
 

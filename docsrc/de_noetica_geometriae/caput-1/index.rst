@@ -5,6 +5,7 @@
 :folio: 0009
 :folios: 0009, 0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025
 :page: 9
+:excerpt: Confronts classical Aristotelian-Thomistic abstraction with modern crises in the foundations of geometry—arithmetization of the continuum, non-Euclidean geometries, and formal axiomatics—framing the twin problems of necessity and exactitude.
 
 .. _caput-1-en:
 

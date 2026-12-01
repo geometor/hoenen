@@ -14,9 +14,6 @@ TRANSLATION NOTES — Chapter 4: On the Problem of Exactitude (Part II: On Exact
    :depth: 3
    :backlinks: none
 
-.. folio:: 0095
-   :page: 95
-
 1. Philological & Conceptual Analyses
 -------------------------------------
 
@@ -99,8 +96,8 @@ TRANSLATION NOTES — Chapter 4: On the Problem of Exactitude (Part II: On Exact
 2. Historical, Intertextual & Bibliographical Context
 -----------------------------------------------------
 
-2.1. Bertrand Russell on Motion and Euclid I.4
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2.1. Bertrand Russell on Motion and :ref:`Euclid I.4 <euclid:i.4>`
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - **Source:** Bertrand Russell, *Principles of Mathematics* (Cambridge: Cambridge University Press, 1903, §§ 390–391, pp. 405–407).
 - **The Charge:** Russell attacked Euclid’s fourth proposition (Side-Angle-Side congruence):
@@ -141,10 +138,10 @@ TRANSLATION NOTES — Chapter 4: On the Problem of Exactitude (Part II: On Exact
 
 - **Source:** Felix Hausdorff, *Das Raumproblem* (Leipzig, 1904, p. 3).
 - **The Assertion:** Hausdorff asserted that mathematics can dismiss unexamined (*ungeprüft ad acta legen*) any philosophical attempt to deduce Euclidean space as a thought-necessity.
-- **Hoenen's Contextual Clarification:** Hoenen does not attempt to prove Postulate V from the other axioms alone, nor does he claim it is an immediately self-evident *dignitas*. Instead, he establishes that Euclidean geometry is the unique geometry of *uncurved extension as such*, while non-Euclidean geometries are valid formal systems representing intrinsically curved submanifolds (such as Beltrami's pseudosphere) immersed in higher Euclidean space.
+- **Hoenen's Contextual Clarification:** Hoenen does not attempt to prove :ref:`Postulate V <euclid:i.post.5>` from the other axioms alone, nor does he claim it is an immediately self-evident *dignitas*. Instead, he establishes that Euclidean geometry is the unique geometry of *uncurved extension as such*, while non-Euclidean geometries are valid formal systems representing intrinsically curved submanifolds (such as Beltrami's pseudosphere) immersed in higher Euclidean space.
 
-2.5. Bertrand Russell on Euclid I.1 (The Equilateral Triangle)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2.5. Bertrand Russell on :ref:`Euclid I.1 <euclid:i.1>` (The Equilateral Triangle)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - **Source:** Bertrand Russell, *Principles of Mathematics* (1903, pp. 404–405).
 - **The Critique:** Russell charged that Euclid’s first proposition fails logically because Euclid assumes without proof that two circles drawn on base :math:`AB` intersect at point :math:`C`.
@@ -158,9 +155,9 @@ TRANSLATION NOTES — Chapter 4: On the Problem of Exactitude (Part II: On Exact
 3.1. Footnote Verification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-In the Latin source ``docs/caput-4.md``, 31 numbered footnotes are present, along with an unnumbered note marked ``[^note]`` on Euclid Prop. I.1.
+In the Latin source ``docs/caput-4.md``, 31 numbered footnotes are present, along with an unnumbered note marked ``[^note]`` on :ref:`Euclid Prop. I.1 <euclid:i.1>`.
 
-- In ``docs/caput-4-en.md``, all 31 numbered footnotes are preserved with their exact numbering matching the 1954 printed edition, and the note on Euclid I.1 has been retained as ``[^note]`` with the full Latin and English text of Heiberg's edition.
+- In ``docs/caput-4-en.md``, all 31 numbered footnotes are preserved with their exact numbering matching the 1954 printed edition, and the note on :ref:`Euclid I.1 <euclid:i.1>` has been retained as ``[^note]`` with the full Latin and English text of Heiberg's edition.
 - All Greek citations from Aristotle (*Physics*, *De Anima*), Geminus, Proclus, and Euclid have been verified, transliterated, and provided with precise English translations.
 
 3.2. Greek Epistemological Glossary for Caput IV

@@ -14,9 +14,6 @@ TRANSLATION NOTES — Chapter 6: On the Fundamental Subject of Geometry
    :depth: 3
    :backlinks: none
 
-.. folio:: 0195
-   :page: 195
-
 1. Philological & Conceptual Analyses
 -------------------------------------
 
