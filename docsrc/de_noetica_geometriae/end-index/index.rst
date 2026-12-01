@@ -5,6 +5,7 @@
 :folio: 0289
 :folios: 0289, 0290, 0291, 0292, 0293
 :page: 289
+:excerpt: Complete structural Analytical Index (Index Analyticus, pp. 289–293) cross-linking all 135 numbered sections across the Latin witness, English translation, summaries, and notes.
 
 .. _end-index-en:
 

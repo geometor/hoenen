@@ -5,6 +5,7 @@
 :folio: 0195
 :folios: 0195, 0196, 0197, 0198, 0199, 0200, 0201, 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210, 0211, 0212, 0213, 0214, 0215, 0216, 0217, 0218, 0219, 0220, 0221, 0222
 :page: 195
+:excerpt: Establishes the extension of real bodies—not absolute or conventional space—as the fundamental subject of geometry, distinguishing permanent three-dimensional extension from irreversible temporal duration.
 
 .. _caput-6-en:
 

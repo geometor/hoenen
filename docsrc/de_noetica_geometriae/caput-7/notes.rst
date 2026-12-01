@@ -14,9 +14,6 @@ TRANSLATION NOTES — Chapter 7: On Extension as Intelligible Matter
    :depth: 3
    :backlinks: none
 
-.. folio:: 0223
-   :page: 223
-
 1. Philological & Conceptual Analyses
 -------------------------------------
 
@@ -45,7 +42,7 @@ TRANSLATION NOTES — Chapter 7: On Extension as Intelligible Matter
 
 - **Latin:** *Demonstratio quasi operativa*.
 - **Source:** St. Thomas, *In I Anal. Post.*, lect. 2, no. 5.
-- **Meaning:** In geometry, demonstrating the mathematical existence of a figure is accomplished not by verbal syllogism alone, but by an operative procedure (e.g., Euclid I.1: constructing an equilateral triangle upon a given line using compass intersections).
+- **Meaning:** In geometry, demonstrating the mathematical existence of a figure is accomplished not by verbal syllogism alone, but by an operative procedure (e.g., :ref:`Euclid I.1 <euclid:i.1>`: constructing an equilateral triangle upon a given line using compass intersections).
 - **Modern Anticipation:** Hoenen highlights that the Scholastics anticipated P. W. Bridgman's **operational method** (*operational definition*) by seven centuries, but with full metaphysical grounding.
 
 1.4. *Poiountes Gignōskousin* (ποιοῦντες γιγνώσκουσιν) / *Facientes Cognoscunt*

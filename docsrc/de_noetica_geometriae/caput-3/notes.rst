@@ -14,9 +14,6 @@ TRANSLATION NOTES — Chapter 3: On the Problem of Exactitude (Part I: On the Ex
    :depth: 3
    :backlinks: none
 
-.. folio:: 0065
-   :page: 65
-
 1. Philological & Conceptual Analyses
 -------------------------------------
 
@@ -87,8 +84,8 @@ TRANSLATION NOTES — Chapter 3: On the Problem of Exactitude (Part I: On the Ex
 2. Historical, Intertextual & Bibliographical Context
 -----------------------------------------------------
 
-2.1. Euclid's Definition 1 and Heiberg's Critical Edition
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+2.1. :ref:`Euclid's Definition 1 <euclid:i.def.1>` and Heiberg's Critical Edition
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 - **Greek Text:** σημεῖόν ἐστιν οὗ μέρος οὐθέν (*sēmeion estin hou meros outhen*).
 - **Latin Translation:** *Punctum est, cuius pars non est* (Campanus / Heiberg).
@@ -143,7 +140,7 @@ TRANSLATION NOTES — Chapter 3: On the Problem of Exactitude (Part I: On the Ex
      - Meaning & Philological Significance
    * - ``σημεῖόν ἐστιν οὗ μέρος οὐθέν``
      - Greek
-     - Euclid's Definition 1: "A point is that which has no parts."
+     - :ref:`Euclid's Definition 1 <euclid:i.def.1>`: "A point is that which has no parts."
    * - ``indivisibile positionem habens``
      - Latin
      - Aristotle's definition of a point (*Post. Anal.* I, 27; *Metaph.* V, 6): an indivisible possessing position, distinguishing it from the arithmetic unit (*monas*).

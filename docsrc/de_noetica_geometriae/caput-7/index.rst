@@ -5,6 +5,7 @@
 :folio: 0223
 :folios: 0223, 0224, 0225, 0226, 0227, 0228, 0229, 0230, 0231, 0232, 0233, 0234, 0235, 0236, 0237, 0238, 0239, 0240, 0241, 0242, 0243, 0244, 0245, 0246, 0247, 0248
 :page: 223
+:excerpt: Synthesizes the treatise by showing how constructive demonstration in intelligible matter reveals the nature of understanding itself and lays the realist foundation for general epistemology and metaphysics.
 
 .. _caput-7-en:
 

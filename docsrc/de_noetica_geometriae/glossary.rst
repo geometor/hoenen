@@ -636,7 +636,7 @@ einerseits — On the one hand
 * **Headword**: *ἐφαρμοζομένου τοῦ τριγώνου* (``epharmozomenou-tou-trigonou``)
 * **Language Tradition**: Greek
 * **English Translation**: *The triangle being applied (superposed)*
-* **Noetic & Mathematical Definition**: Euclid's phrase in Elements I.4 for the superposition of one triangle upon another.
+* **Noetic & Mathematical Definition**: Euclid's phrase in :ref:`Elements I.4 <euclid:i.4>` for the superposition of one triangle upon another.
 * **Occurrences in De Noetica Geometriae (1)**: **Caput IV**: § 3. (`LA <caput-4/caput-4.html#occ-term-epharmozomenou-tou-trigonou-1>`__ · `EN <caput-4/caput-4-en.html#occ-term-epharmozomenou-tou-trigonou-1>`__)
 
 ----
@@ -649,7 +649,7 @@ einerseits — On the one hand
 * **Headword**: *ἐπίπεδος ἐπιφάνειά ἐστιν, ἥτις ἐξ ἴσου ταῖς ἐφ' ἑαυτῆς εὐθείαις κεῖται* (``epipedos-epiphaneia-estin``)
 * **Language Tradition**: Greek
 * **English Translation**: *A plane surface is that which lies evenly with the straight lines on itself*
-* **Noetic & Mathematical Definition**: Euclid's Definition 7 of Book I (ed. Heiberg I, pp. 2–3).
+* **Noetic & Mathematical Definition**: :ref:`Euclid's Definition 7 of Book I <euclid:i.def.7>` (ed. Heiberg I, pp. 2–3).
 * **Occurrences in De Noetica Geometriae (1)**: **Caput IV**: 5. (`LA <caput-4/caput-4.html#occ-term-epipedos-epiphaneia-estin-1>`__ · `EN <caput-4/caput-4-en.html#occ-term-epipedos-epiphaneia-estin-1>`__)
 
 ----
@@ -701,7 +701,7 @@ Erklärungen — Explanations / preliminary definitions
 * **Headword**: *εὐθεῖα γραμμή ἐστιν, ἥτις ἐξ ἴσου τοῖς ἐφ' ἑαυτῆς σημείοις κεῖται* (``eutheia-gramme-estin``)
 * **Language Tradition**: Greek
 * **English Translation**: *A straight line is a line which lies evenly with the points on itself*
-* **Noetic & Mathematical Definition**: Euclid's Definition 4 of Book I (ed. Heiberg I, pp. 2–3).
+* **Noetic & Mathematical Definition**: :ref:`Euclid's Definition 4 of Book I <euclid:i.def.4>` (ed. Heiberg I, pp. 2–3).
 * **Occurrences in De Noetica Geometriae (1)**: **Caput IV**: 4. (`LA <caput-4/caput-4.html#occ-term-eutheia-gramme-estin-1>`__ · `EN <caput-4/caput-4-en.html#occ-term-eutheia-gramme-estin-1>`__)
 
 ----
@@ -1078,7 +1078,7 @@ Omne agens agit propter finem — Every agent acts for an end
 * **Headword**: *οὗ μέρος οὐθέν* (``ou-meros-outhen``)
 * **Language Tradition**: Greek
 * **English Translation**: *That of which there is no part*
-* **Noetic & Mathematical Definition**: Euclid's Definition 1 of a point (Σημεῖόν ἐστιν, οὗ μέρος οὐθέν).
+* **Noetic & Mathematical Definition**: :ref:`Euclid's Definition 1 <euclid:i.def.1>` of a point (Σημεῖόν ἐστιν, οὗ μέρος οὐθέν).
 * **Occurrences in De Noetica Geometriae (1)**: **Caput III**: B) (`LA <caput-3/caput-3.html#occ-term-ou-meros-outhen-1>`__ · `EN <caput-3/caput-3-en.html#occ-term-ou-meros-outhen-1>`__)
 
 ----
@@ -1299,7 +1299,7 @@ Sachverhalt — State of affairs / objective complex
 * **Headword**: *σημεῖον* (``semeion``)
 * **Language Tradition**: Greek
 * **English Translation**: *Point / Sign*
-* **Noetic & Mathematical Definition**: Geometric point (Euclid, Elements I Def. 1).
+* **Noetic & Mathematical Definition**: Geometric point (:ref:`Euclid, Elements I Def. 1 <euclid:i.def.1>`).
 * **Occurrences in De Noetica Geometriae (2)**: **Caput III**: B) (`LA <caput-3/caput-3.html#occ-term-semeion-1>`__ · `EN <caput-3/caput-3-en.html#occ-term-semeion-1>`__), n. 6 (`LA <caput-3/caput-3.html#occ-term-semeion-2>`__ · `EN <caput-3/caput-3-en.html#occ-term-semeion-2>`__)
 
 ----

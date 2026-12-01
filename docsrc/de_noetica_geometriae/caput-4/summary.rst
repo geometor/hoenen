@@ -14,9 +14,6 @@ AI SUMMARY & ANALYSIS — Chapter 4: On the Problem of Exactitude (Part II: On E
    :depth: 3
    :backlinks: none
 
-.. folio:: 0095
-   :page: 95
-
 Executive Summary
 -----------------
 
@@ -39,7 +36,7 @@ Detailed Section-by-Section Outline
        A --> F["§ 4. Exact Figures: Direction, Straight Line, Plane, Angle"]
        A --> G["§ 5. Euclidean vs. Non-Euclidean Geometry: Klein, Hausdorff"]
        A --> H["§ 6. Non-Euclidean Geometry & Human Reason"]
-       A --> I["§ 7. Epistemology: Russell on Euclid I.1 & Intellectus vs. Scientia"]
+       A --> I["§ 7. Epistemology: Russell on Prop. I.1 & Intellectus vs. Scientia"]
 
 Preliminary Remarks (Animadversiones praeviae)
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -73,7 +70,7 @@ Preliminary Remarks (Animadversiones praeviae)
 
 *Text:* :ref:`Latin <caput-4-la-s2>` · :ref:`English <caput-4-en-s2>`
 
-- **Euclid’s Superposition (Book I, Theorem 4):** Euclid proves SAS congruence by translating triangle :math:`ABC` onto triangle :math:`DEF`.
+- **Euclid’s Superposition** (:ref:`Book I, Theorem 4 <euclid:i.4>`): Euclid proves SAS congruence by translating triangle :math:`ABC` onto triangle :math:`DEF`.
 - **Bertrand Russell’s Attack:** In *Principles of Mathematics* (1903), Russell claims motion in geometry has "no logical validity, and strikes every intelligent child as a juggle," arguing that points of space are fixed positions that cannot move.
 - **Hoenen’s Refutation of Russell:**
 
@@ -96,7 +93,7 @@ Preliminary Remarks (Animadversiones praeviae)
   - Poincaré claimed: *"If there were no rigid bodies in nature, there would be no geometry."*
   - Hoenen counters: Geometry requires only the *passive possibility* of continuous extension to receive congruent forms, not physical atomic rigidity or elasticity.
 
-- **Euclid I.4 Proved Statically Without Motion:**
+- :ref:`Euclid I.4 <euclid:i.4>` **Proved Statically Without Motion:**
 
   - Given base point :math:`D`, direction :math:`DE`, side length :math:`DE = AB`, angle :math:`D = A`, and side :math:`DF = AC`, a unique triangle :math:`DEF` is determined.
   - By the principle of individuation, a triangle congruent to :math:`ABC` exists in that location.
@@ -116,9 +113,9 @@ Preliminary Remarks (Animadversiones praeviae)
 - **4. Straight Lines and Curves:**
 
   - A straight line is defined by **constant direction** (*directio constans*).
-  - Vindicates Euclid's Definition 4 (ἐξ ἴσου... κεῖται) and Geminus's definition (ὁμαλὴ καὶ ἀπαρέγκλιtos ῥύσις, uniform and undeflected flow).
+  - Vindicates :ref:`Euclid's Definition 4 <euclid:i.def.4>` (ἐξ ἴσου... κεῖται) and Geminus's definition (ὁμαλὴ καὶ ἀπαρέγκλιtos ῥύσις, uniform and undeflected flow).
 
-- **5. The Plane Surface:** Defined as a surface of constant direction, facing both sides of divided space equally (Euclid, Def. 7).
+- **5. The Plane Surface:** Defined as a surface of constant direction, facing both sides of divided space equally (:ref:`Euclid, Def. 7 <euclid:i.def.7>`).
 - **6. Mathematical Existence of Line and Plane:** Grounded in extension as the principle of individuation: because space is homogeneous, constant directions exist along every trajectory.
 - **7. Connections and Angle:**
 
@@ -134,7 +131,7 @@ Preliminary Remarks (Animadversiones praeviae)
 
 - **9. Direction in Euclid & Equivalence Relations:**
 
-  - Euclid Prop. I.30 proves parallelism is transitive.
+  - :ref:`Euclid Prop. I.30 <euclid:i.30>` proves parallelism is transitive.
   - By the logic of relations, parallelism is reflexive, symmetric, and transitive (an equivalence relation) grounded ontologically in constant direction.
 
 ----
@@ -147,8 +144,8 @@ Preliminary Remarks (Animadversiones praeviae)
 - **Rebuttal of Felix Hausdorff:** Hausdorff claimed mathematics can discard any a priori deduction of Euclidean space unexamined (*ungeprüft ad acta legen*).
 - **Three Classical Errors Hoenen Does Not Commit:**
 
-  1. He does *not* try to prove Postulate V from the other axioms alone (Saccheri's error).
-  2. He does *not* claim Postulate V is immediately self-evident (citing Felix Klein: as the angle sum approaches :math:`180^\circ`, the intersection point recedes to infinity and escapes sensitive discernment).
+  1. He does *not* try to prove :ref:`Postulate V <euclid:i.post.5>` from the other axioms alone (Saccheri's error).
+  2. He does *not* claim :ref:`Postulate V <euclid:i.post.5>` is immediately self-evident (citing Felix Klein: as the angle sum approaches :math:`180^\circ`, the intersection point recedes to infinity and escapes sensitive discernment).
   3. He does *not* substitute an empirical pseudo-axiom (Clavius's equidistant line or Wallis's proportional triangles).
 
 - **The Ontological Status of Non-Euclidean Geometry:**
@@ -169,7 +166,7 @@ Preliminary Remarks (Animadversiones praeviae)
   - Modern critics claim non-Euclidean geometry proves human reason was deceived in holding Euclidean geometry to be necessary.
   - Hoenen refutes this: Classical geometry defined the straight line and plane by **constant direction**. For *those specific entities*, Euclidean geometry is apodictically necessary and unique.
   - Non-Euclidean geometries use the terms "straight line" and "plane" equivocally for geodesics on curved manifolds.
-  - Poincaré was correct in noting that Postulate V completes the definition of the Euclidean straight line and plane.
+  - Poincaré was correct in noting that :ref:`Postulate V <euclid:i.post.5>` completes the definition of the Euclidean straight line and plane.
 
 ----
 
@@ -178,7 +175,7 @@ Preliminary Remarks (Animadversiones praeviae)
 
 *Text:* :ref:`Latin <caput-4-la-s7>` · :ref:`English <caput-4-en-s7>`
 
-- **Bertrand Russell on Euclid I.1:**
+- **Bertrand Russell on** :ref:`Euclid I.1 <euclid:i.1>`:
 
   - Russell attacked Euclid's first proposition (constructing an equilateral triangle) for assuming without proof that the two circles intersect.
   - Hoenen shows that direct abstraction of an exact equilateral triangle from a sensory drawing is impossible. Euclid solves this by an *indirect construction*: the intersection of continuous circumferences is an immediately evident connection of intelligible extension.
