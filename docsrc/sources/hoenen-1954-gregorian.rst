@@ -3,7 +3,6 @@
 :year: 1954
 :era: Gregorian University Scans
 :languages: Latin
-:site_url: https://geometor.github.io/hoenen/
 :excerpt: 217 pp. across 12 chapter/appendix flatbed scan PDFs of Analecta Gregoriana Vol. 64.
 :description: 217 pp. across 12 chapter/appendix flatbed scan PDFs of Analecta Gregoriana Vol. 64.
 :citation_key: hoenen_1954_gregorian
