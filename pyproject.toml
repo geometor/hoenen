@@ -30,3 +30,6 @@ namespaces = true
 
 [tool.setuptools.dynamic]
 version = {attr = "geometor.hoenen.__version__"}
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
