@@ -4,2015 +4,3113 @@
   "author": "Petrus Hubertus Jacobus Hoenen, S.J.",
   "year": 1954,
   "source": "Analecta Gregoriana, Vol. LXIII, Pontifical Gregorian University Press",
+  "folios_dir": "folios",
   "total_scans": 287,
+  "units": [
+    {
+      "slug": "preface",
+      "section": "preface",
+      "unit": "de_noetica_geometriae/preface",
+      "assemble_la": true,
+      "title_la": "Praefatio",
+      "anchor_la": "preface-la",
+      "heading_la": "PRAEFATIO",
+      "rubric_la": "",
+      "include_contents_la": false,
+      "labels_la": []
+    },
+    {
+      "slug": "caput-1",
+      "section": "caput-1",
+      "unit": "de_noetica_geometriae/caput-1",
+      "assemble_la": true,
+      "title_la": "Caput I: De Origine Cognitionis Geometricae et de Eius Problematica",
+      "anchor_la": "caput-1-la",
+      "heading_la": "CAPUT I",
+      "rubric_la": "DE ORIGINE COGNITIONIS GEOMETRICAE — ET DE EIUS PROBLEMATICA",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "caput-1-la-s1",
+          "title": "§ 1. DE LOCO PROPRIO HUIUS INQUISITIONIS IN PHILOSOPHIA.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-1-la-s2",
+          "title": "§ 2. DE ORIGINE NOTIONUM MATHEMATICARUM.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-1-la-s3",
+          "title": "§ 3. DUPLEX PROBLEMA FUNDAMENTALE.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-1-la-s4",
+          "title": "§ 4. DE ARITHMETIZATIONE CONTINUI.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-1-la-s5",
+          "title": "§ 5. DE CRITICA POSTULATI V EUCLIDIS.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-1-la-s6",
+          "title": "§ 6. DE AXIOMATICA QUAE DICITUR.",
+          "underline": "-"
+        }
+      ]
+    },
+    {
+      "slug": "caput-2",
+      "section": "caput-2",
+      "unit": "de_noetica_geometriae/caput-2",
+      "assemble_la": true,
+      "title_la": "Caput II: De Problemate Necessitatis",
+      "anchor_la": "caput-2-la",
+      "heading_la": "CAPUT II",
+      "rubric_la": "DE PROBLEMATE NECESSITATIS",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "caput-2-la-prelim",
+          "title": "*Animadversiones praeviae.*",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-2-la-s1",
+          "title": "§ 1. DE QUIBUSDAM EXEMPLIS ARITHMETICIS.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-2-la-s1-1",
+          "title": "1. *De divisibilitate multitudinis in partes aequales.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s1-2",
+          "title": "2. *De numeris primis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s1-3",
+          "title": "3. *De initiis artis combinatoriae.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s1-4",
+          "title": "4. *Iudicium de additione numerorum :* 7 + 5 = 12.",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s1-4-a",
+          "title": "A) *Methodus Leibnizii.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-2-la-s1-4-b",
+          "title": "B) *Methodus Mercier.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-2-la-s1-4-c",
+          "title": "C) *Deductio logistica.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-2-la-s1-4-conspectus",
+          "title": "*Conspectus.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-2-la-s1-5",
+          "title": "5. *Comparatio horum factorum cum theoriis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s1-6",
+          "title": "6. *Iudicia praevia.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s2",
+          "title": "§ 2. DE NECESSITATE IN IUDICIIS IMMEDIATIS GEOMETRICIS",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-2-la-s2-1",
+          "title": "1. *In geometricis duplex problema.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s2-2",
+          "title": "2. *Extensum et* « *spatium* » (cfr. infra VI, § 2 B).",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s2-3",
+          "title": "3. *De divisibilitate.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s2-4",
+          "title": "4. *De ordine inter puncta.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s2-5",
+          "title": "5. *De axiomate Pasch.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s2-6",
+          "title": "6. *De sectione cylindri et* « *folii Moebii* ».",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s3",
+          "title": "§ 3. DE DOCTRINA QUAE EX HIS FACTIS COLLIGITUR",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-2-la-s3-1",
+          "title": "1. *Comparatio cum legibus physicis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s3-2",
+          "title": "2. *Iterum de theoriis cognitionis geometricae relate ad experientiam.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s3-3",
+          "title": "3. *Iudicia implicita.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s3-4",
+          "title": "4. *Iudicia virtualia.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s4",
+          "title": "§ 4. DE NEXU MATERIALI ET FORMALI [#f17]_",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-2-la-s4-1",
+          "title": "1. *De ipso nexu materiali et formali.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s4-2",
+          "title": "2. *Leges physicae et principia mathematica.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-2-la-s4-3",
+          "title": "3. *De abstractione formali quae dicitur.*",
+          "underline": "~"
+        }
+      ]
+    },
+    {
+      "slug": "caput-3",
+      "section": "caput-3",
+      "unit": "de_noetica_geometriae/caput-3",
+      "assemble_la": true,
+      "title_la": "Caput III: De Problemate Exactitudinis — Pars I",
+      "anchor_la": "caput-3-la",
+      "heading_la": "CAPUT III",
+      "rubric_la": "DE PROBLEMATE EXACTITUDINIS — PARS I — DE EXISTENTIA INDIVISIBILIUM",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "caput-3-la-s1",
+          "title": "§ 1. DE POSITIONE PROBLEMATIS.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-3-la-s1-1",
+          "title": "1. *In quonam consistat problema.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s1-2",
+          "title": "2. *Quaedam historica.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s1-2-a",
+          "title": "A) *Philosophi.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s1-2-b",
+          "title": "B) *Mathematici.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s1-3",
+          "title": "3. *Solutio quaerenda.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s2",
+          "title": "§ 2. DE PRIMIS NOTIONIBUS GEOMETRIAE CLASSICAE.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-3-la-s2-1",
+          "title": "1. *De puncto, linea, superficie.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s2-2",
+          "title": "2. *Divisio entis extensi.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s2-2-a",
+          "title": "A) *Superficies.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-2-b",
+          "title": "B) *Linea et punctum.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-2-c",
+          "title": "C) *De indivisibilibus in rerum natura.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-3",
+          "title": "3. *De dimensionibus.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s2-4",
+          "title": "4. *De obiectione ex* « :term:`*folio Moebii* <folium-moebii>` » *desumpta.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s2-5",
+          "title": "5. *Quae ex his colligantur pro noetica generali.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s2-5-a",
+          "title": "A) *Theoria Aristotelis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-5-b",
+          "title": "B) *Theoria Platonis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-5-c",
+          "title": "C) *Theoria Kantii.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-5-d",
+          "title": "D) *Theoria empirismi.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-6",
+          "title": "6. *De divisibilitate in infinitum.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-3-la-s2-6-a",
+          "title": "A) *De divisibilitate in extensa.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-6-b",
+          "title": "B) *De linea ut « collectione » punctorum.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-6-c",
+          "title": "C) *De aequationibus geometriae analyticae.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-3-la-s2-7",
+          "title": "7. *De geometria ut scientia constructiva.*",
+          "underline": "~"
+        }
+      ]
+    },
+    {
+      "slug": "caput-4",
+      "section": "caput-4",
+      "unit": "de_noetica_geometriae/caput-4",
+      "assemble_la": true,
+      "title_la": "Caput IV: De Problemate Exactitudinis — Pars II",
+      "anchor_la": "caput-4-la",
+      "heading_la": "CAPUT IV",
+      "rubric_la": "DE PROBLEMATE EXACTITUDINIS — PARS II — DE FIGURIS ET RELATIONIBUS EXACTIS",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "caput-4-la-prelim",
+          "title": "*Animadversiones praeviae.*",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-4-la-s1",
+          "title": "§ 1. DE PRINCIPIO INDIVIDUATIONIS IN GEOMETRICIS.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-4-la-s2",
+          "title": "§ 2. DE MOTU IN GEOMETRICIS.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-4-la-s3",
+          "title": "§ 3. DE CONGRUENTIA FIGURARUM.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-4-la-s4",
+          "title": "§ 4. DE FIGURIS EXACTIS.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-4-la-s4-1",
+          "title": "1. *Animadversiones praeviae.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-2",
+          "title": "2. *De notione directionis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-3",
+          "title": "3. *De continuo directionum.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-4",
+          "title": "4. *Curvae et rectae.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-5",
+          "title": "5. *De superficie.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-6",
+          "title": "6. *De existentia rectae et plani.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-6-a",
+          "title": "A) *De linea recta.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-4-la-s4-6-b",
+          "title": "B) *De superficie plana.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-4-la-s4-7",
+          "title": "7. *De connexionibus rectae et plani* [#f15]_.",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-8",
+          "title": "8. *Iterum de notione directionis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s4-9",
+          "title": "9. *De directione apud Euclidem.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-4-la-s5",
+          "title": "§ 5. De geometria Euclidica et non-Euclidica.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-4-la-s6",
+          "title": "§ 6. De geometria non-Euclidica relate ad cognitionem humanae mentis.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-4-la-s7",
+          "title": "§ 7. De geometria classica relate ad philosophiam cognitionis.",
+          "underline": "-"
+        }
+      ]
+    },
+    {
+      "slug": "caput-5",
+      "section": "caput-5",
+      "unit": "de_noetica_geometriae/caput-5",
+      "assemble_la": true,
+      "title_la": "Caput V: De Axiomatica",
+      "anchor_la": "caput-5-la",
+      "heading_la": "CAPUT V",
+      "rubric_la": "DE AXIOMATICA",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "caput-5-la-s1",
+          "title": "§ 1. De methodo axiomatica.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-5-la-s1-1",
+          "title": "1. *De axiomatica stricte dicta.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s1-2",
+          "title": "2. *De methodo Aristotelis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s1-3",
+          "title": "3. *Semi-axiomatica.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s2",
+          "title": "§ 2. De fundamento possibilitatis axiomaticae.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-5-la-s2-1",
+          "title": "1. *De syllogismo verbis expresso.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s2-2",
+          "title": "2. *De syllogismo mentali et verbali noetice spectato.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s2-2-a",
+          "title": "A) *Activitas syllogizans est intuitiva.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s2-2-b",
+          "title": "B) *Activitas syllogizans est naturalis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s3",
+          "title": "§ 3. De executione programmatis axiomatici.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-5-la-s3-1",
+          "title": "1. *Animadversiones praeviae.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s3-2",
+          "title": "2. *Difficultates intrinsecae.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s3-2-a",
+          "title": "A) *Difficultas practica.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s3-2-b",
+          "title": "B) *Difficultas theoretica.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s4",
+          "title": "§ 4. De appellatione ad phantasma in aliis scientiis.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-5-la-s4-1",
+          "title": "1. *Animadversiones generales.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s4-2",
+          "title": "2. *In statuendis primis principiis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s4-3",
+          "title": "3. *In deductione scientifica.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s4-3-a",
+          "title": "A) *De arithmetica.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s4-3-b",
+          "title": "B) *Logistica.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s4-3-recap",
+          "title": "*Recapitulatio.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s4-3-c",
+          "title": "C) *Deductio in aliis scientiis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s4-3-nota",
+          "title": "*Nota de neo-positivismo.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-5-la-s5",
+          "title": "§ 5. DE APPLICATIONE GEOMETRIAE [#f11]_.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-5-la-s5-a",
+          "title": "A) *De applicatione geometriae classicae.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-5-la-s5-b",
+          "title": "B) *De applicabilitate geometriae axiomatice constructae.*",
+          "underline": "~"
+        }
+      ]
+    },
+    {
+      "slug": "caput-6",
+      "section": "caput-6",
+      "unit": "de_noetica_geometriae/caput-6",
+      "assemble_la": true,
+      "title_la": "Caput VI: De Subiecto Fundamentali Geometriae",
+      "anchor_la": "caput-6-la",
+      "heading_la": "CAPUT VI",
+      "rubric_la": "DE SUBIECTO FUNDAMENTALI GEOMETRIAE",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "caput-6-la-s1",
+          "title": "§ 1. Iterata comparatio geometriae euclidicae et non-euclidicae.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-6-la-s2",
+          "title": "§ 2. De extensione ut est subiectum fundamentale geometriae.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-6-la-s2-a",
+          "title": "A. *De extensione corporum.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-6-la-s2-b",
+          "title": "B) *De spatio.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-6-la-s2-c",
+          "title": "C) *De independentia relativa notionis extensionis ab experientia.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-6-la-s3",
+          "title": "§ 3. De extensione successiva [#f5]_.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-6-la-s3-1",
+          "title": "1. *De ipsa notione et eius propriis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-6-la-s3-2",
+          "title": "2. *Conclusiones.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-6-la-s3-2-a",
+          "title": "A) *Exactitudo in relationibus chronometricis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-6-la-s3-2-b",
+          "title": "B) *Specimen particulare analogiae.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-6-la-s3-2-c",
+          "title": "C) *De chronotopo.*",
+          "underline": "^"
+        }
+      ]
+    },
+    {
+      "slug": "caput-7",
+      "section": "caput-7",
+      "unit": "de_noetica_geometriae/caput-7",
+      "assemble_la": true,
+      "title_la": "Caput VII: De Extensione ut est Materia Intelligibilis",
+      "anchor_la": "caput-7-la",
+      "heading_la": "CAPUT VII",
+      "rubric_la": "DE EXTENSIONE — UT EST MATERIA INTELLIGIBILIS",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "caput-7-la-s1",
+          "title": "§ 1. De constructione figurarum geometricarum.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-7-la-s2",
+          "title": "§ 2. De duplici intelligibilitate materiae intelligibilis.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-7-la-s2-1",
+          "title": "1. *De intelligibilitate passivitatis materiae intelligibilis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-7-la-s2-1-a",
+          "title": "A) *De arithmeticis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-7-la-s2-1-b",
+          "title": "B) *De geometricis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-7-la-s2-2",
+          "title": "2. *De intelligibilitate activitatis nostrae.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-7-la-s2-2-a",
+          "title": "A) *In arithmeticis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-7-la-s2-2-b",
+          "title": "B) *In geometricis.*",
+          "underline": "^"
+        },
+        {
+          "anchor": "caput-7-la-s3",
+          "title": "§ 3. De origine noeticae generalis.",
+          "underline": "-"
+        },
+        {
+          "anchor": "caput-7-la-s3-1",
+          "title": "1. *Conspectus generalis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-7-la-s3-2",
+          "title": "2. *De casibus mathematicis.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "caput-7-la-s3-3",
+          "title": "3. *De casibus physicis.*",
+          "underline": "~"
+        }
+      ]
+    },
+    {
+      "slug": "appendix",
+      "section": "appendix",
+      "unit": "de_noetica_geometriae/appendix",
+      "assemble_la": true,
+      "title_la": "Appendix: De Connexionibus Necessariis inter Actus Existentiales",
+      "anchor_la": "appendix-la",
+      "heading_la": "APPENDIX",
+      "rubric_la": "DE CONNEXIONIBUS NECESSARIIS — INTER ACTUS EXISTENTIALES",
+      "include_contents_la": true,
+      "labels_la": [
+        {
+          "anchor": "appendix-la-s1",
+          "title": "§ 1. « Movetur ergo est ».",
+          "underline": "-"
+        },
+        {
+          "anchor": "appendix-la-s2",
+          "title": "§ 2. « Hoc movetur ergo locus est ».",
+          "underline": "-"
+        },
+        {
+          "anchor": "appendix-la-s3",
+          "title": "§ 3. « Hoc movetur, ergo aliud, movens, existit ».",
+          "underline": "-"
+        },
+        {
+          "anchor": "appendix-la-s4",
+          "title": "§ 4. De finalitate in motu.",
+          "underline": "-"
+        },
+        {
+          "anchor": "appendix-la-s4-recap",
+          "title": "*Recapitulatio.*",
+          "underline": "~"
+        },
+        {
+          "anchor": "appendix-la-s5",
+          "title": "§ 5. Quaedam aliae relationes existentiales.",
+          "underline": "-"
+        },
+        {
+          "anchor": "appendix-la-s6",
+          "title": "§ 6. Aristoteles de actu existentiali.",
+          "underline": "-"
+        },
+        {
+          "anchor": "appendix-la-s7",
+          "title": "§ 7. De conceptu ipsius esse.",
+          "underline": "-"
+        },
+        {
+          "anchor": "appendix-la-s7-additions",
+          "title": "Additiones",
+          "underline": "~"
+        }
+      ]
+    },
+    {
+      "slug": "end-index",
+      "section": "end-index",
+      "unit": "de_noetica_geometriae/end-index",
+      "assemble_la": false
+    }
+  ],
   "folios": {
     "0005": {
       "kind": "frontmatter",
       "page": "5",
-      "section": "00_preface",
+      "section": "preface",
       "unit": "de_noetica_geometriae/preface",
+      "path": "folios/0005.png",
       "title": "Praefatio — p. 5"
     },
     "0006": {
       "kind": "frontmatter",
       "page": "6",
-      "section": "00_preface",
+      "section": "preface",
       "unit": "de_noetica_geometriae/preface",
+      "path": "folios/0006.png",
       "title": "Praefatio — p. 6"
     },
     "0007": {
       "kind": "frontmatter",
       "page": "7",
-      "section": "00_preface",
+      "section": "preface",
       "unit": "de_noetica_geometriae/preface",
+      "path": "folios/0007.png",
       "title": "Praefatio — p. 7"
     },
     "0009": {
       "kind": "body",
       "page": "9",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0009.png",
       "title": "Caput I — p. 9"
     },
     "0010": {
       "kind": "body",
       "page": "10",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0010.png",
       "title": "Caput I — p. 10"
     },
     "0011": {
       "kind": "body",
       "page": "11",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0011.png",
       "title": "Caput I — p. 11"
     },
     "0012": {
       "kind": "body",
       "page": "12",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0012.png",
       "title": "Caput I — p. 12"
     },
     "0013": {
       "kind": "body",
       "page": "13",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0013.png",
       "title": "Caput I — p. 13"
     },
     "0014": {
       "kind": "body",
       "page": "14",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0014.png",
       "title": "Caput I — p. 14"
     },
     "0015": {
       "kind": "body",
       "page": "15",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0015.png",
       "title": "Caput I — p. 15"
     },
     "0016": {
       "kind": "body",
       "page": "16",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0016.png",
       "title": "Caput I — p. 16"
     },
     "0017": {
       "kind": "body",
       "page": "17",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0017.png",
       "title": "Caput I — p. 17"
     },
     "0018": {
       "kind": "body",
       "page": "18",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0018.png",
       "title": "Caput I — p. 18"
     },
     "0019": {
       "kind": "body",
       "page": "19",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0019.png",
       "title": "Caput I — p. 19"
     },
     "0020": {
       "kind": "body",
       "page": "20",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0020.png",
       "title": "Caput I — p. 20"
     },
     "0021": {
       "kind": "body",
       "page": "21",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0021.png",
       "title": "Caput I — p. 21"
     },
     "0022": {
       "kind": "body",
       "page": "22",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0022.png",
       "title": "Caput I — p. 22"
     },
     "0023": {
       "kind": "body",
       "page": "23",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0023.png",
       "title": "Caput I — p. 23"
     },
     "0024": {
       "kind": "body",
       "page": "24",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0024.png",
       "title": "Caput I — p. 24"
     },
     "0025": {
       "kind": "body",
       "page": "25",
-      "section": "01_caput_1",
+      "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
+      "path": "folios/0025.png",
       "title": "Caput I — p. 25"
     },
     "0027": {
       "kind": "body",
       "page": "27",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0027.png",
       "title": "Caput II — p. 27"
     },
     "0028": {
       "kind": "body",
       "page": "28",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0028.png",
       "title": "Caput II — p. 28"
     },
     "0029": {
       "kind": "body",
       "page": "29",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0029.png",
       "title": "Caput II — p. 29"
     },
     "0030": {
       "kind": "body",
       "page": "30",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0030.png",
       "title": "Caput II — p. 30"
     },
     "0031": {
       "kind": "body",
       "page": "31",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0031.png",
       "title": "Caput II — p. 31"
     },
     "0032": {
       "kind": "body",
       "page": "32",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0032.png",
       "title": "Caput II — p. 32"
     },
     "0033": {
       "kind": "body",
       "page": "33",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0033.png",
       "title": "Caput II — p. 33"
     },
     "0034": {
       "kind": "body",
       "page": "34",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0034.png",
       "title": "Caput II — p. 34"
     },
     "0035": {
       "kind": "body",
       "page": "35",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0035.png",
       "title": "Caput II — p. 35"
     },
     "0036": {
       "kind": "body",
       "page": "36",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0036.png",
       "title": "Caput II — p. 36"
     },
     "0037": {
       "kind": "body",
       "page": "37",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0037.png",
       "title": "Caput II — p. 37"
     },
     "0038": {
       "kind": "body",
       "page": "38",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0038.png",
       "title": "Caput II — p. 38"
     },
     "0039": {
       "kind": "body",
       "page": "39",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0039.png",
       "title": "Caput II — p. 39"
     },
     "0040": {
       "kind": "body",
       "page": "40",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0040.png",
       "title": "Caput II — p. 40"
     },
     "0041": {
       "kind": "body",
       "page": "41",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0041.png",
       "title": "Caput II — p. 41"
     },
     "0042": {
       "kind": "body",
       "page": "42",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0042.png",
       "title": "Caput II — p. 42"
     },
     "0043": {
       "kind": "body",
       "page": "43",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0043.png",
       "title": "Caput II — p. 43"
     },
     "0044": {
       "kind": "body",
       "page": "44",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0044.png",
       "title": "Caput II — p. 44"
     },
     "0045": {
       "kind": "body",
       "page": "45",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0045.png",
       "title": "Caput II — p. 45"
     },
     "0046": {
       "kind": "body",
       "page": "46",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0046.png",
       "title": "Caput II — p. 46"
     },
     "0047": {
       "kind": "body",
       "page": "47",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0047.png",
       "title": "Caput II — p. 47"
     },
     "0048": {
       "kind": "body",
       "page": "48",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0048.png",
       "title": "Caput II — p. 48"
     },
     "0049": {
       "kind": "body",
       "page": "49",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0049.png",
       "title": "Caput II — p. 49"
     },
     "0050": {
       "kind": "body",
       "page": "50",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0050.png",
       "title": "Caput II — p. 50"
     },
     "0051": {
       "kind": "body",
       "page": "51",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0051.png",
       "title": "Caput II — p. 51"
     },
     "0052": {
       "kind": "body",
       "page": "52",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0052.png",
       "title": "Caput II — p. 52"
     },
     "0053": {
       "kind": "body",
       "page": "53",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0053.png",
       "title": "Caput II — p. 53"
     },
     "0054": {
       "kind": "body",
       "page": "54",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0054.png",
       "title": "Caput II — p. 54"
     },
     "0055": {
       "kind": "body",
       "page": "55",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0055.png",
       "title": "Caput II — p. 55"
     },
     "0056": {
       "kind": "body",
       "page": "56",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0056.png",
       "title": "Caput II — p. 56"
     },
     "0057": {
       "kind": "body",
       "page": "57",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0057.png",
       "title": "Caput II — p. 57"
     },
     "0058": {
       "kind": "body",
       "page": "58",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0058.png",
       "title": "Caput II — p. 58"
     },
     "0059": {
       "kind": "body",
       "page": "59",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0059.png",
       "title": "Caput II — p. 59"
     },
     "0060": {
       "kind": "body",
       "page": "60",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0060.png",
       "title": "Caput II — p. 60"
     },
     "0061": {
       "kind": "body",
       "page": "61",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0061.png",
       "title": "Caput II — p. 61"
     },
     "0062": {
       "kind": "body",
       "page": "62",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0062.png",
       "title": "Caput II — p. 62"
     },
     "0063": {
       "kind": "body",
       "page": "63",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0063.png",
       "title": "Caput II — p. 63"
     },
     "0064": {
       "kind": "body",
       "page": "64",
-      "section": "02_caput_2",
+      "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
+      "path": "folios/0064.png",
       "title": "Caput II — p. 64"
     },
     "0065": {
       "kind": "body",
       "page": "65",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0065.png",
       "title": "Caput III — p. 65"
     },
     "0066": {
       "kind": "body",
       "page": "66",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0066.png",
       "title": "Caput III — p. 66"
     },
     "0067": {
       "kind": "body",
       "page": "67",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0067.png",
       "title": "Caput III — p. 67"
     },
     "0068": {
       "kind": "body",
       "page": "68",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0068.png",
       "title": "Caput III — p. 68"
     },
     "0069": {
       "kind": "body",
       "page": "69",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0069.png",
       "title": "Caput III — p. 69"
     },
     "0070": {
       "kind": "body",
       "page": "70",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0070.png",
       "title": "Caput III — p. 70"
     },
     "0071": {
       "kind": "body",
       "page": "71",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0071.png",
       "title": "Caput III — p. 71"
     },
     "0072": {
       "kind": "body",
       "page": "72",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0072.png",
       "title": "Caput III — p. 72"
     },
     "0073": {
       "kind": "body",
       "page": "73",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0073.png",
       "title": "Caput III — p. 73"
     },
     "0074": {
       "kind": "body",
       "page": "74",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0074.png",
       "title": "Caput III — p. 74"
     },
     "0075": {
       "kind": "body",
       "page": "75",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0075.png",
       "title": "Caput III — p. 75"
     },
     "0076": {
       "kind": "body",
       "page": "76",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
-      "title": "Caput III — p. 76"
+      "path": "folios/0076.png",
+      "title": "Caput III — p. 76",
+      "continues_paragraph": true
     },
     "0077": {
       "kind": "body",
       "page": "77",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0077.png",
       "title": "Caput III — p. 77"
     },
     "0078": {
       "kind": "body",
       "page": "78",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0078.png",
       "title": "Caput III — p. 78"
     },
     "0079": {
       "kind": "body",
       "page": "79",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0079.png",
       "title": "Caput III — p. 79"
     },
     "0080": {
       "kind": "body",
       "page": "80",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0080.png",
       "title": "Caput III — p. 80"
     },
     "0081": {
       "kind": "body",
       "page": "81",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0081.png",
       "title": "Caput III — p. 81"
     },
     "0082": {
       "kind": "body",
       "page": "82",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0082.png",
       "title": "Caput III — p. 82"
     },
     "0083": {
       "kind": "body",
       "page": "83",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0083.png",
       "title": "Caput III — p. 83"
     },
     "0084": {
       "kind": "body",
       "page": "84",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0084.png",
       "title": "Caput III — p. 84"
     },
     "0085": {
       "kind": "body",
       "page": "85",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0085.png",
       "title": "Caput III — p. 85"
     },
     "0086": {
       "kind": "body",
       "page": "86",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0086.png",
       "title": "Caput III — p. 86"
     },
     "0087": {
       "kind": "body",
       "page": "87",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0087.png",
       "title": "Caput III — p. 87"
     },
     "0088": {
       "kind": "body",
       "page": "88",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0088.png",
       "title": "Caput III — p. 88"
     },
     "0089": {
       "kind": "body",
       "page": "89",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0089.png",
       "title": "Caput III — p. 89"
     },
     "0090": {
       "kind": "body",
       "page": "90",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0090.png",
       "title": "Caput III — p. 90"
     },
     "0091": {
       "kind": "body",
       "page": "91",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0091.png",
       "title": "Caput III — p. 91"
     },
     "0092": {
       "kind": "body",
       "page": "92",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0092.png",
       "title": "Caput III — p. 92"
     },
     "0093": {
       "kind": "body",
       "page": "93",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0093.png",
       "title": "Caput III — p. 93"
     },
     "0094": {
       "kind": "body",
       "page": "94",
-      "section": "03_caput_3",
+      "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
+      "path": "folios/0094.png",
       "title": "Caput III — p. 94"
     },
     "0095": {
       "kind": "body",
       "page": "95",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0095.png",
       "title": "Caput IV — p. 95"
     },
     "0096": {
       "kind": "body",
       "page": "96",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0096.png",
       "title": "Caput IV — p. 96"
     },
     "0097": {
       "kind": "body",
       "page": "97",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0097.png",
       "title": "Caput IV — p. 97"
     },
     "0098": {
       "kind": "body",
       "page": "98",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0098.png",
       "title": "Caput IV — p. 98"
     },
     "0099": {
       "kind": "body",
       "page": "99",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0099.png",
       "title": "Caput IV — p. 99"
     },
     "0100": {
       "kind": "body",
       "page": "100",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0100.png",
       "title": "Caput IV — p. 100"
     },
     "0101": {
       "kind": "body",
       "page": "101",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0101.png",
       "title": "Caput IV — p. 101"
     },
     "0102": {
       "kind": "body",
       "page": "102",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0102.png",
       "title": "Caput IV — p. 102"
     },
     "0103": {
       "kind": "body",
       "page": "103",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0103.png",
       "title": "Caput IV — p. 103"
     },
     "0104": {
       "kind": "body",
       "page": "104",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0104.png",
       "title": "Caput IV — p. 104"
     },
     "0105": {
       "kind": "body",
       "page": "105",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0105.png",
       "title": "Caput IV — p. 105"
     },
     "0106": {
       "kind": "body",
       "page": "106",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0106.png",
       "title": "Caput IV — p. 106"
     },
     "0107": {
       "kind": "body",
       "page": "107",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0107.png",
       "title": "Caput IV — p. 107"
     },
     "0108": {
       "kind": "body",
       "page": "108",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0108.png",
       "title": "Caput IV — p. 108"
     },
     "0109": {
       "kind": "body",
       "page": "109",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0109.png",
       "title": "Caput IV — p. 109"
     },
     "0110": {
       "kind": "body",
       "page": "110",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0110.png",
       "title": "Caput IV — p. 110"
     },
     "0111": {
       "kind": "body",
       "page": "111",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0111.png",
       "title": "Caput IV — p. 111"
     },
     "0112": {
       "kind": "body",
       "page": "112",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0112.png",
       "title": "Caput IV — p. 112"
     },
     "0113": {
       "kind": "body",
       "page": "113",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0113.png",
       "title": "Caput IV — p. 113"
     },
     "0114": {
       "kind": "body",
       "page": "114",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0114.png",
       "title": "Caput IV — p. 114"
     },
     "0115": {
       "kind": "body",
       "page": "115",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0115.png",
       "title": "Caput IV — p. 115"
     },
     "0116": {
       "kind": "body",
       "page": "116",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0116.png",
       "title": "Caput IV — p. 116"
     },
     "0117": {
       "kind": "body",
       "page": "117",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0117.png",
       "title": "Caput IV — p. 117"
     },
     "0118": {
       "kind": "body",
       "page": "118",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0118.png",
       "title": "Caput IV — p. 118"
     },
     "0119": {
       "kind": "body",
       "page": "119",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0119.png",
       "title": "Caput IV — p. 119"
     },
     "0120": {
       "kind": "body",
       "page": "120",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0120.png",
       "title": "Caput IV — p. 120"
     },
     "0121": {
       "kind": "body",
       "page": "121",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
-      "title": "Caput IV — p. 121"
+      "path": "folios/0121.png",
+      "title": "Caput IV — p. 121",
+      "continues_paragraph": true
     },
     "0122": {
       "kind": "body",
       "page": "122",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0122.png",
       "title": "Caput IV — p. 122"
     },
     "0123": {
       "kind": "body",
       "page": "123",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0123.png",
       "title": "Caput IV — p. 123"
     },
     "0124": {
       "kind": "body",
       "page": "124",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0124.png",
       "title": "Caput IV — p. 124"
     },
     "0125": {
       "kind": "body",
       "page": "125",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0125.png",
       "title": "Caput IV — p. 125"
     },
     "0126": {
       "kind": "body",
       "page": "126",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0126.png",
       "title": "Caput IV — p. 126"
     },
     "0127": {
       "kind": "body",
       "page": "127",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0127.png",
       "title": "Caput IV — p. 127"
     },
     "0128": {
       "kind": "body",
       "page": "128",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0128.png",
       "title": "Caput IV — p. 128"
     },
     "0129": {
       "kind": "body",
       "page": "129",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0129.png",
       "title": "Caput IV — p. 129"
     },
     "0130": {
       "kind": "body",
       "page": "130",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0130.png",
       "title": "Caput IV — p. 130"
     },
     "0131": {
       "kind": "body",
       "page": "131",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
-      "title": "Caput IV — p. 131"
+      "path": "folios/0131.png",
+      "title": "Caput IV — p. 131",
+      "continues_paragraph": true
     },
     "0132": {
       "kind": "body",
       "page": "132",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
-      "title": "Caput IV — p. 132"
+      "path": "folios/0132.png",
+      "title": "Caput IV — p. 132",
+      "continues_paragraph": true
     },
     "0133": {
       "kind": "body",
       "page": "133",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0133.png",
       "title": "Caput IV — p. 133"
     },
     "0134": {
       "kind": "body",
       "page": "134",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0134.png",
       "title": "Caput IV — p. 134"
     },
     "0135": {
       "kind": "body",
       "page": "135",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0135.png",
       "title": "Caput IV — p. 135"
     },
     "0136": {
       "kind": "body",
       "page": "136",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0136.png",
       "title": "Caput IV — p. 136"
     },
     "0137": {
       "kind": "body",
       "page": "137",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0137.png",
       "title": "Caput IV — p. 137"
     },
     "0138": {
       "kind": "body",
       "page": "138",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0138.png",
       "title": "Caput IV — p. 138"
     },
     "0139": {
       "kind": "body",
       "page": "139",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0139.png",
       "title": "Caput IV — p. 139"
     },
     "0140": {
       "kind": "body",
       "page": "140",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0140.png",
       "title": "Caput IV — p. 140"
     },
     "0141": {
       "kind": "body",
       "page": "141",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0141.png",
       "title": "Caput IV — p. 141"
     },
     "0142": {
       "kind": "body",
       "page": "142",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0142.png",
       "title": "Caput IV — p. 142"
     },
     "0143": {
       "kind": "body",
       "page": "143",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0143.png",
       "title": "Caput IV — p. 143"
     },
     "0144": {
       "kind": "body",
       "page": "144",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0144.png",
       "title": "Caput IV — p. 144"
     },
     "0145": {
       "kind": "body",
       "page": "145",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0145.png",
       "title": "Caput IV — p. 145"
     },
     "0146": {
       "kind": "body",
       "page": "146",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
-      "title": "Caput IV — p. 146"
+      "path": "folios/0146.png",
+      "title": "Caput IV — p. 146",
+      "continues_paragraph": true
     },
     "0147": {
       "kind": "body",
       "page": "147",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0147.png",
       "title": "Caput IV — p. 147"
     },
     "0148": {
       "kind": "body",
       "page": "148",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0148.png",
       "title": "Caput IV — p. 148"
     },
     "0149": {
       "kind": "body",
       "page": "149",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0149.png",
       "title": "Caput IV — p. 149"
     },
     "0150": {
       "kind": "body",
       "page": "150",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0150.png",
       "title": "Caput IV — p. 150"
     },
     "0151": {
       "kind": "body",
       "page": "151",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0151.png",
       "title": "Caput IV — p. 151"
     },
     "0152": {
       "kind": "body",
       "page": "152",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0152.png",
       "title": "Caput IV — p. 152"
     },
     "0153": {
       "kind": "body",
       "page": "153",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0153.png",
       "title": "Caput IV — p. 153"
     },
     "0154": {
       "kind": "body",
       "page": "154",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0154.png",
       "title": "Caput IV — p. 154"
     },
     "0155": {
       "kind": "body",
       "page": "155",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0155.png",
       "title": "Caput IV — p. 155"
     },
     "0156": {
       "kind": "body",
       "page": "156",
-      "section": "04_caput_4",
+      "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
+      "path": "folios/0156.png",
       "title": "Caput IV — p. 156"
     },
     "0157": {
       "kind": "body",
       "page": "157",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0157.png",
       "title": "Caput V — p. 157"
     },
     "0158": {
       "kind": "body",
       "page": "158",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0158.png",
       "title": "Caput V — p. 158"
     },
     "0159": {
       "kind": "body",
       "page": "159",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0159.png",
       "title": "Caput V — p. 159"
     },
     "0160": {
       "kind": "body",
       "page": "160",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0160.png",
       "title": "Caput V — p. 160"
     },
     "0161": {
       "kind": "body",
       "page": "161",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0161.png",
       "title": "Caput V — p. 161"
     },
     "0162": {
       "kind": "body",
       "page": "162",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0162.png",
       "title": "Caput V — p. 162"
     },
     "0163": {
       "kind": "body",
       "page": "163",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0163.png",
       "title": "Caput V — p. 163"
     },
     "0164": {
       "kind": "body",
       "page": "164",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
-      "title": "Caput V — p. 164"
+      "path": "folios/0164.png",
+      "title": "Caput V — p. 164",
+      "continues_paragraph": true
     },
     "0165": {
       "kind": "body",
       "page": "165",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0165.png",
       "title": "Caput V — p. 165"
     },
     "0166": {
       "kind": "body",
       "page": "166",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0166.png",
       "title": "Caput V — p. 166"
     },
     "0167": {
       "kind": "body",
       "page": "167",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0167.png",
       "title": "Caput V — p. 167"
     },
     "0168": {
       "kind": "body",
       "page": "168",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0168.png",
       "title": "Caput V — p. 168"
     },
     "0169": {
       "kind": "body",
       "page": "169",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0169.png",
       "title": "Caput V — p. 169"
     },
     "0170": {
       "kind": "body",
       "page": "170",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0170.png",
       "title": "Caput V — p. 170"
     },
     "0171": {
       "kind": "body",
       "page": "171",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0171.png",
       "title": "Caput V — p. 171"
     },
     "0172": {
       "kind": "body",
       "page": "172",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0172.png",
       "title": "Caput V — p. 172"
     },
     "0173": {
       "kind": "body",
       "page": "173",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0173.png",
       "title": "Caput V — p. 173"
     },
     "0174": {
       "kind": "body",
       "page": "174",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0174.png",
       "title": "Caput V — p. 174"
     },
     "0175": {
       "kind": "body",
       "page": "175",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0175.png",
       "title": "Caput V — p. 175"
     },
     "0176": {
       "kind": "body",
       "page": "176",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0176.png",
       "title": "Caput V — p. 176"
     },
     "0177": {
       "kind": "body",
       "page": "177",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0177.png",
       "title": "Caput V — p. 177"
     },
     "0178": {
       "kind": "body",
       "page": "178",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
-      "title": "Caput V — p. 178"
+      "path": "folios/0178.png",
+      "title": "Caput V — p. 178",
+      "continues_paragraph": true
     },
     "0179": {
       "kind": "body",
       "page": "179",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0179.png",
       "title": "Caput V — p. 179"
     },
     "0180": {
       "kind": "body",
       "page": "180",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0180.png",
       "title": "Caput V — p. 180"
     },
     "0181": {
       "kind": "body",
       "page": "181",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0181.png",
       "title": "Caput V — p. 181"
     },
     "0182": {
       "kind": "body",
       "page": "182",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0182.png",
       "title": "Caput V — p. 182"
     },
     "0183": {
       "kind": "body",
       "page": "183",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0183.png",
       "title": "Caput V — p. 183"
     },
     "0184": {
       "kind": "body",
       "page": "184",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0184.png",
       "title": "Caput V — p. 184"
     },
     "0185": {
       "kind": "body",
       "page": "185",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0185.png",
       "title": "Caput V — p. 185"
     },
     "0186": {
       "kind": "body",
       "page": "186",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0186.png",
       "title": "Caput V — p. 186"
     },
     "0187": {
       "kind": "body",
       "page": "187",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0187.png",
       "title": "Caput V — p. 187"
     },
     "0188": {
       "kind": "body",
       "page": "188",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0188.png",
       "title": "Caput V — p. 188"
     },
     "0189": {
       "kind": "body",
       "page": "189",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0189.png",
       "title": "Caput V — p. 189"
     },
     "0190": {
       "kind": "body",
       "page": "190",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0190.png",
       "title": "Caput V — p. 190"
     },
     "0191": {
       "kind": "body",
       "page": "191",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0191.png",
       "title": "Caput V — p. 191"
     },
     "0192": {
       "kind": "body",
       "page": "192",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0192.png",
       "title": "Caput V — p. 192"
     },
     "0193": {
       "kind": "body",
       "page": "193",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0193.png",
       "title": "Caput V — p. 193"
     },
     "0194": {
       "kind": "body",
       "page": "194",
-      "section": "05_caput_5",
+      "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
+      "path": "folios/0194.png",
       "title": "Caput V — p. 194"
     },
     "0195": {
       "kind": "body",
       "page": "195",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0195.png",
       "title": "Caput VI — p. 195"
     },
     "0196": {
       "kind": "body",
       "page": "196",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0196.png",
       "title": "Caput VI — p. 196"
     },
     "0197": {
       "kind": "body",
       "page": "197",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0197.png",
       "title": "Caput VI — p. 197"
     },
     "0198": {
       "kind": "body",
       "page": "198",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
-      "title": "Caput VI — p. 198"
+      "path": "folios/0198.png",
+      "title": "Caput VI — p. 198",
+      "continues_paragraph": true
     },
     "0199": {
       "kind": "body",
       "page": "199",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0199.png",
       "title": "Caput VI — p. 199"
     },
     "0200": {
       "kind": "body",
       "page": "200",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0200.png",
       "title": "Caput VI — p. 200"
     },
     "0201": {
       "kind": "body",
       "page": "201",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0201.png",
       "title": "Caput VI — p. 201"
     },
     "0202": {
       "kind": "body",
       "page": "202",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0202.png",
       "title": "Caput VI — p. 202"
     },
     "0203": {
       "kind": "body",
       "page": "203",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0203.png",
       "title": "Caput VI — p. 203"
     },
     "0204": {
       "kind": "body",
       "page": "204",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
-      "title": "Caput VI — p. 204"
+      "path": "folios/0204.png",
+      "title": "Caput VI — p. 204",
+      "continues_paragraph": true
     },
     "0205": {
       "kind": "body",
       "page": "205",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0205.png",
       "title": "Caput VI — p. 205"
     },
     "0206": {
       "kind": "body",
       "page": "206",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0206.png",
       "title": "Caput VI — p. 206"
     },
     "0207": {
       "kind": "body",
       "page": "207",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0207.png",
       "title": "Caput VI — p. 207"
     },
     "0208": {
       "kind": "body",
       "page": "208",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0208.png",
       "title": "Caput VI — p. 208"
     },
     "0209": {
       "kind": "body",
       "page": "209",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0209.png",
       "title": "Caput VI — p. 209"
     },
     "0210": {
       "kind": "body",
       "page": "210",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0210.png",
       "title": "Caput VI — p. 210"
     },
     "0211": {
       "kind": "body",
       "page": "211",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0211.png",
       "title": "Caput VI — p. 211"
     },
     "0212": {
       "kind": "body",
       "page": "212",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0212.png",
       "title": "Caput VI — p. 212"
     },
     "0213": {
       "kind": "body",
       "page": "213",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0213.png",
       "title": "Caput VI — p. 213"
     },
     "0214": {
       "kind": "body",
       "page": "214",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0214.png",
       "title": "Caput VI — p. 214"
     },
     "0215": {
       "kind": "body",
       "page": "215",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0215.png",
       "title": "Caput VI — p. 215"
     },
     "0216": {
       "kind": "body",
       "page": "216",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0216.png",
       "title": "Caput VI — p. 216"
     },
     "0217": {
       "kind": "body",
       "page": "217",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0217.png",
       "title": "Caput VI — p. 217"
     },
     "0218": {
       "kind": "body",
       "page": "218",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0218.png",
       "title": "Caput VI — p. 218"
     },
     "0219": {
       "kind": "body",
       "page": "219",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0219.png",
       "title": "Caput VI — p. 219"
     },
     "0220": {
       "kind": "body",
       "page": "220",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0220.png",
       "title": "Caput VI — p. 220"
     },
     "0221": {
       "kind": "body",
       "page": "221",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0221.png",
       "title": "Caput VI — p. 221"
     },
     "0222": {
       "kind": "body",
       "page": "222",
-      "section": "06_caput_6",
+      "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
+      "path": "folios/0222.png",
       "title": "Caput VI — p. 222"
     },
     "0223": {
       "kind": "body",
       "page": "223",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0223.png",
       "title": "Caput VII — p. 223"
     },
     "0224": {
       "kind": "body",
       "page": "224",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0224.png",
       "title": "Caput VII — p. 224"
     },
     "0225": {
       "kind": "body",
       "page": "225",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0225.png",
       "title": "Caput VII — p. 225"
     },
     "0226": {
       "kind": "body",
       "page": "226",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0226.png",
       "title": "Caput VII — p. 226"
     },
     "0227": {
       "kind": "body",
       "page": "227",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0227.png",
       "title": "Caput VII — p. 227"
     },
     "0228": {
       "kind": "body",
       "page": "228",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0228.png",
       "title": "Caput VII — p. 228"
     },
     "0229": {
       "kind": "body",
       "page": "229",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0229.png",
       "title": "Caput VII — p. 229"
     },
     "0230": {
       "kind": "body",
       "page": "230",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0230.png",
       "title": "Caput VII — p. 230"
     },
     "0231": {
       "kind": "body",
       "page": "231",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0231.png",
       "title": "Caput VII — p. 231"
     },
     "0232": {
       "kind": "body",
       "page": "232",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0232.png",
       "title": "Caput VII — p. 232"
     },
     "0233": {
       "kind": "body",
       "page": "233",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0233.png",
       "title": "Caput VII — p. 233"
     },
     "0234": {
       "kind": "body",
       "page": "234",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0234.png",
       "title": "Caput VII — p. 234"
     },
     "0235": {
       "kind": "body",
       "page": "235",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0235.png",
       "title": "Caput VII — p. 235"
     },
     "0236": {
       "kind": "body",
       "page": "236",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0236.png",
       "title": "Caput VII — p. 236"
     },
     "0237": {
       "kind": "body",
       "page": "237",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0237.png",
       "title": "Caput VII — p. 237"
     },
     "0238": {
       "kind": "body",
       "page": "238",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0238.png",
       "title": "Caput VII — p. 238"
     },
     "0239": {
       "kind": "body",
       "page": "239",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0239.png",
       "title": "Caput VII — p. 239"
     },
     "0240": {
       "kind": "body",
       "page": "240",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0240.png",
       "title": "Caput VII — p. 240"
     },
     "0241": {
       "kind": "body",
       "page": "241",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0241.png",
       "title": "Caput VII — p. 241"
     },
     "0242": {
       "kind": "body",
       "page": "242",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0242.png",
       "title": "Caput VII — p. 242"
     },
     "0243": {
       "kind": "body",
       "page": "243",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0243.png",
       "title": "Caput VII — p. 243"
     },
     "0244": {
       "kind": "body",
       "page": "244",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0244.png",
       "title": "Caput VII — p. 244"
     },
     "0245": {
       "kind": "body",
       "page": "245",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0245.png",
       "title": "Caput VII — p. 245"
     },
     "0246": {
       "kind": "body",
       "page": "246",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0246.png",
       "title": "Caput VII — p. 246"
     },
     "0247": {
       "kind": "body",
       "page": "247",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0247.png",
       "title": "Caput VII — p. 247"
     },
     "0248": {
       "kind": "body",
       "page": "248",
-      "section": "07_caput_7",
+      "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
+      "path": "folios/0248.png",
       "title": "Caput VII — p. 248"
     },
     "0249": {
       "kind": "body",
       "page": "249",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0249.png",
       "title": "Appendix — p. 249"
     },
     "0250": {
       "kind": "body",
       "page": "250",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0250.png",
       "title": "Appendix — p. 250"
     },
     "0251": {
       "kind": "body",
       "page": "251",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0251.png",
       "title": "Appendix — p. 251"
     },
     "0252": {
       "kind": "body",
       "page": "252",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0252.png",
       "title": "Appendix — p. 252"
     },
     "0253": {
       "kind": "body",
       "page": "253",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0253.png",
       "title": "Appendix — p. 253"
     },
     "0254": {
       "kind": "body",
       "page": "254",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0254.png",
       "title": "Appendix — p. 254"
     },
     "0255": {
       "kind": "body",
       "page": "255",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0255.png",
       "title": "Appendix — p. 255"
     },
     "0256": {
       "kind": "body",
       "page": "256",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0256.png",
       "title": "Appendix — p. 256"
     },
     "0257": {
       "kind": "body",
       "page": "257",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0257.png",
       "title": "Appendix — p. 257"
     },
     "0258": {
       "kind": "body",
       "page": "258",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0258.png",
       "title": "Appendix — p. 258"
     },
     "0259": {
       "kind": "body",
       "page": "259",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0259.png",
       "title": "Appendix — p. 259"
     },
     "0260": {
       "kind": "body",
       "page": "260",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0260.png",
       "title": "Appendix — p. 260"
     },
     "0261": {
       "kind": "body",
       "page": "261",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0261.png",
       "title": "Appendix — p. 261"
     },
     "0262": {
       "kind": "body",
       "page": "262",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0262.png",
       "title": "Appendix — p. 262"
     },
     "0263": {
       "kind": "body",
       "page": "263",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
-      "title": "Appendix — p. 263"
+      "path": "folios/0263.png",
+      "title": "Appendix — p. 263",
+      "continues_paragraph": true
     },
     "0264": {
       "kind": "body",
       "page": "264",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0264.png",
       "title": "Appendix — p. 264"
     },
     "0265": {
       "kind": "body",
       "page": "265",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0265.png",
       "title": "Appendix — p. 265"
     },
     "0266": {
       "kind": "body",
       "page": "266",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0266.png",
       "title": "Appendix — p. 266"
     },
     "0267": {
       "kind": "body",
       "page": "267",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0267.png",
       "title": "Appendix — p. 267"
     },
     "0268": {
       "kind": "body",
       "page": "268",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0268.png",
       "title": "Appendix — p. 268"
     },
     "0269": {
       "kind": "body",
       "page": "269",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0269.png",
       "title": "Appendix — p. 269"
     },
     "0270": {
       "kind": "body",
       "page": "270",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0270.png",
       "title": "Appendix — p. 270"
     },
     "0271": {
       "kind": "body",
       "page": "271",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
-      "title": "Appendix — p. 271"
+      "path": "folios/0271.png",
+      "title": "Appendix — p. 271",
+      "continues_paragraph": true
     },
     "0272": {
       "kind": "body",
       "page": "272",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0272.png",
       "title": "Appendix — p. 272"
     },
     "0273": {
       "kind": "body",
       "page": "273",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0273.png",
       "title": "Appendix — p. 273"
     },
     "0274": {
       "kind": "body",
       "page": "274",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0274.png",
       "title": "Appendix — p. 274"
     },
     "0275": {
       "kind": "body",
       "page": "275",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0275.png",
       "title": "Appendix — p. 275"
     },
     "0276": {
       "kind": "body",
       "page": "276",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0276.png",
       "title": "Appendix — p. 276"
     },
     "0277": {
       "kind": "body",
       "page": "277",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0277.png",
       "title": "Appendix — p. 277"
     },
     "0278": {
       "kind": "body",
       "page": "278",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0278.png",
       "title": "Appendix — p. 278"
     },
     "0279": {
       "kind": "body",
       "page": "279",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0279.png",
       "title": "Appendix — p. 279"
     },
     "0280": {
       "kind": "body",
       "page": "280",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0280.png",
       "title": "Appendix — p. 280"
     },
     "0281": {
       "kind": "body",
       "page": "281",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0281.png",
       "title": "Appendix — p. 281"
     },
     "0282": {
       "kind": "body",
       "page": "282",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0282.png",
       "title": "Appendix — p. 282"
     },
     "0283": {
       "kind": "body",
       "page": "283",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0283.png",
       "title": "Appendix — p. 283"
     },
     "0284": {
       "kind": "body",
       "page": "284",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0284.png",
       "title": "Appendix — p. 284"
     },
     "0285": {
       "kind": "body",
       "page": "285",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0285.png",
       "title": "Appendix — p. 285"
     },
     "0286": {
       "kind": "body",
       "page": "286",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0286.png",
       "title": "Appendix — p. 286"
     },
     "0287": {
       "kind": "body",
       "page": "287",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0287.png",
       "title": "Appendix — p. 287"
     },
     "0288": {
       "kind": "body",
       "page": "288",
-      "section": "08_appendix",
+      "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
+      "path": "folios/0288.png",
       "title": "Appendix — p. 288"
     },
     "0289": {
       "kind": "index",
       "page": "289",
-      "section": "09_index",
+      "section": "end-index",
       "unit": "de_noetica_geometriae/end-index",
+      "path": "folios/0289.png",
       "title": "Index Analyticus — p. 289"
     },
     "0290": {
       "kind": "index",
       "page": "290",
-      "section": "09_index",
+      "section": "end-index",
       "unit": "de_noetica_geometriae/end-index",
+      "path": "folios/0290.png",
       "title": "Index Analyticus — p. 290"
     },
     "0291": {
       "kind": "index",
       "page": "291",
-      "section": "09_index",
+      "section": "end-index",
       "unit": "de_noetica_geometriae/end-index",
+      "path": "folios/0291.png",
       "title": "Index Analyticus — p. 291"
     },
     "0292": {
       "kind": "index",
       "page": "292",
-      "section": "09_index",
+      "section": "end-index",
       "unit": "de_noetica_geometriae/end-index",
+      "path": "folios/0292.png",
       "title": "Index Analyticus — p. 292"
     },
     "0293": {
       "kind": "index",
       "page": "293",
-      "section": "09_index",
+      "section": "end-index",
       "unit": "de_noetica_geometriae/end-index",
+      "path": "folios/0293.png",
       "title": "Index Analyticus — p. 293"
     }
   },

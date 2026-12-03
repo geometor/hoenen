@@ -2,6 +2,12 @@
 changelog
 =========
 
+0.2.4 (2026-12-03)
+------------------
+
+- **Canonical Flat ``folios/`` & Source-First Assembly**: Flattened legacy nested chapter directories (``00_preface``..``09_index``) into canonical ``resources/de_noetica_geometriae/folios/`` (preserving 11 partial/photo archival reference scans under ``reference_scans/``), updated ``folio_map.json`` to canonical ``raw.githubusercontent.com/.../folios/<NNNN>.png`` URLs, upgraded ``structure_map.json`` with flat ``folios/<NNNN>.png`` paths, declarative unit/label specs, and preserved ``collections``.
+- **100% Cold-Rebuild Source Architecture**: Migrated all non-folio editorial tracks (``en/``, ``summaries/``, stripped ``notes/``, and ``frontmatter/``) into ``resources/de_noetica_geometriae/``, upgraded ``src/geometor/hoenen/assemble.py`` so ``publish assemble`` compiles 100% of ``docsrc/de_noetica_geometriae/`` strictly from ``resources/de_noetica_geometriae/`` with ``0`` diffs under ``--check``, refreshed GitHub provenance URLs in all 10 ``notes.rst`` files to ``folios/<NNNN>.*``, and added a cold-rebuild byte-for-byte parity test in ``tests/test_assemble.py``.
+
 0.2.3 (2026-12-01)
 ------------------
 
