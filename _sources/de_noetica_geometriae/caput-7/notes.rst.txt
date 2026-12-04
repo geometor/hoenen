@@ -165,107 +165,107 @@ Every paragraph and figure in this section is compiled directly from visually ve
    * - ``0223``
      - 223
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0223.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0223.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0223.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0223.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0223.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0223.notes.rst>`_
    * - ``0224``
      - 224
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0224.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0224.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0224.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0224.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0224.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0224.notes.rst>`_
    * - ``0225``
      - 225
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0225.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0225.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0225.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0225.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0225.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0225.notes.rst>`_
    * - ``0226``
      - 226
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0226.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0226.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0226.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0226.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0226.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0226.notes.rst>`_
    * - ``0227``
      - 227
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0227.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0227.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0227.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0227.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0227.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0227.notes.rst>`_
    * - ``0228``
      - 228
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0228.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0228.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0228.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0228.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0228.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0228.notes.rst>`_
    * - ``0229``
      - 229
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0229.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0229.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0229.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0229.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0229.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0229.notes.rst>`_
    * - ``0230``
      - 230
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0230.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0230.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0230.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0230.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0230.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0230.notes.rst>`_
    * - ``0231``
      - 231
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0231.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0231.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0231.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0231.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0231.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0231.notes.rst>`_
    * - ``0232``
      - 232
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0232.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0232.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0232.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0232.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0232.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0232.notes.rst>`_
    * - ``0233``
      - 233
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0233.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0233.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0233.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0233.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0233.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0233.notes.rst>`_
    * - ``0234``
      - 234
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0234.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0234.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0234.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0234.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0234.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0234.notes.rst>`_
    * - ``0235``
      - 235
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0235.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0235.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0235.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0235.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0235.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0235.notes.rst>`_
    * - ``0236``
      - 236
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0236.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0236.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0236.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0236.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0236.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0236.notes.rst>`_
    * - ``0237``
      - 237
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0237.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0237.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0237.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0237.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0237.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0237.notes.rst>`_
    * - ``0238``
      - 238
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0238.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0238.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0238.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0238.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0238.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0238.notes.rst>`_
    * - ``0239``
      - 239
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0239.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0239.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0239.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0239.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0239.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0239.notes.rst>`_
    * - ``0240``
      - 240
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0240.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0240.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0240.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0240.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0240.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0240.notes.rst>`_
    * - ``0241``
      - 241
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0241.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0241.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0241.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0241.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0241.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0241.notes.rst>`_
    * - ``0242``
      - 242
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0242.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0242.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0242.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0242.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0242.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0242.notes.rst>`_
    * - ``0243``
      - 243
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0243.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0243.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0243.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0243.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0243.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0243.notes.rst>`_
    * - ``0244``
      - 244
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0244.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0244.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0244.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0244.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0244.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0244.notes.rst>`_
    * - ``0245``
      - 245
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0245.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0245.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0245.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0245.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0245.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0245.notes.rst>`_
    * - ``0246``
      - 246
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0246.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0246.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0246.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0246.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0246.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0246.notes.rst>`_
    * - ``0247``
      - 247
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0247.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0247.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0247.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0247.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0247.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0247.notes.rst>`_
    * - ``0248``
      - 248
      - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/07_caput_7/0248.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0248.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/07_caput_7/0248.notes.rst>`_
+     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0248.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0248.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0248.notes.rst>`_
 
 * **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_noetica_geometriae/caput-7 <https://github.com/geometor/hoenen/blob/main/docsrc/de_noetica_geometriae/caput-7>`_.
 

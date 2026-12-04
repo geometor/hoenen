@@ -5,14 +5,24 @@ geometor.hoenen.assemble
 
 .. autoapi-nested-parse::
 
-   Auditable folio-to-codex assembly pipeline for GEOMETOR Hoenen.
+   Auditable source-first folio-to-codex assembly pipeline for GEOMETOR Hoenen.
 
-   Compiles the 287 visually verified Latin folio transcriptions under
-   ``resources/de_noetica_geometriae/{00_preface..09_index}/`` into the
-   Book Codex units under ``docsrc/de_noetica_geometriae/``, maintains
-   ``resources/de_noetica_geometriae/structure_map.json``, synchronizes
-   archival graphics (e.g. ``0172.g1.{png,svg}``), and injects live GitHub
-   scholar-audit provenance tables into every chapter's ``notes.rst``.
+   Compiles 100% of ``docsrc/de_noetica_geometriae/`` strictly from canonical
+   source assets under ``resources/de_noetica_geometriae/``:
+
+   - ``folios/`` — 287 visually verified 300-DPI scans, Latin ``<NNNN>.rst``
+     transcriptions, ``<NNNN>.notes.rst`` decision logs, and ``<NNNN>.json`` /
+     ``.g<k>.{png,svg}`` calibrated graphics manifests.
+   - ``en/`` — Direct-voice English translations per unit.
+   - ``summaries/`` — Book-root and per-unit summaries.
+   - ``notes/`` — Clean editorial & philological notes per unit (without generated
+     provenance blocks).
+   - ``frontmatter/`` — Native title page (``title-la.rst``), curated analytical
+     index Latin track (``end-index/la.rst``), comparative Model 3.1 benchmarks,
+     and embedded book apparatus (``glossary.rst``, ``people/``,
+     ``agent-chronicle.rst``, ``scan-inventory.rst``).
+   - ``structure_map.json`` — Complete manifest of all 287 folios, 10 unit specs
+     (preambles and 135 section anchors), and declarative Book Root collection.
 
    Usage::
 
@@ -30,6 +40,10 @@ Attributes
    geometor.hoenen.assemble.PROVENANCE_BEGIN
    geometor.hoenen.assemble.PROVENANCE_END
    geometor.hoenen.assemble.EDITION_SLUG
+   geometor.hoenen.assemble.FOLIOS_SUBDIR
+   geometor.hoenen.assemble.GH_ORG
+   geometor.hoenen.assemble.GH_REPO
+   geometor.hoenen.assemble.GH_BRANCH
    geometor.hoenen.assemble.CHAPTERS
 
 
@@ -50,10 +64,11 @@ Functions
    geometor.hoenen.assemble.norm_alnum
    geometor.hoenen.assemble.load_chapter_folios
    geometor.hoenen.assemble.build_structure_map
-   geometor.hoenen.assemble.extract_chapter_preamble_and_labels
+   geometor.hoenen.assemble.build_chapter_preamble
    geometor.hoenen.assemble.should_merge_hoenen_boundary
    geometor.hoenen.assemble.expand_inline_lead_in_headings
-   geometor.hoenen.assemble.inject_provenance_into_notes
+   geometor.hoenen.assemble.render_chapter_la
+   geometor.hoenen.assemble.render_unit_notes
    geometor.hoenen.assemble.assemble_chapter
    geometor.hoenen.assemble.assemble_edition
    geometor.hoenen.assemble.main
@@ -74,13 +89,25 @@ Module Contents
    :value: 'de_noetica_geometriae'
 
 
+.. py:data:: FOLIOS_SUBDIR
+   :value: 'folios'
+
+
+.. py:data:: GH_ORG
+   :value: 'geometor'
+
+
+.. py:data:: GH_REPO
+   :value: 'hoenen'
+
+
+.. py:data:: GH_BRANCH
+   :value: 'main'
+
+
 .. py:class:: ChapterSpec
 
-   Mapping between a resource folio directory and a Book Codex unit directory.
-
-
-   .. py:attribute:: section_dir
-      :type:  str
+   Canonical Book Codex unit specification under ``docsrc/de_noetica_geometriae/<unit_slug>/``.
 
 
    .. py:attribute:: unit_slug
@@ -106,22 +133,22 @@ Module Contents
    Normalize text to lowercase alphanumerics, stripping RST roles and footnote refs.
 
 
-.. py:function:: load_chapter_folios(repo_root: pathlib.Path, spec: ChapterSpec) -> list[photon_platform.publish.folio_assemble.FolioRecord]
+.. py:function:: load_chapter_folios(repo_root: pathlib.Path, unit_slug: str | ChapterSpec, *, structure_map: dict[str, Any] | None = None) -> list[photon_platform.publish.folio_assemble.FolioRecord]
 
-   Load and parse all ordered ``<NNNN>.rst`` folio records for ``spec``.
+   Load and parse all ordered ``folios/<NNNN>.rst`` folio records belonging to ``unit_slug``.
 
 
 .. py:function:: build_structure_map(repo_root: pathlib.Path | None = None, *, write: bool = True) -> dict[str, Any]
 
-   Generate ``resources/de_noetica_geometriae/structure_map.json`` covering all 287 scans.
+   Refresh ``resources/de_noetica_geometriae/structure_map.json`` over flat ``folios/``.
 
 
-.. py:function:: extract_chapter_preamble_and_labels(chap_txt: str) -> tuple[str, list[tuple[str, str, str, str]], list[str]]
+.. py:function:: build_chapter_preamble(unit_spec: dict[str, Any], folios: list[photon_platform.publish.folio_assemble.FolioRecord]) -> str
 
-   Extract ``(preamble, section_labels, normalized_paragraphs)`` from existing chapter ``la.rst``.
+   Build the canonical Latin chapter frontmatter, anchor, heading, rubric, and TOC from ``unit_spec``.
 
 
-.. py:function:: should_merge_hoenen_boundary(prev_block: str, next_block: str, chap_paras: list[str], label_norms: set[str]) -> bool
+.. py:function:: should_merge_hoenen_boundary(prev_block: str, next_block: str, label_norms: set[str], *, continues_paragraph: bool = False) -> bool
 
    Return True if ``prev_block`` continues directly into ``next_block`` across a folio break.
 
@@ -131,19 +158,24 @@ Module Contents
    Split the 6 inline lead-in headings into standalone heading blocks to match the Analytical Index.
 
 
-.. py:function:: inject_provenance_into_notes(notes_path: pathlib.Path, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str, write: bool = True) -> str
+.. py:function:: render_chapter_la(unit_spec: dict[str, Any], folios: list[photon_platform.publish.folio_assemble.FolioRecord], smap_folios: dict[str, Any]) -> tuple[str, int, int]
 
-   Insert or refresh the GitHub scholar-audit provenance block in ``notes_path``.
+   Compile a chapter's complete ``la.rst`` purely from its folios and ``structure_map.json`` spec.
 
 
-.. py:function:: assemble_chapter(repo_root: pathlib.Path, spec: ChapterSpec, *, write_la: bool = True, write_notes: bool = True) -> dict[str, Any]
+.. py:function:: render_unit_notes(clean_notes_text: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
 
-   Assemble a single chapter from its folios and update its provenance table.
+   Append the generated GitHub scholar-audit provenance block to clean editorial notes.
+
+
+.. py:function:: assemble_chapter(repo_root: pathlib.Path, unit_spec: dict[str, Any] | ChapterSpec, *, structure_map: dict[str, Any] | None = None, write: bool = True, write_la: bool = True, write_notes: bool = True, diffs: list[str] | None = None, written: list[str] | None = None) -> dict[str, Any]
+
+   Assemble a single Book Codex unit strictly from ``resources/de_noetica_geometriae/``.
 
 
 .. py:function:: assemble_edition(repo_root: pathlib.Path | None = None, *, write: bool = True, write_la: bool = True, write_notes: bool = True, refresh_structure_map: bool = False) -> dict[str, Any]
 
-   Audit and compile all 10 chapters of *De Noetica Geometriae* (1954).
+   Audit and compile 100% of *De Noetica Geometriae* (1954) from ``resources/de_noetica_geometriae/``.
 
 
 .. py:function:: main(argv: list[str] | None = None) -> int

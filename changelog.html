@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/hoenen/changelog.html" />
-  <meta name="description" content="Declarative Collection Container Assembly: Wired all 1 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta name="description" content="Canonical Flat folios/ &amp; Source-First Assembly: Flattened legacy nested chapter directories (00_preface..09_index) into canonical resources/de_noetica_geometriae/folios/ (preserving 11…" />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="changelog — Peter Hoenen, S.J. • GEOMETOR" />
-  <meta property="og:description" content="Declarative Collection Container Assembly: Wired all 1 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta property="og:description" content="Canonical Flat folios/ &amp; Source-First Assembly: Flattened legacy nested chapter directories (00_preface..09_index) into canonical resources/de_noetica_geometriae/folios/ (preserving 11…" />
   <meta property="og:url" content="https://geometor.github.io/hoenen/changelog.html" />
   <meta property="og:image" content="https://geometor.github.io/hoenen/_static/social/banner.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,14 +24,14 @@
   <meta property="og:image:alt" content="Peter Hoenen, S.J. — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="changelog — Peter Hoenen, S.J. • GEOMETOR" />
-  <meta name="twitter:description" content="Declarative Collection Container Assembly: Wired all 1 Book Codex .. collection:: container pages into structure_map.json[&#34;collections&#34;] so publish assemble deterministically builds every…" />
+  <meta name="twitter:description" content="Canonical Flat folios/ &amp; Source-First Assembly: Flattened legacy nested chapter directories (00_preface..09_index) into canonical resources/de_noetica_geometriae/folios/ (preserving 11…" />
   <meta name="twitter:image" content="https://geometor.github.io/hoenen/_static/social/banner.png" />
   <meta name="twitter:image:alt" content="Peter Hoenen, S.J. — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=ea5fcf70" />
-  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=f413b139" />
+  <link rel="stylesheet" type="text/css" href="_static/css/styles.css?v=b4642a73" />
   <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
   <link rel="stylesheet" type="text/css" href="_static/css/geometor-svg.css?v=3b7c6bb1" />
   <link rel="stylesheet" href="_static/css/print.css" type="text/css" media="print" />
@@ -102,51 +102,58 @@
         <section class="level-1" id="changelog">
         <h1>changelog<a class="headerlink" href="#changelog" title="Link to this heading">¶</a></h1>
         <section class="level-2" id="id1">
-        <h2>0.2.3 (2026-12-01)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <h2>0.2.4 (2026-12-03)<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h2>
+        <ul class="simple">
+        <li><p><strong>Canonical Flat ``folios/`` &amp; Source-First Assembly</strong>: Flattened legacy nested chapter directories (<code class="docutils literal notranslate"><span class="pre">00_preface</span></code>..``09_index``) into canonical <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/folios/</span></code> (preserving 11 partial/photo archival reference scans under <code class="docutils literal notranslate"><span class="pre">reference_scans/</span></code>), updated <code class="docutils literal notranslate"><span class="pre">folio_map.json</span></code> to canonical <code class="docutils literal notranslate"><span class="pre">raw.githubusercontent.com/.../folios/&lt;NNNN&gt;.png</span></code> URLs, upgraded <code class="docutils literal notranslate"><span class="pre">structure_map.json</span></code> with flat <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.png</span></code> paths, declarative unit/label specs, and preserved <code class="docutils literal notranslate"><span class="pre">collections</span></code>.</p></li>
+        <li><p><strong>100% Cold-Rebuild Source Architecture</strong>: Migrated all non-folio editorial tracks (<code class="docutils literal notranslate"><span class="pre">en/</span></code>, <code class="docutils literal notranslate"><span class="pre">summaries/</span></code>, stripped <code class="docutils literal notranslate"><span class="pre">notes/</span></code>, and <code class="docutils literal notranslate"><span class="pre">frontmatter/</span></code>) into <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/</span></code>, upgraded <code class="docutils literal notranslate"><span class="pre">src/geometor/hoenen/assemble.py</span></code> so <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> compiles 100% of <code class="docutils literal notranslate"><span class="pre">docsrc/de_noetica_geometriae/</span></code> strictly from <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/</span></code> with <code class="docutils literal notranslate"><span class="pre">0</span></code> diffs under <code class="docutils literal notranslate"><span class="pre">--check</span></code>, refreshed GitHub provenance URLs in all 10 <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> files to <code class="docutils literal notranslate"><span class="pre">folios/&lt;NNNN&gt;.*</span></code>, and added a cold-rebuild byte-for-byte parity test in <code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>.</p></li>
+        </ul>
+        </section>
+        <section class="level-2" id="id2">
+        <h2>0.2.3 (2026-12-01)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>Declarative Collection Container Assembly</strong>: Wired all 1 Book Codex <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">collection::</span></code> container pages into <code class="docutils literal notranslate"><span class="pre">structure_map.json[&quot;collections&quot;]</span></code> so <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">assemble</span></code> deterministically builds every book/chapter container and live <code class="docutils literal notranslate"><span class="pre">docsrc/sources/_stats.rst.inc</span></code> coverage stats from source (0 diffs under <code class="docutils literal notranslate"><span class="pre">--check</span></code>).</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id2">
-        <h2>0.2.2 (2026-12-01)<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id3">
+        <h2>0.2.2 (2026-12-01)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>changed</strong>: Refine Book Codex collection navigation (removing contrived manual TOCs while preserving authentic historical printed tables of contents), enrich collection cards with curated plain-text <code class="docutils literal notranslate"><span class="pre">:excerpt:</span></code> descriptions and representative <code class="docutils literal notranslate"><span class="pre">:card_image:</span></code> graphics, and wire Euclid references to canonical <code class="docutils literal notranslate"><span class="pre">geometor/euclid</span></code> InterSphinx records via <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">v0.11.0</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id3">
-        <h2>0.2.1 (2026-11-30)<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id4">
+        <h2>0.2.1 (2026-11-30)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>changed</strong>: Adopted <code class="docutils literal notranslate"><span class="pre">photon-platform/publish</span></code> <code class="docutils literal notranslate"><span class="pre">v0.9.0</span></code>–<code class="docutils literal notranslate"><span class="pre">v0.10.0</span></code> across <code class="docutils literal notranslate"><span class="pre">src/geometor/hoenen/assemble.py</span></code> and <code class="docutils literal notranslate"><span class="pre">docsrc/de_noetica_geometriae/</span></code>: replaced the superseded <code class="docutils literal notranslate"><span class="pre">0172.g1.png</span></code> diagram bitmap in <code class="docutils literal notranslate"><span class="pre">docsrc/</span></code> with the calibrated <code class="docutils literal notranslate"><span class="pre">.euclid-graphic</span></code> vector <code class="docutils literal notranslate"><span class="pre">0172.g1.svg</span></code> (preserving the original crop untouched in <code class="docutils literal notranslate"><span class="pre">resources/</span></code>), removed inline <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> body milestones to restore unbroken reading prose, and moved all source-folio links into <code class="docutils literal notranslate"><span class="pre">:folios:</span></code> frontmatter for the bottom navigation bar.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id4">
-        <h2>0.2.0 (2026-11-30)<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id5">
+        <h2>0.2.0 (2026-11-30)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p><strong>added</strong>: Migrated folio-to-codex compilation from <code class="docutils literal notranslate"><span class="pre">scripts/</span></code> into <code class="docutils literal notranslate"><span class="pre">src/geometor/hoenen/assemble.py</span></code> (backed by <code class="docutils literal notranslate"><span class="pre">photon_platform.publish.folio_assemble</span></code>), generated <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/structure_map.json</span></code> covering all 287 scans across <code class="docutils literal notranslate"><span class="pre">00_preface..09_index</span></code>, injected GitHub PR provenance tables into all 10 chapter <code class="docutils literal notranslate"><span class="pre">notes.rst</span></code> files, added universal summaries for the root book, Preface, and Analytical Index, added <code class="docutils literal notranslate"><span class="pre">tests/test_assemble.py</span></code>, and marked all 273 verified folios in <code class="docutils literal notranslate"><span class="pre">folio_reviews.json</span></code> while preserving all 14 margin-cut <code class="docutils literal notranslate"><span class="pre">needs_fix</span></code> flags.</p></li>
         <li><p><strong>changed</strong>: Synced interactive <code class="docutils literal notranslate"><span class="pre">:g:</span></code> graphic roles and captions onto <code class="docutils literal notranslate"><span class="pre">resources/de_noetica_geometriae/05_caput_5/{0171,0172}.rst</span></code> and passed <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">audit-book</span> <span class="pre">--strict</span></code> (0 issues/advisories) and <code class="docutils literal notranslate"><span class="pre">publish</span> <span class="pre">build</span> <span class="pre">--clean</span></code> (0 warnings).</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id5">
-        <h2>0.1.3 (2026-11-15)<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id6">
+        <h2>0.1.3 (2026-11-15)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Ensure canonical GEOMETOR <code class="docutils literal notranslate"><span class="pre">logo.png</span></code> and <code class="docutils literal notranslate"><span class="pre">favicon.ico</span></code> brand assets are provisioned in <code class="docutils literal notranslate"><span class="pre">docsrc/_static/</span></code> and rendered in site headers and browser tabs.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id6">
-        <h2>0.1.2 (2026-11-14)<a class="headerlink" href="#id6" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id7">
+        <h2>0.1.2 (2026-11-14)<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized top-level <code class="docutils literal notranslate"><span class="pre">About</span></code> page (<code class="docutils literal notranslate"><span class="pre">docsrc/about/index.rst</span></code> promoted to top header <code class="docutils literal notranslate"><span class="pre">:order:</span> <span class="pre">10</span></code>) with the three-pillar GEOMETOR semantic-extraction mission and archival provenance; retired <code class="docutils literal notranslate"><span class="pre">docsrc/mission/</span></code> stubs cleanly into Home and <code class="docutils literal notranslate"><span class="pre">About</span></code>.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id7">
-        <h2>0.1.1 (2026-11-14)<a class="headerlink" href="#id7" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id8">
+        <h2>0.1.1 (2026-11-14)<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Standardized Book Title Page, top-level header navigation (<code class="docutils literal notranslate"><span class="pre">Liber</span></code>, <code class="docutils literal notranslate"><span class="pre">Index</span> <span class="pre">Nominum</span></code>, <code class="docutils literal notranslate"><span class="pre">Bibliographia</span></code>, <code class="docutils literal notranslate"><span class="pre">Usage</span></code>), and Reader’s Guide (<code class="docutils literal notranslate"><span class="pre">docsrc/usage/</span></code>).</p></li>
         <li><p>Preserved Latin book terminology across codex headings with <code class="docutils literal notranslate"><span class="pre">:toc_label:</span></code> and <code class="docutils literal notranslate"><span class="pre">:persons_label:</span></code> EPUB overrides while featuring author and scholar profiles.</p></li>
         </ul>
         </section>
-        <section class="level-2" id="id8">
-        <h2>0.1.0 (2026-10-29)<a class="headerlink" href="#id8" title="Link to this heading">¶</a></h2>
+        <section class="level-2" id="id9">
+        <h2>0.1.0 (2026-10-29)<a class="headerlink" href="#id9" title="Link to this heading">¶</a></h2>
         <ul class="simple">
         <li><p>Completed full 299-page Latin transcription and scholarly English translation of Peter Hoenen’s <em>De Noetica Geometriae: Origine Theoriae Cognitionis</em> (1954).</p></li>
         <li><p>Compiled the synchronized 2-track (<strong>English</strong> / <strong>Latin (1954)</strong>) Book Codex across the Preface, Chapters I–VII, and Index of Names with <code class="docutils literal notranslate"><span class="pre">..</span> <span class="pre">folio::</span></code> facsimile markers and scholarly apparatus (<code class="docutils literal notranslate"><span class="pre">bibliography.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">persons.rst</span></code>, <code class="docutils literal notranslate"><span class="pre">glossary.rst</span></code>).</p></li>
@@ -253,13 +260,14 @@
 
   <script src="_static/jquery.js?v=5d32c60e"></script>
   <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="_static/documentation_options.js?v=a47416a6"></script>
+  <script src="_static/documentation_options.js?v=6ffd866b"></script>
   <script src="_static/doctools.js?v=fd6eb6e6"></script>
   <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="_static/js/collection_controls.js?v=aec22690"></script>
   <script src="_static/js/collection_directory.js?v=7a037c0e"></script>
   <script src="_static/js/geometor-stage.js?v=7baf8423"></script>
   <script src="_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="_static/js/margin_notes.js?v=b3cd3304"></script>
   <script src="_static/js/book_outline.js?v=aca1ae7c"></script>
   <script src="_static/js/search_highlight.js"></script>
 
