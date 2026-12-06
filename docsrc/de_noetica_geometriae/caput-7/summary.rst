@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0223
 :page: 223
+:title: Summary — Chapter VII. On Extension as Intelligible Matter
+:breadcrumb_title: Summary
 
 .. _caput-7-summary:
 
-AI SUMMARY & ANALYSIS — Chapter 7: On Extension as Intelligible Matter
-======================================================================
+Summary — Chapter VII. On Extension as Intelligible Matter
+==========================================================
 
 .. contents:: Summary Outline
    :local:

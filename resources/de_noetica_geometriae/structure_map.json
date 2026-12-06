@@ -13,8 +13,9 @@
       "unit": "de_noetica_geometriae/preface",
       "assemble_la": true,
       "title_la": "Praefatio",
+      "breadcrumb_title_la": "Praefatio",
       "anchor_la": "preface-la",
-      "heading_la": "PRAEFATIO",
+      "heading_la": "Praefatio",
       "rubric_la": "",
       "include_contents_la": false,
       "labels_la": []
@@ -24,10 +25,11 @@
       "section": "caput-1",
       "unit": "de_noetica_geometriae/caput-1",
       "assemble_la": true,
-      "title_la": "Caput I: De Origine Cognitionis Geometricae et de Eius Problematica",
+      "title_la": "Caput I. De origine cognitionis geometricae et de eius problematica",
+      "breadcrumb_title_la": "Caput I",
       "anchor_la": "caput-1-la",
-      "heading_la": "CAPUT I",
-      "rubric_la": "DE ORIGINE COGNITIONIS GEOMETRICAE — ET DE EIUS PROBLEMATICA",
+      "heading_la": "Caput I. De origine cognitionis geometricae et de eius problematica",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {
@@ -67,10 +69,11 @@
       "section": "caput-2",
       "unit": "de_noetica_geometriae/caput-2",
       "assemble_la": true,
-      "title_la": "Caput II: De Problemate Necessitatis",
+      "title_la": "Caput II. De problemate necessitatis",
+      "breadcrumb_title_la": "Caput II",
       "anchor_la": "caput-2-la",
-      "heading_la": "CAPUT II",
-      "rubric_la": "DE PROBLEMATE NECESSITATIS",
+      "heading_la": "Caput II. De problemate necessitatis",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {
@@ -220,10 +223,11 @@
       "section": "caput-3",
       "unit": "de_noetica_geometriae/caput-3",
       "assemble_la": true,
-      "title_la": "Caput III: De Problemate Exactitudinis — Pars I",
+      "title_la": "Caput III. De problemate exactitudinis — Pars I: De existentia indivisibilium",
+      "breadcrumb_title_la": "Caput III",
       "anchor_la": "caput-3-la",
-      "heading_la": "CAPUT III",
-      "rubric_la": "DE PROBLEMATE EXACTITUDINIS — PARS I — DE EXISTENTIA INDIVISIBILIUM",
+      "heading_la": "Caput III. De problemate exactitudinis — Pars I: De existentia indivisibilium",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {
@@ -353,10 +357,11 @@
       "section": "caput-4",
       "unit": "de_noetica_geometriae/caput-4",
       "assemble_la": true,
-      "title_la": "Caput IV: De Problemate Exactitudinis — Pars II",
+      "title_la": "Caput IV. De problemate exactitudinis — Pars II: De figuris et relationibus exactis",
+      "breadcrumb_title_la": "Caput IV",
       "anchor_la": "caput-4-la",
-      "heading_la": "CAPUT IV",
-      "rubric_la": "DE PROBLEMATE EXACTITUDINIS — PARS II — DE FIGURIS ET RELATIONIBUS EXACTIS",
+      "heading_la": "Caput IV. De problemate exactitudinis — Pars II: De figuris et relationibus exactis",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {
@@ -461,10 +466,11 @@
       "section": "caput-5",
       "unit": "de_noetica_geometriae/caput-5",
       "assemble_la": true,
-      "title_la": "Caput V: De Axiomatica",
+      "title_la": "Caput V. De axiomatica",
+      "breadcrumb_title_la": "Caput V",
       "anchor_la": "caput-5-la",
-      "heading_la": "CAPUT V",
-      "rubric_la": "DE AXIOMATICA",
+      "heading_la": "Caput V. De axiomatica",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {
@@ -604,10 +610,11 @@
       "section": "caput-6",
       "unit": "de_noetica_geometriae/caput-6",
       "assemble_la": true,
-      "title_la": "Caput VI: De Subiecto Fundamentali Geometriae",
+      "title_la": "Caput VI. De subiecto fundamentali geometriae",
+      "breadcrumb_title_la": "Caput VI",
       "anchor_la": "caput-6-la",
-      "heading_la": "CAPUT VI",
-      "rubric_la": "DE SUBIECTO FUNDAMENTALI GEOMETRIAE",
+      "heading_la": "Caput VI. De subiecto fundamentali geometriae",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {
@@ -672,10 +679,11 @@
       "section": "caput-7",
       "unit": "de_noetica_geometriae/caput-7",
       "assemble_la": true,
-      "title_la": "Caput VII: De Extensione ut est Materia Intelligibilis",
+      "title_la": "Caput VII. De extensione ut est materia intelligibilis",
+      "breadcrumb_title_la": "Caput VII",
       "anchor_la": "caput-7-la",
-      "heading_la": "CAPUT VII",
-      "rubric_la": "DE EXTENSIONE — UT EST MATERIA INTELLIGIBILIS",
+      "heading_la": "Caput VII. De extensione ut est materia intelligibilis",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {
@@ -745,10 +753,11 @@
       "section": "appendix",
       "unit": "de_noetica_geometriae/appendix",
       "assemble_la": true,
-      "title_la": "Appendix: De Connexionibus Necessariis inter Actus Existentiales",
+      "title_la": "Appendix. De connexionibus necessariis inter actus existentiales",
+      "breadcrumb_title_la": "Appendix",
       "anchor_la": "appendix-la",
-      "heading_la": "APPENDIX",
-      "rubric_la": "DE CONNEXIONIBUS NECESSARIIS — INTER ACTUS EXISTENTIALES",
+      "heading_la": "Appendix. De connexionibus necessariis inter actus existentiales",
+      "rubric_la": "",
       "include_contents_la": true,
       "labels_la": [
         {

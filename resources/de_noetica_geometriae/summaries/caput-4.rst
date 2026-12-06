@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0095
 :page: 95
+:title: Summary — Chapter IV. On the Problem of Exactitude — Part II: On Exact Figures and Relations
+:breadcrumb_title: Summary
 
 .. _caput-4-summary:
 
-AI SUMMARY & ANALYSIS — Chapter 4: On the Problem of Exactitude (Part II: On Exact Figures and Relations)
-=========================================================================================================
+Summary — Chapter IV. On the Problem of Exactitude — Part II: On Exact Figures and Relations
+============================================================================================
 
 .. contents:: Summary Outline
    :local:

@@ -1,5 +1,6 @@
 :order: 10
 :title: Analytical Index
+:breadcrumb_title: Analytical Index
 :layout: book
 :lang: en
 :folio: 0289
@@ -11,8 +12,6 @@
 
 Analytical Index
 ================
-
-.. rubric:: *(Index Analyticus, pp. 289–293)*
 
 .. contents:: Chapter Outline
    :local:
@@ -245,10 +244,10 @@ Chapter VII. - On Extension as Intelligible Matter
   * :ref:`2. - On Mathematical Cases <caput-7-en-s3-2>` *(De casibus mathematicis)*
   * :ref:`3. - On Physical Cases <caput-7-en-s3-3>` *(De casibus physicis)*
 
-APPENDIX: On Necessary Connections Between Existential Acts
------------------------------------------------------------
+Appendix. On the Necessary Connections Between Existential Acts
+---------------------------------------------------------------
 
-*(APPENDIX: De connexionibus necessariis inter actus existentiales)*
+*(Appendix. De connexionibus necessariis inter actus existentiales)*
 
 * :ref:`Full Text (English) <appendix-en>` · :ref:`Latin <appendix-la>` · :ref:`Summary <appendix-summary>` · :ref:`Notes <appendix-notes>`
 * :ref:`§ 1. "It is moved, therefore it is" <appendix-en-s1>` *(« Movetur ergo est »)*

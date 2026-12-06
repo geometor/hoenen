@@ -1,6 +1,7 @@
 :order: 1
 :layout: book
 :title: Preface
+:breadcrumb_title: Preface
 :lang: en
 :folio: 0005
 :folios: 0005, 0006, 0007

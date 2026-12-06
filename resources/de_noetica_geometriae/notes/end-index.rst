@@ -4,11 +4,12 @@
 :folio: 0289
 :page: 289
 :title: Notes — Analytical Index
+:breadcrumb_title: Notes
 
 .. _end-index-notes:
 
-Notes — Analytical Index (pp. 289–293)
-======================================
+Notes — Analytical Index
+========================
 
 Editorial & Structural Notes
 ----------------------------

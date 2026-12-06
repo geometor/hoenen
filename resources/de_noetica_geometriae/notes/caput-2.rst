@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0027
 :page: 27
+:title: Notes — Chapter II. On the Problem of Necessity
+:breadcrumb_title: Notes
 
 .. _caput-2-notes:
 
-TRANSLATION NOTES — Chapter 2: On the Problem of Necessity
-==========================================================
+Notes — Chapter II. On the Problem of Necessity
+===============================================
 
 .. contents:: Apparatus & Section Index
    :local:

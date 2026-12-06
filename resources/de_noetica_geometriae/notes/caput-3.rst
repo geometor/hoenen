@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0065
 :page: 65
+:title: Notes — Chapter III. On the Problem of Exactitude — Part I: On the Existence of Indivisibles
+:breadcrumb_title: Notes
 
 .. _caput-3-notes:
 
-TRANSLATION NOTES — Chapter 3: On the Problem of Exactitude (Part I: On the Existence of Indivisibles)
-======================================================================================================
+Notes — Chapter III. On the Problem of Exactitude — Part I: On the Existence of Indivisibles
+============================================================================================
 
 .. contents:: Apparatus & Section Index
    :local:

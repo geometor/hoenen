@@ -1,6 +1,7 @@
 :order: 3
 :layout: book
-:title: Chapter II: On the Problem of Necessity
+:title: Chapter II. On the Problem of Necessity
+:breadcrumb_title: Chapter II
 :lang: en
 :folio: 0027
 :folios: 0027, 0028, 0029, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051, 0052, 0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064
@@ -9,10 +10,8 @@
 
 .. _caput-2-en:
 
-Chapter II: On the Problem of Necessity
+Chapter II. On the Problem of Necessity
 =======================================
-
-.. rubric:: ON THE PROBLEM OF NECESSITY
 
 .. contents:: Chapter Outline
    :local:

@@ -1,5 +1,6 @@
 :type: la
 :title: Index Analyticus
+:breadcrumb_title: Index Analyticus
 :layout: book
 :lang: la
 :folio: 0289
@@ -8,10 +9,8 @@
 
 .. _end-index-la:
 
-INDEX ANALYTICUS
+Index Analyticus
 ================
-
-.. rubric:: *(pp. 289–293)*
 
 .. contents:: Conspectus Capitis
    :local:
@@ -230,7 +229,7 @@ Caput VII. - De extensione ut est materia intelligibilis
   * :ref:`2. - De casibus mathematicis <caput-7-la-s3-2>`
   * :ref:`3. - De casibus physicis <caput-7-la-s3-3>`
 
-APPENDIX: De connexionibus necessariis inter actus existentiales
+Appendix. De connexionibus necessariis inter actus existentiales
 ----------------------------------------------------------------
 
 * :ref:`Textus Integralis (Latin) <appendix-la>` · :ref:`English <appendix-en>` · :ref:`Summary <appendix-summary>` · :ref:`Notes <appendix-notes>`

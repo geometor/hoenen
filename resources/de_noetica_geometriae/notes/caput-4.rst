@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0095
 :page: 95
+:title: Notes — Chapter IV. On the Problem of Exactitude — Part II: On Exact Figures and Relations
+:breadcrumb_title: Notes
 
 .. _caput-4-notes:
 
-TRANSLATION NOTES — Chapter 4: On the Problem of Exactitude (Part II: On Exact Figures and Relations)
-=====================================================================================================
+Notes — Chapter IV. On the Problem of Exactitude — Part II: On Exact Figures and Relations
+==========================================================================================
 
 .. contents:: Apparatus & Section Index
    :local:

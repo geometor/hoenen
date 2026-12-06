@@ -98,9 +98,23 @@ def test_hoenen_compiled_tracks_purity_and_provenance() -> None:
 
         notes_txt = (unit_dir / "notes.rst").read_text(encoding="utf-8")
         assert PROVENANCE_BEGIN in notes_txt and PROVENANCE_END in notes_txt
-        assert "Primary-Source Folio Traceability" in notes_txt
-        assert "/resources/de_noetica_geometriae/folios/" in notes_txt
+        assert ".. container:: provenance-colophon" in notes_txt
+        assert "**Archival Provenance:**" in notes_txt
+        assert "/resources/de_noetica_geometriae/folios" in notes_txt
         assert not LEGACY_SECTION_RE.search(notes_txt)
+
+        en_txt = (unit_dir / "index.rst").read_text(encoding="utf-8")
+        la_txt = (unit_dir / "la.rst").read_text(encoding="utf-8")
+        sum_txt = (unit_dir / "summary.rst").read_text(encoding="utf-8")
+        assert ":breadcrumb_title:" in en_txt, f"Missing :breadcrumb_title: in {unit_dir / 'index.rst'}"
+        assert ":breadcrumb_title:" in la_txt, f"Missing :breadcrumb_title: in {unit_dir / 'la.rst'}"
+        assert not re.search(
+            r"^(?:CAPUT\s+[IVX]+|APPENDIX|PRAEFATIO|INDEX ANALYTICUS)\n=+$",
+            la_txt,
+            re.MULTILINE,
+        ), f"Stripped or all-caps Latin H1 in {unit_dir / 'la.rst'}"
+        assert "AI SUMMARY" not in sum_txt, f"Legacy AI SUMMARY header in {unit_dir / 'summary.rst'}"
+        assert "TRANSLATION NOTES —" not in notes_txt, f"Legacy ALL-CAPS notes header in {unit_dir / 'notes.rst'}"
 
         clean_notes_src = (
             PROJECT_ROOT / "resources" / EDITION_SLUG / "notes" / f"{spec.unit_slug}.rst"

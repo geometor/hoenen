@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0223
 :page: 223
+:title: Notes — Chapter VII. On Extension as Intelligible Matter
+:breadcrumb_title: Notes
 
 .. _caput-7-notes:
 
-TRANSLATION NOTES — Chapter 7: On Extension as Intelligible Matter
-==================================================================
+Notes — Chapter VII. On Extension as Intelligible Matter
+========================================================
 
 .. contents:: Apparatus & Section Index
    :local:

@@ -1,6 +1,7 @@
 :order: 4
 :layout: book
-:title: Chapter III: On the Problem of Exactitude (Part I: Indivisibles)
+:title: Chapter III. On the Problem of Exactitude — Part I: On the Existence of Indivisibles
+:breadcrumb_title: Chapter III
 :lang: en
 :folio: 0065
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094
@@ -9,10 +10,8 @@
 
 .. _caput-3-en:
 
-Chapter III: On the Problem of Exactitude (Part I: Indivisibles)
-================================================================
-
-.. rubric:: ON THE PROBLEM OF EXACTITUDE — PART I — ON THE EXISTENCE OF INDIVISIBLES
+Chapter III. On the Problem of Exactitude — Part I: On the Existence of Indivisibles
+====================================================================================
 
 .. contents:: Chapter Outline
    :local:

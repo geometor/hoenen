@@ -1,6 +1,7 @@
 :order: 6
 :layout: book
-:title: Chapter V: On Axiomatics
+:title: Chapter V. On Axiomatics
+:breadcrumb_title: Chapter V
 :lang: en
 :folio: 0157
 :folios: 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168, 0169, 0170, 0171, 0172, 0173, 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185, 0186, 0187, 0188, 0189, 0190, 0191, 0192, 0193, 0194
@@ -11,10 +12,8 @@
 
 .. _caput-5-en:
 
-Chapter V: On Axiomatics
+Chapter V. On Axiomatics
 ========================
-
-.. rubric:: ON AXIOMATICS
 
 .. contents:: Chapter Outline
    :local:

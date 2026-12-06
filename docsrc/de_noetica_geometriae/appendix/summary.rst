@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0249
 :page: 249
+:title: Summary — Appendix. On the Necessary Connections Between Existential Acts
+:breadcrumb_title: Summary
 
 .. _appendix-summary:
 
-AI SUMMARY & ANALYSIS — Appendix: On the Necessary Connections Between Existential Acts
-=======================================================================================
+Summary — Appendix. On the Necessary Connections Between Existential Acts
+=========================================================================
 
 .. contents:: Summary Outline
    :local:

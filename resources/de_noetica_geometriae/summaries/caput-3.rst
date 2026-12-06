@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0065
 :page: 65
+:title: Summary — Chapter III. On the Problem of Exactitude — Part I: On the Existence of Indivisibles
+:breadcrumb_title: Summary
 
 .. _caput-3-summary:
 
-AI SUMMARY & ANALYSIS — Chapter 3: On the Problem of Exactitude (Part I: On the Existence of Indivisibles)
-==========================================================================================================
+Summary — Chapter III. On the Problem of Exactitude — Part I: On the Existence of Indivisibles
+==============================================================================================
 
 .. contents:: Summary Outline
    :local:

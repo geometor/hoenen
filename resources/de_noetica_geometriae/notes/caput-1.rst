@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0009
 :page: 9
+:title: Notes — Chapter I. On the Origin of Geometric Knowledge and Its Problematics
+:breadcrumb_title: Notes
 
 .. _caput-1-notes:
 
-TRANSLATION NOTES — Chapter 1: On the Origin of Geometric Knowledge and Its Problematics
-========================================================================================
+Notes — Chapter I. On the Origin of Geometric Knowledge and Its Problematics
+============================================================================
 
 .. contents:: Apparatus & Section Index
    :local:

@@ -1,6 +1,7 @@
 :type: la
 :layout: book
-:title: Caput III: De Problemate Exactitudinis — Pars I
+:title: Caput III. De problemate exactitudinis — Pars I: De existentia indivisibilium
+:breadcrumb_title: Caput III
 :lang: la
 :folio: 0065
 :folios: 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0091, 0092, 0093, 0094
@@ -8,10 +9,8 @@
 
 .. _caput-3-la:
 
-CAPUT III
-=========
-
-.. rubric:: DE PROBLEMATE EXACTITUDINIS — PARS I — DE EXISTENTIA INDIVISIBILIUM
+Caput III. De problemate exactitudinis — Pars I: De existentia indivisibilium
+=============================================================================
 
 .. contents:: Conspectus Capitis
    :local:

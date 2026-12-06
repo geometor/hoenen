@@ -2,6 +2,13 @@
 changelog
 =========
 
+0.2.5 (2026-12-06)
+------------------
+
+- **Publication-Grade Title & Track-Language Parity**: Verified all 10 codex units against the 1954 Gregorian University archival scans (``0005``–``0293``), restoring Peter Hoenen's authentic Latin chapter subtitles on ``la.rst`` (including printed two-level subtitles on *Caput III* and *Caput IV*), aligning English ``index.rst`` titles strictly to faithful direct translations without parenthetical editorial glosses, and replacing legacy ALL-CAPS ``AI SUMMARY & ANALYSIS`` / ``TRANSLATION NOTES —`` headings on ``summary.rst`` and ``notes.rst``.
+- **Provenance Colophon & Hygiene**: Upgraded ``src/geometor/hoenen/assemble.py`` to emit compact ``.. container:: provenance-colophon`` blocks via ``render_provenance_colophon`` and preserve clean ``docsrc/sources/`` indexes without ``_stats.rst.inc``.
+- **Verification**: Passed ``publish assemble --check`` (``diffs=[]``), ``publish audit-book --strict`` (``0`` errors/warnings), ``publish folio-links`` (680/680 resolved), ``pytest``, ``ruff``, title-parity validation (``0`` issues), and ``publish build --clean`` (``0`` warnings).
+
 0.2.4 (2026-12-03)
 ------------------
 
