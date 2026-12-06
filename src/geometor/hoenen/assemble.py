@@ -45,7 +45,7 @@ try:
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -63,7 +63,7 @@ except ModuleNotFoundError:  # Fallback to sibling photon-platform/publish check
         load_structure_map,
         migrate_inline_folios_to_frontmatter,
         parse_folio_rst,
-        render_provenance_table,
+        render_provenance_colophon,
         strip_superseded_png_pictures,
         sync_unit_graphics,
     )
@@ -206,23 +206,30 @@ def build_chapter_preamble(unit_spec: dict[str, Any], folios: list[FolioRecord])
     first_folio = folio_ids[0]
     first_page = folios[0].page or str(int(first_folio))
     title_la = str(unit_spec.get("title_la") or slug)
+    breadcrumb_title_la = str(unit_spec.get("breadcrumb_title_la") or "").strip()
     anchor_la = str(unit_spec.get("anchor_la") or f"{slug}-la")
-    heading_la = str(unit_spec.get("heading_la") or slug.upper())
+    heading_la = str(unit_spec.get("heading_la") or title_la)
     rubric_la = str(unit_spec.get("rubric_la") or "").strip()
     include_contents = bool(unit_spec.get("include_contents_la", slug != "preface"))
 
+    meta_lines = [
+        ":type: la",
+        ":layout: book",
+        f":title: {title_la}",
+    ]
+    if breadcrumb_title_la:
+        meta_lines.append(f":breadcrumb_title: {breadcrumb_title_la}")
+    meta_lines.extend(
+        [
+            ":lang: la",
+            f":folio: {first_folio}",
+            f":folios: {', '.join(folio_ids)}",
+            f":page: {first_page}",
+        ]
+    )
+
     parts: list[str] = [
-        "\n".join(
-            [
-                ":type: la",
-                ":layout: book",
-                f":title: {title_la}",
-                ":lang: la",
-                f":folio: {first_folio}",
-                f":folios: {', '.join(folio_ids)}",
-                f":page: {first_page}",
-            ]
-        ),
+        "\n".join(meta_lines),
         f".. _{anchor_la}:",
         f"{heading_la}\n{'=' * max(3, len(heading_la))}",
     ]
@@ -403,8 +410,8 @@ def render_unit_notes(
     repo_root: Path,
     unit_rel_docsrc: str,
 ) -> str:
-    """Append the generated GitHub scholar-audit provenance block to clean editorial notes."""
-    table_rst = render_provenance_table(
+    """Append the generated GitHub scholar-audit provenance colophon to clean editorial notes."""
+    colophon_rst = render_provenance_colophon(
         folios,
         repo_root=repo_root,
         gh_org=GH_ORG,
@@ -412,7 +419,7 @@ def render_unit_notes(
         gh_branch=GH_BRANCH,
         unit_rel_docsrc=unit_rel_docsrc,
     ).strip()
-    block = f"{PROVENANCE_BEGIN}\n\n{table_rst}\n\n{PROVENANCE_END}\n"
+    block = f"{PROVENANCE_BEGIN}\n\n{colophon_rst}\n\n{PROVENANCE_END}\n"
 
     if PROVENANCE_BEGIN in clean_notes_text and PROVENANCE_END in clean_notes_text:
         pattern = re.compile(

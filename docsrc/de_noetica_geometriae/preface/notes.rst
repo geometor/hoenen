@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0005
 :page: 5
+:title: Notes — Preface
+:breadcrumb_title: Notes
 
 .. _preface-notes:
 
-TRANSLATION NOTES — Preface
-===========================
+Notes — Preface
+===============
 
 .. contents:: Apparatus & Section Index
    :local:
@@ -128,32 +130,8 @@ Rather than settling for bare literalisms ("exercised act"), we retain the Latin
 
 .. BEGIN_FOLIO_PROVENANCE
 
-Folio Audit Trail & Scholarly Provenance
-----------------------------------------
+.. container:: provenance-colophon
 
-Every paragraph and figure in this section is compiled directly from visually vetted per-folio transcriptions. Scholars can inspect the original 300-DPI scan, diplomatic transcription, and philological decision log for each folio below, or propose refinements directly via a GitHub Pull Request:
-
-.. list-table:: Primary-Source Folio Traceability
-   :header-rows: 1
-   :widths: 14 14 14 58
-
-   * - Folio
-     - Printed Page
-     - Signature
-     - Source Witness & Decision Log (GitHub)
-   * - ``0005``
-     - 5
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0005.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0005.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0005.notes.rst>`_
-   * - ``0006``
-     - 6
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0006.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0006.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0006.notes.rst>`_
-   * - ``0007``
-     - 7
-     - —
-     - `Scan (.png) <https://raw.githubusercontent.com/geometor/hoenen/main/resources/de_noetica_geometriae/folios/0007.png>`_ · `Transcription (.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0007.rst>`_ · `Folio Notes (.notes.rst) <https://github.com/geometor/hoenen/blob/main/resources/de_noetica_geometriae/folios/0007.notes.rst>`_
-
-* **Contribute or Audit on GitHub**: Browse or edit this unit's files at `de_noetica_geometriae/preface <https://github.com/geometor/hoenen/blob/main/docsrc/de_noetica_geometriae/preface>`_.
+   **Archival Provenance:** Folios ``0005``–``0007`` (pp. 5–7) · `Inspect witness scans & transcriptions on GitHub <https://github.com/geometor/hoenen/tree/main/resources/de_noetica_geometriae/folios>`_ · `Edit this unit <https://github.com/geometor/hoenen/tree/main/docsrc/de_noetica_geometriae/preface>`_.
 
 .. END_FOLIO_PROVENANCE

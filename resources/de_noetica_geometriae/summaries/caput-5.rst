@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0157
 :page: 157
+:title: Summary — Chapter V. On Axiomatics
+:breadcrumb_title: Summary
 
 .. _caput-5-summary:
 
-AI SUMMARY & ANALYSIS — Chapter 5: On Axiomatics
-================================================
+Summary — Chapter V. On Axiomatics
+==================================
 
 .. contents:: Summary Outline
    :local:

@@ -4,11 +4,12 @@
 :folio: 0289
 :page: 289
 :title: Summary — Analytical Index
+:breadcrumb_title: Summary
 
 .. _end-index-summary:
 
-Summary — Analytical Index (pp. 289–293)
-========================================
+Summary — Analytical Index
+==========================
 
 .. summary::
 

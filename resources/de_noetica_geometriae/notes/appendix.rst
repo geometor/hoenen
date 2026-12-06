@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0249
 :page: 249
+:title: Notes — Appendix. On the Necessary Connections Between Existential Acts
+:breadcrumb_title: Notes
 
 .. _appendix-notes:
 
-TRANSLATION NOTES — Appendix: On the Necessary Connections Between Existential Acts
-===================================================================================
+Notes — Appendix. On the Necessary Connections Between Existential Acts
+=======================================================================
 
 .. contents:: Apparatus & Section Index
    :local:

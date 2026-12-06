@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0195
 :page: 195
+:title: Summary — Chapter VI. On the Fundamental Subject of Geometry
+:breadcrumb_title: Summary
 
 .. _caput-6-summary:
 
-AI SUMMARY & ANALYSIS — Chapter 6: On the Fundamental Subject of Geometry
-=========================================================================
+Summary — Chapter VI. On the Fundamental Subject of Geometry
+============================================================
 
 .. contents:: Summary Outline
    :local:

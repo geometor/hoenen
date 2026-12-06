@@ -1,6 +1,7 @@
 :type: la
 :layout: book
-:title: Caput I: De Origine Cognitionis Geometricae et de Eius Problematica
+:title: Caput I. De origine cognitionis geometricae et de eius problematica
+:breadcrumb_title: Caput I
 :lang: la
 :folio: 0009
 :folios: 0009, 0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025
@@ -8,10 +9,8 @@
 
 .. _caput-1-la:
 
-CAPUT I
-=======
-
-.. rubric:: DE ORIGINE COGNITIONIS GEOMETRICAE — ET DE EIUS PROBLEMATICA
+Caput I. De origine cognitionis geometricae et de eius problematica
+===================================================================
 
 .. contents:: Conspectus Capitis
    :local:

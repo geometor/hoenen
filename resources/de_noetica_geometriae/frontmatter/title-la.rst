@@ -39,42 +39,42 @@ Praefatio
 
 :ref:`Latin <preface-la>` · :ref:`English <preface-en>` · :ref:`Notes <preface-notes>`
 
-Caput I: De Origine Cognitionis Geometricae et de Eius Problematica
+Caput I. De origine cognitionis geometricae et de eius problematica
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <caput-1-la>` · :ref:`English <caput-1-en>` · :ref:`Summary <caput-1-summary>` · :ref:`Notes <caput-1-notes>`
 
-Caput II: De Problemate Necessitatis
+Caput II. De problemate necessitatis
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <caput-2-la>` · :ref:`English <caput-2-en>` · :ref:`Summary <caput-2-summary>` · :ref:`Notes <caput-2-notes>`
 
-Caput III: De Problemate Exactitudinis. Pars I: De Existentia Indivisibilium
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Caput III. De problemate exactitudinis — Pars I: De existentia indivisibilium
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <caput-3-la>` · :ref:`English <caput-3-en>` · :ref:`Summary <caput-3-summary>` · :ref:`Notes <caput-3-notes>`
 
-Caput IV: De Problemate Exactitudinis. Pars II: De Figuris et Relationibus Exactis
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Caput IV. De problemate exactitudinis — Pars II: De figuris et relationibus exactis
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <caput-4-la>` · :ref:`English <caput-4-en>` · :ref:`Summary <caput-4-summary>` · :ref:`Notes <caput-4-notes>`
 
-Caput V: De Axiomatica
+Caput V. De axiomatica
 ~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <caput-5-la>` · :ref:`English <caput-5-en>` · :ref:`Summary <caput-5-summary>` · :ref:`Notes <caput-5-notes>`
 
-Caput VI: De Subiecto Fundamentali Geometriae
+Caput VI. De subiecto fundamentali geometriae
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <caput-6-la>` · :ref:`English <caput-6-en>` · :ref:`Summary <caput-6-summary>` · :ref:`Notes <caput-6-notes>`
 
-Caput VII: De Extensione ut est Materia Intelligibilis
+Caput VII. De extensione ut est materia intelligibilis
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <caput-7-la>` · :ref:`English <caput-7-en>` · :ref:`Summary <caput-7-summary>` · :ref:`Notes <caput-7-notes>`
 
-Appendix: De connexionibus necessariis inter actus existentiales
+Appendix. De connexionibus necessariis inter actus existentiales
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 :ref:`Latin <appendix-la>` · :ref:`English <appendix-en>` · :ref:`Summary <appendix-summary>` · :ref:`Notes <appendix-notes>`

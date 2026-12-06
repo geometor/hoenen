@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0005
 :page: 5
+:title: Notes — Preface
+:breadcrumb_title: Notes
 
 .. _preface-notes:
 
-TRANSLATION NOTES — Preface
-===========================
+Notes — Preface
+===============
 
 .. contents:: Apparatus & Section Index
    :local:

@@ -1,6 +1,7 @@
 :type: la
 :layout: book
 :title: Praefatio
+:breadcrumb_title: Praefatio
 :lang: la
 :folio: 0005
 :folios: 0005, 0006, 0007
@@ -8,7 +9,7 @@
 
 .. _preface-la:
 
-PRAEFATIO
+Praefatio
 =========
 
 Hoc opus agit de « noetica geometriae », i. e. de ea scientiae philosophicae noeticae parte, cuius obiectum est natura cognoscitiva mentis humanae in quantum haec scientiam geometricam construit.

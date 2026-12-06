@@ -1,6 +1,7 @@
 :type: la
 :layout: book
-:title: Caput V: De Axiomatica
+:title: Caput V. De axiomatica
+:breadcrumb_title: Caput V
 :lang: la
 :folio: 0157
 :folios: 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167, 0168, 0169, 0170, 0171, 0172, 0173, 0174, 0175, 0176, 0177, 0178, 0179, 0180, 0181, 0182, 0183, 0184, 0185, 0186, 0187, 0188, 0189, 0190, 0191, 0192, 0193, 0194
@@ -8,10 +9,8 @@
 
 .. _caput-5-la:
 
-CAPUT V
-=======
-
-.. rubric:: DE AXIOMATICA
+Caput V. De axiomatica
+======================
 
 .. contents:: Conspectus Capitis
    :local:

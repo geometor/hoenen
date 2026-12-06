@@ -1,6 +1,7 @@
 :type: la
 :layout: book
-:title: Appendix: De Connexionibus Necessariis inter Actus Existentiales
+:title: Appendix. De connexionibus necessariis inter actus existentiales
+:breadcrumb_title: Appendix
 :lang: la
 :folio: 0249
 :folios: 0249, 0250, 0251, 0252, 0253, 0254, 0255, 0256, 0257, 0258, 0259, 0260, 0261, 0262, 0263, 0264, 0265, 0266, 0267, 0268, 0269, 0270, 0271, 0272, 0273, 0274, 0275, 0276, 0277, 0278, 0279, 0280, 0281, 0282, 0283, 0284, 0285, 0286, 0287, 0288
@@ -8,10 +9,8 @@
 
 .. _appendix-la:
 
-APPENDIX
-========
-
-.. rubric:: DE CONNEXIONIBUS NECESSARIIS — INTER ACTUS EXISTENTIALES
+Appendix. De connexionibus necessariis inter actus existentiales
+================================================================
 
 .. contents:: Conspectus Capitis
    :local:

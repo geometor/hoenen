@@ -4,11 +4,12 @@
 :folio: 0005
 :page: 5
 :title: Summary — Preface
+:breadcrumb_title: Summary
 
 .. _preface-summary:
 
-Summary — Preface (1953)
-========================
+Summary — Preface
+=================
 
 .. summary::
 

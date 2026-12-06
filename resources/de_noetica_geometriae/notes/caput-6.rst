@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0195
 :page: 195
+:title: Notes — Chapter VI. On the Fundamental Subject of Geometry
+:breadcrumb_title: Notes
 
 .. _caput-6-notes:
 
-TRANSLATION NOTES — Chapter 6: On the Fundamental Subject of Geometry
-=====================================================================
+Notes — Chapter VI. On the Fundamental Subject of Geometry
+==========================================================
 
 .. contents:: Apparatus & Section Index
    :local:

@@ -1,6 +1,7 @@
 :order: 2
 :layout: book
-:title: Chapter I: On the Origin of Geometric Knowledge and Its Problematics
+:title: Chapter I. On the Origin of Geometric Knowledge and Its Problematics
+:breadcrumb_title: Chapter I
 :lang: en
 :folio: 0009
 :folios: 0009, 0010, 0011, 0012, 0013, 0014, 0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0023, 0024, 0025
@@ -9,10 +10,8 @@
 
 .. _caput-1-en:
 
-Chapter I: On the Origin of Geometric Knowledge and Its Problematics
+Chapter I. On the Origin of Geometric Knowledge and Its Problematics
 ====================================================================
-
-.. rubric:: ON THE ORIGIN OF GEOMETRIC KNOWLEDGE — AND ITS PROBLEMATICS
 
 .. contents:: Chapter Outline
    :local:

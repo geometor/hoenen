@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0157
 :page: 157
+:title: Notes — Chapter V. On Axiomatics
+:breadcrumb_title: Notes
 
 .. _caput-5-notes:
 
-TRANSLATION NOTES — Chapter 5: On Axiomatics
-============================================
+Notes — Chapter V. On Axiomatics
+================================
 
 .. contents:: Apparatus & Section Index
    :local:
