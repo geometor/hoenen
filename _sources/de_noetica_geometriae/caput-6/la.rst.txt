@@ -1,6 +1,7 @@
 :type: la
 :layout: book
-:title: Caput VI: De Subiecto Fundamentali Geometriae
+:title: Caput VI. De subiecto fundamentali geometriae
+:breadcrumb_title: Caput VI
 :lang: la
 :folio: 0195
 :folios: 0195, 0196, 0197, 0198, 0199, 0200, 0201, 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210, 0211, 0212, 0213, 0214, 0215, 0216, 0217, 0218, 0219, 0220, 0221, 0222
@@ -8,10 +9,8 @@
 
 .. _caput-6-la:
 
-CAPUT VI
-========
-
-.. rubric:: DE SUBIECTO FUNDAMENTALI GEOMETRIAE
+Caput VI. De subiecto fundamentali geometriae
+=============================================
 
 .. contents:: Conspectus Capitis
    :local:

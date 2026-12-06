@@ -3,11 +3,13 @@
 :lang: en
 :folio: 0027
 :page: 27
+:title: Summary — Chapter II. On the Problem of Necessity
+:breadcrumb_title: Summary
 
 .. _caput-2-summary:
 
-AI SUMMARY & ANALYSIS — Chapter 2: On the Problem of Necessity
-==============================================================
+Summary — Chapter II. On the Problem of Necessity
+=================================================
 
 .. contents:: Summary Outline
    :local:

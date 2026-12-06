@@ -1,6 +1,7 @@
 :order: 7
 :layout: book
-:title: Chapter VI: On the Fundamental Subject of Geometry
+:title: Chapter VI. On the Fundamental Subject of Geometry
+:breadcrumb_title: Chapter VI
 :lang: en
 :folio: 0195
 :folios: 0195, 0196, 0197, 0198, 0199, 0200, 0201, 0202, 0203, 0204, 0205, 0206, 0207, 0208, 0209, 0210, 0211, 0212, 0213, 0214, 0215, 0216, 0217, 0218, 0219, 0220, 0221, 0222
@@ -9,10 +10,8 @@
 
 .. _caput-6-en:
 
-Chapter VI: On the Fundamental Subject of Geometry
+Chapter VI. On the Fundamental Subject of Geometry
 ==================================================
-
-.. rubric:: ON THE FUNDAMENTAL SUBJECT OF GEOMETRY
 
 .. contents:: Chapter Outline
    :local:

@@ -1,6 +1,7 @@
 :order: 5
 :layout: book
-:title: Chapter IV: On the Problem of Exactitude (Part II: Exact Figures and Relations)
+:title: Chapter IV. On the Problem of Exactitude — Part II: On Exact Figures and Relations
+:breadcrumb_title: Chapter IV
 :lang: en
 :folio: 0095
 :folios: 0095, 0096, 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0129, 0130, 0131, 0132, 0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142, 0143, 0144, 0145, 0146, 0147, 0148, 0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156
@@ -9,10 +10,8 @@
 
 .. _caput-4-en:
 
-Chapter IV: On the Problem of Exactitude (Part II: Exact Figures and Relations)
-===============================================================================
-
-.. rubric:: ON THE PROBLEM OF EXACTITUDE — PART II — ON EXACT FIGURES AND RELATIONS
+Chapter IV. On the Problem of Exactitude — Part II: On Exact Figures and Relations
+==================================================================================
 
 .. contents:: Chapter Outline
    :local:

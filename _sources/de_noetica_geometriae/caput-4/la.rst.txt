@@ -1,6 +1,7 @@
 :type: la
 :layout: book
-:title: Caput IV: De Problemate Exactitudinis — Pars II
+:title: Caput IV. De problemate exactitudinis — Pars II: De figuris et relationibus exactis
+:breadcrumb_title: Caput IV
 :lang: la
 :folio: 0095
 :folios: 0095, 0096, 0097, 0098, 0099, 0100, 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0118, 0119, 0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0129, 0130, 0131, 0132, 0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142, 0143, 0144, 0145, 0146, 0147, 0148, 0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156
@@ -8,10 +9,8 @@
 
 .. _caput-4-la:
 
-CAPUT IV
-========
-
-.. rubric:: DE PROBLEMATE EXACTITUDINIS — PARS II — DE FIGURIS ET RELATIONIBUS EXACTIS
+Caput IV. De problemate exactitudinis — Pars II: De figuris et relationibus exactis
+===================================================================================
 
 .. contents:: Conspectus Capitis
    :local:

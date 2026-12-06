@@ -1,6 +1,7 @@
 :order: 9
 :layout: book
-:title: Appendix: On the Necessary Connections Between Existential Acts
+:title: Appendix. On the Necessary Connections Between Existential Acts
+:breadcrumb_title: Appendix
 :lang: en
 :folio: 0249
 :folios: 0249, 0250, 0251, 0252, 0253, 0254, 0255, 0256, 0257, 0258, 0259, 0260, 0261, 0262, 0263, 0264, 0265, 0266, 0267, 0268, 0269, 0270, 0271, 0272, 0273, 0274, 0275, 0276, 0277, 0278, 0279, 0280, 0281, 0282, 0283, 0284, 0285, 0286, 0287, 0288
@@ -9,10 +10,8 @@
 
 .. _appendix-en:
 
-Appendix: On the Necessary Connections Between Existential Acts
+Appendix. On the Necessary Connections Between Existential Acts
 ===============================================================
-
-.. rubric:: ON THE NECESSARY CONNECTIONS — BETWEEN EXISTENTIAL ACTS
 
 .. contents:: Chapter Outline
    :local:

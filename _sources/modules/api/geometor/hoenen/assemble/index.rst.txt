@@ -165,7 +165,7 @@ Module Contents
 
 .. py:function:: render_unit_notes(clean_notes_text: str, folios: list[photon_platform.publish.folio_assemble.FolioRecord], *, repo_root: pathlib.Path, unit_rel_docsrc: str) -> str
 
-   Append the generated GitHub scholar-audit provenance block to clean editorial notes.
+   Append the generated GitHub scholar-audit provenance colophon to clean editorial notes.
 
 
 .. py:function:: assemble_chapter(repo_root: pathlib.Path, unit_spec: dict[str, Any] | ChapterSpec, *, structure_map: dict[str, Any] | None = None, write: bool = True, write_la: bool = True, write_notes: bool = True, diffs: list[str] | None = None, written: list[str] | None = None) -> dict[str, Any]
