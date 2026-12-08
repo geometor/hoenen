@@ -5100,7 +5100,8 @@
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
       "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
-      "image_alt": "Calibrated interactive diagram of Hilbert Theorem 6 linear order A, B, C, D, E, ..., K",
+      "image_alt": "The Noetics of Geometry",
+      "media_style": "vector",
       "facets": {
         "author": "Petrus Hubertus Jacobus Hoenen, S. J.",
         "year": "1954",
