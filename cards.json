@@ -3791,7 +3791,9 @@
       "description": "Author: Antigravity (Google DeepMind Agentic Pair Programmer) Current Thread Model: Gemini 3.8 Flash High Project: De Noetica Geometriae: Origine Theoriae Cognitionis (Petrus Hoenen, S.J., 1954) Date: October 1, 2026 (Project Genesis…",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
-      "image_alt": "The Transcription Chronicle: An AI Agent’s First-Person Memoir",
+      "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
+      "image_alt": "The Noetics of Geometry",
+      "media_style": "vector",
       "labels": [
         "agent-chronicle"
       ]
@@ -4980,7 +4982,9 @@
       "description": "Comprehensive technical glossary of 99 Greek, Scholastic Latin, German, and French philosophical and mathematical terms in Petrus Hoenen’s De Noetica Geometriae (1954).",
       "description_source": "meta",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
-      "image_alt": "Technical Glossary",
+      "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
+      "image_alt": "The Noetics of Geometry",
+      "media_style": "vector",
       "labels": [
         "glossary",
         "glossarium-technicum",
@@ -6995,7 +6999,9 @@
       "description": "Total Book Pages Processed: 287",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/hoenen/_static/medallion.svg",
-      "image_alt": "Scan Inventory & Rescan Manifest",
+      "image": "https://geometor.github.io/hoenen/de_noetica_geometriae/caput-5/0172.g1.svg",
+      "image_alt": "The Noetics of Geometry",
+      "media_style": "vector",
       "labels": [
         "scan-inventory"
       ]
